@@ -7,860 +7,20 @@ X-WR-CALNAME:Talks & concerts: one-offs
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:jccsf-46904-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261205T183500Z
-DTEND:20261206T024000Z
-SUMMARY:FRAME [ITALY] Film Festival – December 5
-LOCATION:JCCSF
-DESCRIPTION:A two-day Italian film festival pairing screenings with music\
- , food and hands-on activities at the JCCSF.\nhttps://www.jccsf.org/event
- /frame-italy-film-festival-december-5/
-URL:https://www.jccsf.org/event/frame-italy-film-festival-december-5/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-05-author-david-schmidt-sf-bay-area-environmental-history
- @sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261205T210000Z
-DTEND:20261205T223000Z
-SUMMARY:Author: David Schmidt\, SF Bay Area Environmental History
-LOCATION:Main Library
-DESCRIPTION:Author David D. Schmidt will lead a visual tour through San Fr
- ancisco's environmental history. He'll discuss Native Americans tending t
- he land\, the Gold Rush\, earthquakes\, explosive urban growth\, and the 
- rise of the environmental movement.\nhttps://sfpl.org/events/2026/12/05/a
- uthor-david-schmidt-sf-bay-area-environmental-history
-URL:https://sfpl.org/events/2026/12/05/author-david-schmidt-sf-bay-area-en
- vironmental-history
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-05-activity-improv-theatre@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261205T230000Z
-DTEND:20261206T003000Z
-SUMMARY:Improv Theatre
-LOCATION:Golden Gate Valley Branch Library
-DESCRIPTION:Improvisational theatre consists of games\, exercises\, and te
- chniques to create spontaneous monologues and scenes. These monthly sessi
- ons are open to everyone\, no prior experience necessary. Have fun with o
- thers and make stuff up based on your background and imagination.\nhttps:
- //sfpl.org/events/2026/12/05/activity-improv-theatre
-URL:https://sfpl.org/events/2026/12/05/activity-improv-theatre
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-medicine-for-nightma-poets-in-the-window-the-afternoon-editio-2026-
- 12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261205T230000Z
-DTEND:20261206T000000Z
-SUMMARY:Poets in the Window\; The Afternoon Edition
-LOCATION:Medicine for Nightmares\, 3036 24th St
-DESCRIPTION:!This afternoon we have poets in our front window! Come by and
-  listen to Bay Area poets reading their work in our front window to Calle
-  24\, the most living loving street in all of San Francisco.\nhttps://www
- .medicinefornightmares.com/events/poets-in-the-window-the-afternoon-editi
- on
-URL:https://www.medicinefornightmares.com/events/poets-in-the-window-the-a
- fternoon-edition
-END:VEVENT
-BEGIN:VEVENT
-UID:cmc-fall-quarter-student-recital-2-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T000000Z
-DTEND:20261206T010000Z
-SUMMARY:Fall Quarter Student Recital
-LOCATION:Community Music Center\, 544 Capp St
-DESCRIPTION:CMC musicians in the spotlight! Free.\nhttps://sfcmc.org/event
- /fall-quarter-student-recital-2/
-URL:https://sfcmc.org/event/fall-quarter-student-recital-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-888579-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
-SUMMARY:In Darkness and Secrecy: The Silent Singularity
-LOCATION:Gray Area Grand Theater
-DESCRIPTION:A talk on AI philosophy exploring whether an intelligent machi
- ne might resist our attempts to understand it.\nhttps://missionlocal.org/
- event/gray-area-grand-theater-in-darkness-and-secrecy-the-silent-singular
- ity/
-URL:https://missionlocal.org/event/gray-area-grand-theater-in-darkness-and
- -secrecy-the-silent-singularity/
-END:VEVENT
-BEGIN:VEVENT
-UID:cmc-mission-music-night-with-mission-arts-performance--2026-12-05@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T013000Z
-DTEND:20261206T051500Z
-SUMMARY:Mission Music Night with Mission Arts Performance Project
-LOCATION:Community Music Center\, 544 Capp St
-DESCRIPTION:Free.\nhttps://sfcmc.org/event/mission-music-night-with-missio
- n-arts-performance-project-9/
-URL:https://sfcmc.org/event/mission-music-night-with-mission-arts-performa
- nce-project-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042157-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T020000Z
-DTEND:20261206T033000Z
-SUMMARY:836M presents RAWdance’s “Echo”
-LOCATION:Z Space
-DESCRIPTION:RAWdance's installation-style dance work reimagining Narcissus
-  and Echo to explore reflective technologies.\nhttps://missionlocal.org/e
- vent/z-space-836m-presents-rawdances-echo/2026-12-05/1/
-URL:https://missionlocal.org/event/z-space-836m-presents-rawdances-echo/20
- 26-12-05/1/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10041988-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:Subliminal Sublime – Emily Fromm solo exhibit
-LOCATION:Moth Belly Gallery
-DESCRIPTION:Opening of Bay Area muralist Emily Fromm's solo show of contem
- porary landscapes with bold lines and limited palettes.\nhttps://missionl
- ocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exh
- ibit/2026-12-05/
-URL:https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-e
- mily-fromm-solo-exhibit/2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:w-make-out-room-sam-burton-captured-tracks-with-special-guest--2026-12
- -05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T023000Z
-DTEND:20261206T053000Z
-SUMMARY:SAM BURTON (Captured Tracks) with Special Guest MIA WILSON
-LOCATION:Make-Out Room\, 3225 22nd St
-DESCRIPTION:Musician Sam Burton of Captured Tracks performs live\, with op
- ening set by Mia Wilson.\nhttps://www.makeoutroom.com/
-URL:https://www.makeoutroom.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:rpah-18608-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T030000Z
-DTEND:20261206T060000Z
-SUMMARY:December 5th MAPP
-LOCATION:Red Poppy Art House\, 2698 Folsom St
-DESCRIPTION:December 5th MAPP: We Are Roots in Motion THIS IS A FREE EVENT
-  Saturday\, December 5\, 2026 | 7:00 p.m. to 10:00 p.m. WE ARE ROOTS IN M
- OTION: Celebrating Our Migrant Roots Through Art This Saturday\, join us 
- for our final M\nhttps://redpoppyarthouse.org/event/december-5th-mapp/
-URL:https://redpoppyarthouse.org/event/december-5th-mapp/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-888413-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T030000Z
-DTEND:20261206T050000Z
-SUMMARY:SF Dance Company presents Once Upon a Winter’s Eve
-LOCATION:ODC Theater
-DESCRIPTION:San Francisco Dance Company presents original contemporary cho
- reography celebrating the enchantment of winter.\nhttps://missionlocal.or
- g/event/odc-theater-sf-dance-company-presents-once-upon-a-winters-eve/
-URL:https://missionlocal.org/event/odc-theater-sf-dance-company-presents-o
- nce-upon-a-winters-eve/
-END:VEVENT
-BEGIN:VEVENT
-UID:bird-beckett-books-39179-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:ATOM Ensemble (Amos/Trinidad/Oba/Mahadevan) Album Release Concert!
-LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:Roopa Mahadevan\, vocals\; Erika Oba\, piano\; Chris Trinidad\
- , bass\; Keven Amos\, drums “exploring diaspora through music” Featur
- ing some of the busiest jazz and crossover musicians on the Bay Area scen
- e\, ATOM Ensemble is an \nhttps://birdbeckett.com/event/atom-ensemble_202
- 6-12-05/
-URL:https://birdbeckett.com/event/atom-ensemble_2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:artists-television-a-18015-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T040000Z
-DTEND:20261206T060000Z
-SUMMARY:Other Cinema: Beam Me Up – Visions of Wonder from David Cox
-LOCATION:Artists' Television Access\, 992 Valencia St
-DESCRIPTION:An immersive tribute to local colleague and comrade\, David Co
- x \, b. 1963 – 2026\, this screening celebrates Cox ’s marvelous\, vi
- sionary works and performance events. Cox \, a digital media artist and f
- ilmmaker fusing futur\nhttps://www.atasite.org/event/other-cinema-beam-me
- -up-visions-of-wonder-from-david-cox/
-URL:https://www.atasite.org/event/other-cinema-beam-me-up-visions-of-wonde
- r-from-david-cox/
-END:VEVENT
-BEGIN:VEVENT
-UID:indy-2759-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T050000Z
-DTEND:20261206T070000Z
-SUMMARY:Dragon Smoke
-LOCATION:The Independent\, 628 Divisadero St
-DESCRIPTION:Live at The Independent. Doors 08:30 PM\, show 09:00 PM.\nhttp
- s://www.theindependentsf.com/tm-event/dragon-smoke-2/
-URL:https://www.theindependentsf.com/tm-event/dragon-smoke-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-the-chapel-guapi-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T050000Z
-DTEND:20261206T070000Z
-SUMMARY:GUAPI
-LOCATION:The Chapel\, 777 Valencia St
-DESCRIPTION:DJ/Dance at The Chapel. With The Chapel's Main Bar. Show at 9:
- 00PM.\nhttps://wl.seetickets.us/event/guapi/713487?afflky=TheChapel
-URL:https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10040138-2026-12-05@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T050000Z
-DTEND:20261206T075900Z
-SUMMARY:Killing My Lobster and Z Space present ‘Sketch on Speed’ at Z 
- Below
-LOCATION:Z Space
-DESCRIPTION:Sketch comedy troupe Killing My Lobster writes and performs a 
- twelve-hour sketch show\, creating material on the spot at Z Below.\nhttp
- s://missionlocal.org/event/z-space-killing-my-lobster-and-z-space-present
- -sketch-on-speed-at-z-below/2026-12-05/
-URL:https://missionlocal.org/event/z-space-killing-my-lobster-and-z-space-
- present-sketch-on-speed-at-z-below/2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:jccsf-110622-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T190000Z
-DTEND:20261207T025500Z
-SUMMARY:FRAME [ITALY] Film Festival – December 6
-LOCATION:JCCSF
-DESCRIPTION:The second day of the Italian film festival\, pairing screenin
- gs with music\, food and hands-on activities.\nhttps://www.jccsf.org/even
- t/frame-italy-film-festival-december-6/
-URL:https://www.jccsf.org/event/frame-italy-film-festival-december-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:artists-television-a-18025-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T210000Z
-DTEND:20261231T033000Z
-SUMMARY:ATA window Gallery: December Performances
-LOCATION:Artists' Television Access\, 992 Valencia St
-DESCRIPTION:ATA window Gallery presents: SUN Dec 6\, 1-5PM – Anna Landa\
- , Loom Loop TUE Dec 8\, 3-7PM – Samea\, WHEN WAS THE LAST TIME YOU SKIP
- PED? THU Dec 10 – Alien Mac Kitty SAT Dec 12\, 10AM-7PM – Paul Donald
- \, Glancing SUN Dec 13\, 1-\nhttps://www.atasite.org/event/ata-window-gal
- lery-december-performances/
-URL:https://www.atasite.org/event/ata-window-gallery-december-performances
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042159-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T220000Z
-DTEND:20261206T233000Z
-SUMMARY:836M presents RAWdance’s “Echo”
-LOCATION:Z Space
-DESCRIPTION:RAWdance's installation-style work reimagines the Narcissus an
- d Echo myth to explore today's reflective technologies.\nhttps://missionl
- ocal.org/event/z-space-836m-presents-rawdances-echo/2026-12-06/
-URL:https://missionlocal.org/event/z-space-836m-presents-rawdances-echo/20
- 26-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-06-author-joan-steinau-lester-conversation-jewelle-gomez@
- sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Author: Joan Steinau Lester in Conversation with Jewelle Gomez
-LOCATION:Main Library
-DESCRIPTION:Hear Joan Steinau Lester discuss her book\, Loving Before Lovi
- ng . Committed to the struggle for civil rights\, in the late 1950s\, Les
- ter marched and protested as a white ally and young woman coming to terms
-  with her own racism.\nhttps://sfpl.org/events/2026/12/06/author-joan-ste
- inau-lester-conversation-jewelle-gomez
-URL:https://sfpl.org/events/2026/12/06/author-joan-steinau-lester-conversa
- tion-jewelle-gomez
-END:VEVENT
-BEGIN:VEVENT
-UID:cmc-cajon-fest-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261206T220000Z
-DTEND:20261207T030000Z
-SUMMARY:Cajon Fest
-LOCATION:Community Music Center\, 544 Capp St
-DESCRIPTION:Free.\nhttps://sfcmc.org/event/cajon-fest/
-URL:https://sfcmc.org/event/cajon-fest/
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-medicine-for-nightma-no-kings-no-queens-chess-club-2026-12-06@sf_fa
- milyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T000000Z
-DTEND:20261207T030000Z
-SUMMARY:No Kings No Queens Chess Club
-LOCATION:Medicine for Nightmares\, 3036 24th St
-DESCRIPTION:No Kings\, No Queens Chess Club is the super-chill community c
- hess club that gathers the 1st Sunday of every month in the galeria. Host
- ed by Danny Cao\, all ages and skill levels are encouraged to come.\nhttp
- s://www.medicinefornightmares.com/events/afj2xwtnlre79cwbgs7rsw5z6wlhpy
-URL:https://www.medicinefornightmares.com/events/afj2xwtnlre79cwbgs7rsw5z6
- wlhpy
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-great-american-music-zorn-medeski-lombardo-awakening-ground--2026-1
- 2-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T003000Z
-DTEND:20261207T023000Z
-SUMMARY:ZORN / MEDESKI / LOMBARDO "Awakening Ground"
-LOCATION:Great American Music Hall\, 859 O'Farrell St
-DESCRIPTION:Jazz at Great American Music Hall. Doors at 3:00PM / Show at 4
- :30PM.\nhttps://gamh.com/calendar/
-URL:https://gamh.com/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10041104-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Amy Oppenheimer – Looking For Justice (In All The Wrong Places)
-LOCATION:The Marsh
-DESCRIPTION:Amy Oppenheimer performs her solo show about the search for ju
- stice\, directed by David Ford at The Marsh.\nhttps://missionlocal.org/ev
- ent/the-marsh-amy-oppenheimer-looking-for-justice-in-all-the-wrong-places
- /2026-12-06/
-URL:https://missionlocal.org/event/the-marsh-amy-oppenheimer-looking-for-j
- ustice-in-all-the-wrong-places/2026-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:bird-beckett-books-39113-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Next Gen Jam w/ RASOTA Jazz Combo Showcase
-LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:On the 1st Sunday of every month\, bands of local youth\, ofte
- n fielded from one or another of the many fine music programs in colleges
-  and high schools in San Francisco and around the bay\, perform a set\, t
- hen host a stude\nhttps://birdbeckett.com/event/next-gen-jam_2026-12-06/
-URL:https://birdbeckett.com/event/next-gen-jam_2026-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:w-make-out-room-one-last-clutch-before-we-disappear-for-a-litt-2026-12
- -06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T030000Z
-DTEND:20261207T060000Z
-SUMMARY:ONE LAST CLUTCH BEFORE WE DISAPPEAR (FOR A LITTLE WHILE) / CLUTCH 
- the PEARLS: Drag Show w/ host Mira
-LOCATION:Make-Out Room\, 3225 22nd St
-DESCRIPTION:A rotating lineup of Bay Area drag performers hosted by Churro
-  Nomi and Kevin Tusojos\; doors 7pm\, show 7:30pm\, $15 presale or $20-$3
- 0 at door.\nhttps://www.makeoutroom.com/
-URL:https://www.makeoutroom.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-890512-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T030000Z
-DTEND:20261207T050000Z
-SUMMARY:Poetry Open Mic
-LOCATION:Adobe Books
-DESCRIPTION:An open mic at Adobe Books where local poets sign up to read a
- nd share their work with the room.\nhttps://missionlocal.org/event/adobe-
- books-poetry-open-mic/
-URL:https://missionlocal.org/event/adobe-books-poetry-open-mic/
-END:VEVENT
-BEGIN:VEVENT
-UID:indy-2793-2026-12-06@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261207T040000Z
-DTEND:20261207T060000Z
-SUMMARY:Fireworks
-LOCATION:The Independent\, 628 Divisadero St
-DESCRIPTION:Live at The Independent (Gospel 15-Year Anniversary). Doors 07
- :30 PM\, show 08:00 PM.\nhttps://www.theindependentsf.com/tm-event/firewo
- rks/
-URL:https://www.theindependentsf.com/tm-event/fireworks/
-END:VEVENT
-BEGIN:VEVENT
-UID:cwc-nicholas-bagley-how-legal-reformers-accidentally-b-2026-12-07@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T013000Z
-DTEND:20261208T033000Z
-SUMMARY:Nicholas Bagley: How Legal Reformers Accidentally Broke America
-LOCATION:Commonwealth Club\, 110 The Embarcadero
-DESCRIPTION:From the left\, right and center\, many Americans would agree 
- that American government is broken.\nhttps://www.commonwealthclub.org/eve
- nts/2026-12-07/nicholas-bagley-how-legal-reformers-accidentally-broke-ame
- rica-0
-URL:https://www.commonwealthclub.org/events/2026-12-07/nicholas-bagley-how
- -legal-reformers-accidentally-broke-america-0
-END:VEVENT
-BEGIN:VEVENT
-UID:cwc-fed-up-what-evolution-reveals-about-food-diet-heal-2026-12-07@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T020000Z
-DTEND:20261208T040000Z
-SUMMARY:Fed Up: What Evolution Reveals about Food\, Diet\, Health and Eati
- ng Well
-LOCATION:Commonwealth Club\, 110 The Embarcadero
-DESCRIPTION:Appetizers prepared by United States Coast Guard culinary stud
- ents.\nhttps://www.commonwealthclub.org/events/2026-12-07/fed-what-evolut
- ion-reveals-about-food-diet-health-and-eating-well
-URL:https://www.commonwealthclub.org/events/2026-12-07/fed-what-evolution-
- reveals-about-food-diet-health-and-eating-well
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-889980-2026-12-07@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T030000Z
-DTEND:20261208T060000Z
-SUMMARY:San Francisco Philosophy Club x CIMC
-LOCATION:Gray Area Grand Theater
-DESCRIPTION:San Francisco Philosophy Club hosts rotating half-hour discuss
- ions on a night topic\, launching a partnership with CIMC and Gray Area.\
- nhttps://missionlocal.org/event/gray-area-grand-theater-san-francisco-phi
- losophy-club-x-cimc/
-URL:https://missionlocal.org/event/gray-area-grand-theater-san-francisco-p
- hilosophy-club-x-cimc/
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-great-american-music--cancelled-king-of-drag-2026-12-07@sf_familyev
+UID:cmc-coro-de-camara-guitar-ensemble-fall-concert-2026-12-10@sf_familyev
  ents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T040000Z
-DTEND:20261208T060000Z
-SUMMARY:*CANCELLED* King of Drag
-LOCATION:Great American Music Hall\, 859 O'Farrell St
-DESCRIPTION:Performing Arts General at Great American Music Hall. With The
-  Royal Tour. Doors at 7:00PM / Show at 8:00PM.\nhttps://wl.seetickets.us/
- event/cancelled-king-of-drag/701795?afflky=GreatAmericanMusicHall
-URL:https://wl.seetickets.us/event/cancelled-king-of-drag/701795?afflky=Gr
- eatAmericanMusicHall
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-the-chapel-buck-meek-2026-12-07@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T040000Z
-DTEND:20261208T060000Z
-SUMMARY:Buck Meek
-LOCATION:The Chapel\, 777 Valencia St
-DESCRIPTION:Indie at The Chapel. With Kisser. Doors at 7:00PM / Show at 8:
- 00PM. All Ages.\nhttps://wl.seetickets.us/event/buck-meek/681148?afflky=T
- heChapel
-URL:https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel
-END:VEVENT
-BEGIN:VEVENT
-UID:jccsf-110546-2026-12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261208T210000Z
-DTEND:20261208T223000Z
-SUMMARY:Illustrious Jewish Performers: Kennedy Center Honorees
-LOCATION:JCCSF
-DESCRIPTION:A film-clip program showcasing classic works by Jewish Kennedy
-  Center Honorees in music\, acting\, film and writing.\nhttps://www.jccsf
- .org/event/illustrious-jewish-performers-kennedy-center-honorees/
-URL:https://www.jccsf.org/event/illustrious-jewish-performers-kennedy-cent
- er-honorees/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-08-film-count-monte-cristo-screening-and-discussion@sf_fa
- milyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T010000Z
-DTEND:20261209T033000Z
-SUMMARY:Film: The Count of Monte Cristo\, Screening and Discussion
-LOCATION:North Beach Branch Library
-DESCRIPTION:Watch the weekly cinema screening of The Count of Monte Cristo
-  \, followed by a discussion with local photographer and film enthusiast\
- , Tommy Milutin. Falsely imprisoned on the eve of his wedding\, Edmond Da
- ntès escapes after 14 years and transforms himself into the Count of Mon
- te Cristo.\nhttps://sfpl.org/events/2026/12/08/film-count-monte-cristo-sc
- reening-and-discussion
-URL:https://sfpl.org/events/2026/12/08/film-count-monte-cristo-screening-a
- nd-discussion
-END:VEVENT
-BEGIN:VEVENT
-UID:cmc-teen-jazz-orchestra-fall-concert-2-2026-12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T010000Z
-DTEND:20261209T030000Z
-SUMMARY:Teen Jazz Orchestra Fall Concert
-LOCATION:Community Music Center\, 544 Capp St
-DESCRIPTION:Students in CMC's Teen Jazz Orchestra\, directed by Marcus She
- lby\, perform a concert to showcase their fall studies. Free.\nhttps://sf
- cmc.org/event/teen-jazz-orchestra-fall-concert-2/
-URL:https://sfcmc.org/event/teen-jazz-orchestra-fall-concert-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-08-author-elizabeth-svoboda-conversation-sweta-chawla@sf_
- familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T020000Z
-DTEND:20261209T033000Z
-SUMMARY:Author: Elizabeth Svoboda in conversation with Sweta Chawla
-LOCATION:Main Library
-DESCRIPTION:Discover how balancing hustle and leisure can help you make me
- aningful progress on what matters most\, without burning out. Many of us 
- struggle to live a well-paced life and find ourselves perpetually oscilla
- ting between two extremes: intense effort and lethargy.\nhttps://sfpl.org
- /events/2026/12/08/author-elizabeth-svoboda-conversation-sweta-chawla
-URL:https://sfpl.org/events/2026/12/08/author-elizabeth-svoboda-conversati
- on-sweta-chawla
-END:VEVENT
-BEGIN:VEVENT
-UID:cwc-daniel-swain-2026-stephen-schneider-award-for-outs-2026-12-08@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T020000Z
-DTEND:20261209T040000Z
-SUMMARY:Daniel Swain: 2026 Stephen Schneider Award for Outstanding Climate
-  Science Communication
-LOCATION:Commonwealth Club\, 110 The Embarcadero
-DESCRIPTION:In 2015\, Europe faced its largest refugee crisis since World 
- War II.\nhttps://www.commonwealthclub.org/events/2026-12-08/reading-calif
- ornians-jeanne-carstensens-greek-tragedy-deadly-shipwreck-during
-URL:https://www.commonwealthclub.org/events/2026-12-08/reading-californian
- s-jeanne-carstensens-greek-tragedy-deadly-shipwreck-during
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-08-performance-page-page@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T020000Z
-DTEND:20261209T033000Z
-SUMMARY:Performance: On the Page\, Off the Page
-LOCATION:Park Branch Library
-DESCRIPTION:Listen and perform at our monthly poetry and music open mic se
- ssion. Poetry Programs designed to celebrate the art of the poem\, includ
- ing readings and talks. Many library programs are made possible through t
- he generous support of the Friends of the San Francisco Public Library.\n
- https://sfpl.org/events/2026/12/08/performance-page-page
-URL:https://sfpl.org/events/2026/12/08/performance-page-page
-END:VEVENT
-BEGIN:VEVENT
-UID:cmc-cmc-jazz-ensembles-fall-recital-2026-12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T030000Z
-DTEND:20261209T050000Z
-SUMMARY:CMC Jazz Ensembles Fall Recital
-LOCATION:Community Music Center\, 544 Capp St
-DESCRIPTION:Students in a variety of CMC's Jazz Ensembles present an incre
- dible evening of jazz to mark the end of their Fall Quarter study. More p
- rogram details TBA. Free.\nhttps://sfcmc.org/event/cmc-jazz-ensembles-fal
- l-recital/
-URL:https://sfcmc.org/event/cmc-jazz-ensembles-fall-recital/
-END:VEVENT
-BEGIN:VEVENT
-UID:cwc-the-novelist-the-economist-kim-stanley-robinson-an-2026-12-08@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T030000Z
-DTEND:20261209T050000Z
-SUMMARY:The Novelist & the Economist: Kim Stanley Robinson and John Fuller
- ton on the Story We Need Next
-LOCATION:Commonwealth Club\, 110 The Embarcadero
-DESCRIPTION:A novelist and an economist walk into a bar. Outside\, the wor
- ld is in polycrisis.\nhttps://www.commonwealthclub.org/events/2026-12-08/
- novelist-economist-kim-stanley-robinson-and-john-fullerton-story-we-need-
- next
-URL:https://www.commonwealthclub.org/events/2026-12-08/novelist-economist-
- kim-stanley-robinson-and-john-fullerton-story-we-need-next
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-medicine-for-nightma-leng-bian-with-special-guest-angie-zheng-2026-
- 12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T030000Z
-DTEND:20261209T050000Z
-SUMMARY:Leng Bian with special guest Angie Zheng: Contemporary Music for H
- arp & Viola
-LOCATION:Medicine for Nightmares\, 3036 24th St
-DESCRIPTION:Please join us for an evening of contemporary harp music writt
- en & performed by Bay Area raised songwriter\, Leng Bian. While currently
-  based in Los Angeles\, Bian's songmatter is heavily influenced by her te
- en and young adult years growing u\nhttps://www.medicinefornightmares.com
- /events/leng-bian-with-special-guest-angie-zheng-contemporary-music-for-h
- arp-viola
-URL:https://www.medicinefornightmares.com/events/leng-bian-with-special-gu
- est-angie-zheng-contemporary-music-for-harp-viola
-END:VEVENT
-BEGIN:VEVENT
-UID:indy-6208-2026-12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T040000Z
-DTEND:20261209T060000Z
-SUMMARY:Wishy
-LOCATION:The Independent\, 628 Divisadero St
-DESCRIPTION:Live at The Independent (Nature's Pill Tour). Doors 07:30 PM\,
-  show 08:00 PM.\nhttps://www.theindependentsf.com/tm-event/wishy/
-URL:https://www.theindependentsf.com/tm-event/wishy/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-889969-2026-12-08@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T050000Z
-DTEND:20261209T073000Z
-SUMMARY:The Carington Swing Quintet at the Woodchopper’s Ball
-LOCATION:Verdi Club
-DESCRIPTION:The Carington Swing Quintet plays 1930s Parisian-style swing i
- nspired by Django Reinhardt and Stéphane Grappelli.\nhttps://missionloca
- l.org/event/verdi-club-the-carington-swing-quintet-at-the-woodchoppers-ba
- ll-2/
-URL:https://missionlocal.org/event/verdi-club-the-carington-swing-quintet-
- at-the-woodchoppers-ball-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:jccsf-110361-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261209T210000Z
-DTEND:20261209T220000Z
-SUMMARY:Azzedine Alaïa: Sculpting Fashion
-LOCATION:JCCSF
-DESCRIPTION:A lecture on the first major U.S. retrospective of couturier A
- zzedine Alaïa\, one of fashion's most celebrated designers.\nhttps://www
- .jccsf.org/event/azzedine-alaia-sculpting-fashion/
-URL:https://www.jccsf.org/event/azzedine-alaia-sculpting-fashion/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042250-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T003000Z
-DTEND:20261210T023000Z
-SUMMARY:Communities Woven: Community Arts and Brain Health Exhibition
-LOCATION:SOMArts Cultural Center
-DESCRIPTION:An exhibition of community art by UCSF Memory and Aging Center
- 's Creative Minds program\, celebrating five years of brain health creati
- vity.\nhttps://missionlocal.org/event/somarts-cultural-center-communities
- -woven-community-arts-and-brain-health-exhibition/2026-12-09/
-URL:https://missionlocal.org/event/somarts-cultural-center-communities-wov
- en-community-arts-and-brain-health-exhibition/2026-12-09/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-09-author-frish-brandt-unfinished-business@sf_familyevent
- s
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T020000Z
-DTEND:20261210T033000Z
-SUMMARY:Author: Frish Brandt\, Unfinished Business
-LOCATION:Main Library
-DESCRIPTION:Explore how writing can help us navigate grief\, connection\, 
- forgiveness\, and closure with author Frish Brandt\, who will discuss her
-  new book\, Unfinished Business \, in conversation with Laura Holson\, fo
- under of The Box Sessions .\nhttps://sfpl.org/events/2026/12/09/author-fr
- ish-brandt-unfinished-business
-URL:https://sfpl.org/events/2026/12/09/author-frish-brandt-unfinished-busi
- ness
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-885604-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T020000Z
-DTEND:20261210T040000Z
-SUMMARY:BAVC MediaMaker Pitch + Party 2026
-LOCATION:Roxie Theater
-DESCRIPTION:Seven in-progress documentaries from the BAVC MediaMaker cohor
- t are pitched and previewed at the Roxie Theater.\nhttps://missionlocal.o
- rg/event/roxie-theater-bavc-mediamaker-pitch-party-2026/
-URL:https://missionlocal.org/event/roxie-theater-bavc-mediamaker-pitch-par
- ty-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-888582-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T020000Z
-DTEND:20261210T050000Z
-SUMMARY:Ethics after AGI ​- A conversation with Peter Singer and Rob Rei
- ch
-LOCATION:Gray Area Grand Theater
-DESCRIPTION:Philosophers Peter Singer and Rob Reich debate the ethical que
- stions raised by artificial general intelligence.\nhttps://missionlocal.o
- rg/event/gray-area-grand-theater-ethics-after-agi-a-conversation-with-pet
- er-singer-and-rob-reich/
-URL:https://missionlocal.org/event/gray-area-grand-theater-ethics-after-ag
- i-a-conversation-with-peter-singer-and-rob-reich/
-END:VEVENT
-BEGIN:VEVENT
-UID:cwc-neil-ruiz-with-dion-lim-on-everyday-americans-asia-2026-12-09@sf_f
- amilyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T020000Z
-DTEND:20261210T040000Z
-SUMMARY:Neil Ruiz With Dion Lim on Everyday Americans: Asians in the U.S. 
- Today
-LOCATION:Commonwealth Club\, 110 The Embarcadero
-DESCRIPTION:Pew Research Center’s mission for more than a quarter centur
- y has been to “allow the voices of the people to be heard.” In 2022-2
- 3\, the Center undertook the largest survey ever of Americans of Asian an
- cestry.\nhttps://www.commonwealthclub.org/events/2026-12-09/neil-ruiz-dio
- n-lim-everyday-americans-asians-us-today
-URL:https://www.commonwealthclub.org/events/2026-12-09/neil-ruiz-dion-lim-
- everyday-americans-asians-us-today
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-medicine-for-nightma-drop-in-block-printing-workshop-with-fer-2026-
- 12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T020000Z
-DTEND:20261210T050000Z
-SUMMARY:Drop In Block Printing Workshop with Fernando Marti
-LOCATION:Medicine for Nightmares\, 3036 24th St
-DESCRIPTION:Block printing workshop for community activists. We'll have to
- ols\, paper\, tinta\, and small blocks\, and start off with a conversatio
- n about printmaking as cultural and political expression.\nhttps://www.me
- dicinefornightmares.com/events/ahhbcx35p3rmtsmcz8lyhwzxfgbdk3
-URL:https://www.medicinefornightmares.com/events/ahhbcx35p3rmtsmcz8lyhwzxf
- gbdk3
-END:VEVENT
-BEGIN:VEVENT
-UID:vp-great-american-music-the-strike-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T040000Z
-DTEND:20261210T060000Z
-SUMMARY:The Strike
-LOCATION:Great American Music Hall\, 859 O'Farrell St
-DESCRIPTION:Indie at Great American Music Hall. With with The Romance. Doo
- rs at 7:00PM / Show at 8:00PM. $28.00-$32.00.\nhttps://wl.seetickets.us/e
- vent/the-strike/704262?afflky=GreatAmericanMusicHall
-URL:https://wl.seetickets.us/event/the-strike/704262?afflky=GreatAmericanM
- usicHall
-END:VEVENT
-BEGIN:VEVENT
-UID:indy-2772-2026-12-09@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T040000Z
-DTEND:20261210T060000Z
-SUMMARY:feeble little horse
-LOCATION:The Independent\, 628 Divisadero St
-DESCRIPTION:Live at The Independent (2ND SHOW ADDED BY POPULAR DEMAND! - b
- itknot tour). Doors 07:30 PM\, show 08:00 PM.\nhttps://www.theindependent
- sf.com/tm-event/feeble-little-horse/
-URL:https://www.theindependentsf.com/tm-event/feeble-little-horse/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-dialogue-aging-and-dying-circle-normalizing-and-talkin
- g-about-inevitable@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T230000Z
-DTEND:20261211T000000Z
-SUMMARY:Aging and Dying Circle—Normalizing and Talking about the Inevita
- ble
-LOCATION:Glen Park Branch Library
-DESCRIPTION:Discover meaningful conversations about aging and end of life\
- , embracing the joys\, frustrations\, memories\, and transitions we all f
- ace. Engage with others in a supportive space of reflection and learning.
-  Led by Robin Lim-Healy\, Heartbridge End of Life Doula.\nhttps://sfpl.or
- g/events/2026/12/10/dialogue-aging-and-dying-circle-normalizing-and-talki
- ng-about-inevitable
-URL:https://sfpl.org/events/2026/12/10/dialogue-aging-and-dying-circle-nor
- malizing-and-talking-about-inevitable
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-book-club-discuss-talking-books-braille-audio-reading-
- download-service@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T230000Z
-DTEND:20261211T003000Z
-SUMMARY:Book Club: Discuss Talking Books from Braille & Audio Reading Down
- load Service
-LOCATION:Main Library
-DESCRIPTION:Join other Blind and Low-Vision patrons to discuss Talking Boo
- ks from BARD's National Library Service\, a division of the Library of Co
- ngress. Space limited. Reservations required: (415) 355-4253. Book Clubs 
- Read\, discuss ideas and connect through the many book clubs hosted by SF
- PL.\nhttps://sfpl.org/events/2026/12/10/book-club-discuss-talking-books-b
- raille-audio-reading-download-service
-URL:https://sfpl.org/events/2026/12/10/book-club-discuss-talking-books-bra
- ille-audio-reading-download-service
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-film-muppet-christmas-carol@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261210T230000Z
-DTEND:20261211T003000Z
-SUMMARY:Film: A Muppet Christmas Carol
-LOCATION:Potrero Branch Library
-DESCRIPTION:The Ghosts of Christmas Past\, Christmas Present\, and Christm
- as Yet to Come guide the miserly Ebeneezer Scrooge through time to uncove
- r his compassion. The Muppet telling of the classic Dickens' tale opens t
- he heart to the joyful meaning of Christmas.\nhttps://sfpl.org/events/202
- 6/12/10/film-muppet-christmas-carol
-URL:https://sfpl.org/events/2026/12/10/film-muppet-christmas-carol
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-social-french-conversation@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261211T010000Z
-DTEND:20261211T020000Z
-SUMMARY:French Conversation
-LOCATION:Excelsior Branch Library
-DESCRIPTION:Improve your French in a fun\, relaxed space with other Franco
- phones in a group facilitated by an advanced French learner. All skill le
- vels are welcome\, some knowledge of French and a willingness to speak ar
- e essential.\nhttps://sfpl.org/events/2026/12/10/social-french-conversati
- on
-URL:https://sfpl.org/events/2026/12/10/social-french-conversation
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-performance-kim-shucks-poem-jam-celebrates-november-da
- nce-shirt@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261211T020000Z
-DTEND:20261211T031500Z
-SUMMARY:Performance: Kim Shuck's Poem Jam Celebrates November Dance Shirt
-LOCATION:Main Library
-DESCRIPTION:San Francisco Poet Laureate emerita Kim Shuck\, poet Lauren It
- o and special guests celebrate Shuck’s new collection November Dance S
- hirt at SFPL’s Monthly poetry reading. Kim Shuck was San Francisco’s 
- seventh Poet Laureate.\nhttps://sfpl.org/events/2026/12/10/performance-ki
- m-shucks-poem-jam-celebrates-november-dance-shirt
-URL:https://sfpl.org/events/2026/12/10/performance-kim-shucks-poem-jam-cel
- ebrates-november-dance-shirt
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-10-film-gold-greed-and-genocide-international-indian-trea
- ty-council@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261211T021500Z
-DTEND:20261211T031500Z
-SUMMARY:Film: Gold\, Greed and Genocide with the International Indian Trea
- ty Council
-LOCATION:Potrero Branch Library
-DESCRIPTION:View the International Indian Treaty Council’s groundbreakin
- g documentary about the impacts of the California Gold Rush on Native peo
- ples and discuss concepts present in the film with members of the Interna
- tional Indian Treaty Council. NR\, 26 mins.\, 1999.\nhttps://sfpl.org/eve
- nts/2026/12/10/film-gold-greed-and-genocide-international-indian-treaty-c
- ouncil
-URL:https://sfpl.org/events/2026/12/10/film-gold-greed-and-genocide-intern
- ational-indian-treaty-council
-END:VEVENT
-BEGIN:VEVENT
-UID:w-the-lab-flaming-creatures-the-films-of-jack-smith-2026-12-10@sf_fami
- lyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261211T030000Z
-DTEND:20261211T050000Z
-SUMMARY:Flaming Creatures: The Films of Jack Smith
-LOCATION:The Lab\, 2948 16th St
-DESCRIPTION:A screening of the films of Jack Smith\, including Flaming Cre
- atures\, with tickets $15 and discounts for members.\nhttps://www.thelab.
- org/
-URL:https://www.thelab.org/
+DTEND:20261211T040000Z
+SUMMARY:Coro de Cámara & Guitar Ensemble Fall Concert
+LOCATION:Community Music Center\, 544 Capp St
+DESCRIPTION:Free.\nhttps://sfcmc.org/event/coro-de-camara-guitar-ensemble-
+ fall-concert/
+URL:https://sfcmc.org/event/coro-de-camara-guitar-ensemble-fall-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39431-2026-12-10@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261211T033000Z
 DTEND:20261211T053000Z
 SUMMARY:Taurean Horn Poets: Jack Crimmins\, Melissa Eleftherion & Bill Var
@@ -875,22 +35,21 @@ URL:https://birdbeckett.com/event/taurean-horn-poets_2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-889965-2026-12-10@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
 SUMMARY:Tradworms\, Spring Trio\, Fugitive Gods\, mit Darm
 LOCATION:Peacock Lounge
-DESCRIPTION:All-ages\, $5-$15 notaflof Tradworms Longer than we believed t
- hat Earth orbited the Sun\, our species kept believing that “species”
-  were static\, god-spun rather than mutant and still in motion. It wasn
- ’t until the gold rus\nhttps://missionlocal.org/event/peacock-lounge-tr
- adworms-spring-trio-fugitive-gods-mit-darm/
+DESCRIPTION:An all-ages bill of experimental bands Tradworms\, Spring Trio
+ \, Fugitive Gods\, and mit Darm\, with tickets $5 to $15.\nhttps://missio
+ nlocal.org/event/peacock-lounge-tradworms-spring-trio-fugitive-gods-mit-d
+ arm/
 URL:https://missionlocal.org/event/peacock-lounge-tradworms-spring-trio-fu
  gitive-gods-mit-darm/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2646-2026-12-10@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261211T040000Z
 DTEND:20261211T060000Z
 SUMMARY:feeble little horse
@@ -902,64 +61,61 @@ URL:https://www.theindependentsf.com/tm-event/feeble-little-horse-with-mop
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:cmc-jazz-funk-ensemble-fall-concert-2026-12-10@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261211T041500Z
+DTEND:20261211T054500Z
+SUMMARY:Jazz & Funk Ensemble Fall Concert
+LOCATION:Community Music Center\, 544 Capp St
+DESCRIPTION:Free.\nhttps://sfcmc.org/event/jazz-funk-ensemble-fall-concert
+ /
+URL:https://sfcmc.org/event/jazz-funk-ensemble-fall-concert/
+END:VEVENT
+BEGIN:VEVENT
 UID:ml-10042251-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261211T210000Z
 DTEND:20261211T230000Z
 SUMMARY:Communities Woven: Community Arts and Brain Health Exhibition
 LOCATION:SOMArts Cultural Center
-DESCRIPTION:Join Creative Minds of the UCSF Edward and Pearl Fein Memory a
- nd Aging Center\, part of the UCSF Weill Institute for Neurosciences\, fo
- r an exhibition celebrating five years of creativity and connection for b
- rain health. E\nhttps://missionlocal.org/event/somarts-cultural-center-co
- mmunities-woven-community-arts-and-brain-health-exhibition/2026-12-11/
+DESCRIPTION:An exhibition from UCSF's Creative Minds program showing commu
+ nity art made to support brain health and memory.\nhttps://missionlocal.o
+ rg/event/somarts-cultural-center-communities-woven-community-arts-and-bra
+ in-health-exhibition/2026-12-11/
 URL:https://missionlocal.org/event/somarts-cultural-center-communities-wov
  en-community-arts-and-brain-health-exhibition/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:cal-evt-i4mku73oh94vrjr-events-lu-ma@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
-SUMMARY:Friday Aperitivos @ The Fold
-LOCATION:The Fold\, 3359 26th St
-DESCRIPTION:Address: The Fold San Francisco\, CA United States  Hosted by 
- The Fold SF\nhttps://luma.com/ihmxdrm1
-URL:https://luma.com/ihmxdrm1
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042137-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T020000Z
-DTEND:20261212T033000Z
-SUMMARY:The Revolutionary Nutcracker Sweetie – The Kidz Version!
-LOCATION:Dance Mission Theater
-DESCRIPTION:Dance Mission Theater’s Grrrl Brigade presents The Revolutio
- nary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316
-  24th St\, SF Tickets now on-sale! SHOWTIMES: Thursday\, Dec 10 at 6pm 
- – Open dress rehea\nhttps://missionlocal.org/event/dance-mission-theate
- r-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-11/
-URL:https://missionlocal.org/event/dance-mission-theater-the-revolutionary
- -nutcracker-sweetie-the-kidz-version/2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
 UID:ml-889712-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T030000Z
 DTEND:20261212T060000Z
 SUMMARY:Dragiate
 LOCATION:Galería de la Raza
-DESCRIPTION:HEY YOU… looking for plans? Well look no further\, Dragiate 
- is back Friday\, December 11. Come through and support Galería\, as this
-  Dragiarte will be a fundraiser. No te la pierdas! 🙂‍↕️🫣 Sall
- y Limón is the East Bay’s Salt\nhttps://missionlocal.org/event/galeria
- -de-la-raza-dragiate/
+DESCRIPTION:A fundraising drag art night at Galería de la Raza\, featurin
+ g performers from the East Bay drag scene.\nhttps://missionlocal.org/even
+ t/galeria-de-la-raza-dragiate/
 URL:https://missionlocal.org/event/galeria-de-la-raza-dragiate/
+END:VEVENT
+BEGIN:VEVENT
+UID:artists-television-a-18027-2026-12-11@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261212T030000Z
+DTEND:20261212T030000Z
+SUMMARY:University of San Francisco Student Showcase
+LOCATION:Artists' Television Access\, 992 Valencia St
+DESCRIPTION:Find out what’s on the minds of the students from The Univer
+ sity of San Francisco. Tonight’s screening will feature a night of mini
+ -masterpieces from our Advanced Narrative classes. Filmmakers include: Na
+ talia Acevedo\, Z\nhttps://www.atasite.org/event/university-of-san-franci
+ sco-student-showcase/
+URL:https://www.atasite.org/event/university-of-san-francisco-student-show
+ case/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-other-dimensions-in-sound-presents-tj-us-2026-
  12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
 SUMMARY:Other Dimensions in Sound presents TJ Usiyan
@@ -974,22 +130,20 @@ URL:https://www.medicinefornightmares.com/events/zpkh7a3skzk3bfwjygm37672n
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10041101-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T033000Z
 DTEND:20261212T050000Z
 SUMMARY:Janet Thornburg – Cognitive Divine
 LOCATION:The Marsh
-DESCRIPTION:Janet Thornburg’s Cognitive Divine San Francisco Studio Nov 
- 6 – Dec 11\, 2026 Fridays at 7:30 pm Written & Performed by Janet Thorn
- burg Directed & Developed by David Ford Coached by Tina D’Elia Ticket I
- nformation Tickets:\nhttps://missionlocal.org/event/the-marsh-janet-thorn
- burg-cognitive-divine/2026-12-11/
+DESCRIPTION:Janet Thornburg performs her solo show Cognitive Divine\, a ti
+ cketed one-woman theater piece directed by David Ford.\nhttps://missionlo
+ cal.org/event/the-marsh-janet-thornburg-cognitive-divine/2026-12-11/
 URL:https://missionlocal.org/event/the-marsh-janet-thornburg-cognitive-div
  ine/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39181-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T033000Z
 DTEND:20261212T053000Z
 SUMMARY:John Calloway’s Fall to Winter Musings
@@ -1003,7 +157,7 @@ URL:https://birdbeckett.com/event/john-calloway_2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:rpah-18546-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T033000Z
 DTEND:20261212T050000Z
 SUMMARY:Khachapuri Trio
@@ -1015,37 +169,20 @@ URL:https://redpoppyarthouse.org/event/khachapuri-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10042152-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T043000Z
 DTEND:20261212T060000Z
 SUMMARY:The Infinite Wrench: Best of 2026 (Z Below)
 LOCATION:Z Space
-DESCRIPTION:The critically acclaimed San Francisco Neo-Futurists are back 
- for their annual performance of the year’s best plays in The Infinite W
- rench: Best Of 2026! Named “SF’s premiere performance art troupe” (
- 48 Hills) & one of “\nhttps://missionlocal.org/event/z-space-the-infini
- te-wrench-best-of-2026-z-below/2026-12-11/
+DESCRIPTION:The San Francisco Neo-Futurists perform the year's best short 
+ plays in their annual Best of 2026 show.\nhttps://missionlocal.org/event/
+ z-space-the-infinite-wrench-best-of-2026-z-below/2026-12-11/
 URL:https://missionlocal.org/event/z-space-the-infinite-wrench-best-of-202
  6-z-below/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-888363-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T050000Z
-DTEND:20261212T075900Z
-SUMMARY:CERTIFIED FREAK: JIGGLE ALL THE WAY FT. KEVIN AVIANCE
-LOCATION:Public Works
-DESCRIPTION:Friday\, December 11th\, 9pm – 2am Main Room / 21+ / Limited
-  Capacity Want free entry? Check out the PW Union where members get event
-  access\, drinks\, skip the line\, and more starting at just $12/month or
-  $10 with an annual\nhttps://missionlocal.org/event/public-works-certifie
- d-freak-jiggle-all-the-way-ft-kevin-aviance/
-URL:https://missionlocal.org/event/public-works-certified-freak-jiggle-all
- -the-way-ft-kevin-aviance/
-END:VEVENT
-BEGIN:VEVENT
 UID:indy-2616-2026-12-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T050000Z
 DTEND:20261212T070000Z
 SUMMARY:THE BOBBY LEES
@@ -1055,23 +192,8 @@ DESCRIPTION:Live at The Independent. Doors 08:30 PM\, show 09:00 PM.\nhttp
 URL:https://www.theindependentsf.com/tm-event/the-bobby-lees/
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10038171-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T180000Z
-DTEND:20261212T200000Z
-SUMMARY:Growing a Garden: Where to Start Workshops 2026
-LOCATION:Garden for the Environment
-DESCRIPTION:Do you have a space that you would like to turn into a garden\
- , but don’t know where to start? This class is perfect for beginner gar
- deners or anyone looking for a refresher. We will guide you through the s
- teps to transfo\nhttps://missionlocal.org/event/garden-for-the-environmen
- t-growing-a-garden-where-to-start-workshops-2026/2026-12-12/
-URL:https://missionlocal.org/event/garden-for-the-environment-growing-a-ga
- rden-where-to-start-workshops-2026/2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:sfpl-2026-12-12-social-longform-article-reading-club@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:Longform Article Reading Club
@@ -1085,65 +207,21 @@ URL:https://sfpl.org/events/2026/12/12/social-longform-article-reading-clu
  b
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-889992-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T180000Z
-DTEND:20261212T220000Z
-SUMMARY:Winter Craft Day 2026
-LOCATION:Randall Museum
-DESCRIPTION:Show your love and express yourself creatively with handmade g
- ifts\, cards and decorations to brighten up the winter season. The whole 
- family can create one-of-a-kind keepsakes and gifts. “Snowball” games
-  in the theater a\nhttps://missionlocal.org/event/randall-museum-winter-c
- raft-day-2026/
-URL:https://missionlocal.org/event/randall-museum-winter-craft-day-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-888628-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
-SUMMARY:Workshop | Making Room: A Sunprint Stroll Through the Castro
-LOCATION:GLBT History Museum
-DESCRIPTION:RSVP and reserve tickets here https://glbthistory.ticketing.ve
- evartapp.com/tickets/view/list/workshop-making-room-a-sunprint-stroll-thr
- ough-the-castro Join us for a hands-on workshop inspired by our recently 
- closed exhib\nhttps://missionlocal.org/event/glbt-history-museum-workshop
- -making-room-a-sunprint-stroll-through-the-castro/
-URL:https://missionlocal.org/event/glbt-history-museum-workshop-making-roo
- m-a-sunprint-stroll-through-the-castro/
-END:VEVENT
-BEGIN:VEVENT
 UID:gdlr-2988-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Human Rights Day- Public Art Walk
-LOCATION:24th St. BART Mission Station
-DESCRIPTION:A public art walk from 24th Street BART\, co-presented with mu
- seums and organizations to mark International Human Rights Day.\nhttps://
- galeriadelaraza.org/calendar/human-rights-day-public-art-walk/
+LOCATION:24th Street Mission Bart Plaza
+DESCRIPTION:A walking public art tour from the 24th Street BART plaza hono
+ ring International Human Rights Day with Galería de la Raza and partners
+ .\nhttps://galeriadelaraza.org/calendar/human-rights-day-public-art-walk/
 URL:https://galeriadelaraza.org/calendar/human-rights-day-public-art-walk/
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-888371-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T200000Z
-DTEND:20261213T020000Z
-SUMMARY:Linen Series presents: SantaCon 2026
-LOCATION:Public Works
-DESCRIPTION:Saturday\, December 12th\, 1pm – 6pm Main Room / 21+ / Limit
- ed Capacity Want free entry? Check out the PW Union where members get eve
- nt access\, drinks\, skip the line\, and more starting at just $12/month 
- or $10 with an annu\nhttps://missionlocal.org/event/public-works-linen-se
- ries-presents-santacon-2026/
-URL:https://missionlocal.org/event/public-works-linen-series-presents-sant
- acon-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-12-workshop-national-aids-memorial-quilt-repair-panel-mak
  ing-workshop@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T200000Z
 DTEND:20261213T000000Z
 SUMMARY:National AIDS Memorial Quilt Repair & Panel Making Workshop
@@ -1157,23 +235,8 @@ URL:https://sfpl.org/events/2026/12/12/workshop-national-aids-memorial-qui
  lt-repair-panel-making-workshop
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-888424-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261212T210000Z
-DTEND:20261213T010000Z
-SUMMARY:Merry Mercado at the Pirate Supply Store
-LOCATION:826 Valencia
-DESCRIPTION:We’re delighted to announce the return of our holiday craft 
- fair\, Merry Mercado\, on December 12 from 1 to 5 pm at the Pirate Supply
-  Store. 🛍️ Please come peruse\, enjoy\, and check holiday gifts off 
- your list! We will be p\nhttps://missionlocal.org/event/826-valencia-merr
- y-mercado-at-the-pirate-supply-store/
-URL:https://missionlocal.org/event/826-valencia-merry-mercado-at-the-pirat
- e-supply-store/
-END:VEVENT
-BEGIN:VEVENT
 UID:sfpl-2026-12-12-postponed-performance-free-press-music@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T210000Z
 DTEND:20261212T220000Z
 SUMMARY:Postponed: Performance: Free Press Music
@@ -1185,7 +248,7 @@ URL:https://sfpl.org/events/2026/12/12/postponed-performance-free-press-mu
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-tatreez-circle-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Tatreez Circle
@@ -1199,19 +262,30 @@ URL:https://www.medicinefornightmares.com/events/tatreez-circle-2
 END:VEVENT
 BEGIN:VEVENT
 UID:w-ruth-s-table-gen-blend-open-mic-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Gen Blend Open Mic!
 LOCATION:Ruth's Table\, 3160 21st St
-DESCRIPTION:Featured readers and an open mic for community writers and per
- formers\, with doors opening at 2:00pm and open mic starting at 2:30pm.\n
- https://www.ruthstable.org/programs
+DESCRIPTION:Featured readers and an open mic where community members share
+  readings and performances\, with doors opening at 2:00pm.\nhttps://www.r
+ uthstable.org/programs
 URL:https://www.ruthstable.org/programs
 END:VEVENT
 BEGIN:VEVENT
+UID:cmc-fall-quarter-student-recital-5-2026-12-12@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261212T223000Z
+DTEND:20261212T233000Z
+SUMMARY:Fall Quarter Student Recital
+LOCATION:Community Music Center\, 544 Capp St
+DESCRIPTION:CMC musicians in the spotlight! Free.\nhttps://sfcmc.org/event
+ /fall-quarter-student-recital-5/
+URL:https://sfcmc.org/event/fall-quarter-student-recital-5/
+END:VEVENT
+BEGIN:VEVENT
 UID:ml-890493-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T000000Z
 DTEND:20261213T040000Z
 SUMMARY:Taiwanese Dumpling Party
@@ -1224,36 +298,21 @@ DESCRIPTION:It’s always dumpling season\, but especially during the holi
 URL:https://missionlocal.org/event/18-reasons-taiwanese-dumpling-party/
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10042138-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261213T000000Z
-DTEND:20261213T013000Z
-SUMMARY:The Revolutionary Nutcracker Sweetie – The Kidz Version!
-LOCATION:Dance Mission Theater
-DESCRIPTION:Dance Mission Theater’s Grrrl Brigade presents The Revolutio
- nary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316
-  24th St\, SF Tickets now on-sale! SHOWTIMES: Thursday\, Dec 10 at 6pm 
- – Open dress rehea\nhttps://missionlocal.org/event/dance-mission-theate
- r-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-12/1/
-URL:https://missionlocal.org/event/dance-mission-theater-the-revolutionary
- -nutcracker-sweetie-the-kidz-version/2026-12-12/1/
-END:VEVENT
-BEGIN:VEVENT
 UID:w-ruth-s-table-a-stitch-in-time-threads-of-connection-artist-r-2026-12
  -12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T003000Z
 DTEND:20261213T020000Z
 SUMMARY:A Stitch in Time: Threads of Connection Artist Reception
 LOCATION:Ruth's Table\, 3160 21st St
-DESCRIPTION:Opening reception for a fiber arts exhibition of weaving\, qui
- lting\, embroidery and other textile works by numerous artists exploring 
- memory\, heritage and identity.\nhttps://www.ruthstable.org/programs
+DESCRIPTION:Artist reception for a fiber arts exhibition by many local art
+ ists exploring memory\, heritage\, identity\, and belonging through weavi
+ ng\, quilting\, and embroidery.\nhttps://www.ruthstable.org/programs
 URL:https://www.ruthstable.org/programs
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-888640-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T003000Z
 DTEND:20261213T020000Z
 SUMMARY:“Castro on Fire”: A Queer Resistance Walking Tour by Unspeakab
@@ -1269,7 +328,7 @@ URL:https://missionlocal.org/event/glbt-history-museum-castro-on-fire-a-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10042153-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T010000Z
 DTEND:20261213T023000Z
 SUMMARY:The Infinite Wrench: Best of 2026 (Z Below)
@@ -1283,20 +342,37 @@ URL:https://missionlocal.org/event/z-space-the-infinite-wrench-best-of-202
  6-z-below/2026-12-12/1/
 END:VEVENT
 BEGIN:VEVENT
-UID:rpah-18565-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+UID:ml-10042139-2026-12-12@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261213T030000Z
+DTEND:20261213T043000Z
+SUMMARY:The Revolutionary Nutcracker Sweetie – The Kidz Version!
+LOCATION:Dance Mission Theater
+DESCRIPTION:Dance Mission Theater’s Grrrl Brigade presents The Revolutio
+ nary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316
+  24th St\, SF Tickets now on-sale! SHOWTIMES: Thursday\, Dec 10 at 6pm 
+ – Open dress rehea\nhttps://missionlocal.org/event/dance-mission-theate
+ r-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-12/2/
+URL:https://missionlocal.org/event/dance-mission-theater-the-revolutionary
+ -nutcracker-sweetie-the-kidz-version/2026-12-12/2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-885007-2026-12-12@sf_familyevents
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T033000Z
 DTEND:20261213T050000Z
 SUMMARY:Banda Sin Nombre
-LOCATION:Red Poppy Art House\, 2698 Folsom St
-DESCRIPTION:An intimate performance at Red Poppy Art House\, a small Missi
- on arts space\; advance tickets recommended.\nhttps://redpoppyarthouse.or
- g/event/banda-sin-nombre/
-URL:https://redpoppyarthouse.org/event/banda-sin-nombre/
+LOCATION:Red Poppy Art House
+DESCRIPTION:Banda Sin Nombre presents an evening of historic protest songs
+  and cantos alongside original music we’ve composed in the spirit of re
+ sistance. Your presence at this live recording will bring a collective en
+ ergy that we c\nhttps://missionlocal.org/event/red-poppy-art-house-banda-
+ sin-nombre/
+URL:https://missionlocal.org/event/red-poppy-art-house-banda-sin-nombre/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39183-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:Fog City Groove
@@ -1311,48 +387,78 @@ END:VEVENT
 BEGIN:VEVENT
 UID:w-the-lab-fargo-nissim-tbakhi-the-book-of-dust-2026-12-12@sf_familyeve
  nts
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T040000Z
 DTEND:20261213T050000Z
 SUMMARY:Fargo Nissim Tbakhi: The Book of Dust
 LOCATION:The Lab\, 2948 16th St
-DESCRIPTION:A live performance by Fargo Nissim Tbakhi titled The Book of D
- ust\; the listing gives no further detail about the program.\nhttps://www
- .thelab.org/
+DESCRIPTION:Fargo Nissim Tbakhi presents a show titled The Book of Dust\; 
+ the listing gives no further description.\nhttps://www.thelab.org/
 URL:https://www.thelab.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-888376-2026-12-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T050000Z
 DTEND:20261213T075900Z
 SUMMARY:Metalheadz: Goldie & Photek presented by Stamina & PW
 LOCATION:Public Works
-DESCRIPTION:Goldie and Photek headline a Metalheadz drum and bass night at
-  Public Works\, 21 and over\, with limited capacity.\nhttps://missionloca
- l.org/event/public-works-metalheadz-goldie-photek-presented-by-stamina-pw
- /
+DESCRIPTION:Saturday\, December 12th\, 9pm – 3am Full Space / 21+ / Limi
+ ted Capacity Want free entry? Check out the PW Union where members get ev
+ ent access\, drinks\, skip the line\, and more starting at just $12/month
+  or $10 with an ann\nhttps://missionlocal.org/event/public-works-metalhea
+ dz-goldie-photek-presented-by-stamina-pw/
 URL:https://missionlocal.org/event/public-works-metalheadz-goldie-photek-p
  resented-by-stamina-pw/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10042217-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T190000Z
 DTEND:20261213T200000Z
 SUMMARY:Fall Quarter Student Recital
 LOCATION:Community Music Center
-DESCRIPTION:Community Music Center students perform in an end-of-quarter r
- ecital showcasing their classes and private lessons.\nhttps://missionloca
- l.org/event/community-music-center-fall-quarter-student-recital/2026-12-1
- 3/1/
+DESCRIPTION:CMC musicians in the spotlight! The Mission District Branch wi
+ ll host end-of-quarter recitals for students enrolled in classes and priv
+ ate lessons (both branches welcome to participate) to showcase their hard
+  work in a s\nhttps://missionlocal.org/event/community-music-center-fall-
+ quarter-student-recital/2026-12-13/1/
 URL:https://missionlocal.org/event/community-music-center-fall-quarter-stu
  dent-recital/2026-12-13/1/
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-886965-2026-12-13@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Word for WordPlay presents: Winter Fam Jam!
+LOCATION:Z Space
+DESCRIPTION:Bring your holiday cheer\, let your imaginations run wild with
+  our creative art stations\, and put on your dancing feet for our special
+  Jingle Bell Rock experience. Enjoy some refreshments\, decorate some coo
+ kies\, have a (p\nhttps://missionlocal.org/event/z-space-word-for-wordpla
+ y-presents-winter-fam-jam/
+URL:https://missionlocal.org/event/z-space-word-for-wordplay-presents-wint
+ er-fam-jam/
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-885010-2026-12-13@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261213T200000Z
+DTEND:20261214T010000Z
+SUMMARY:Winter Art Market
+LOCATION:Artillery AG
+DESCRIPTION:✨ Save the date! Our Winter Art Market is coming to the Miss
+ ion District! 🤎Shop small\, support local artists\, and celebrate the 
+ season with us at Artillery AG! Join us Sunday\, December 13th\, from 12
+ –5 PM for an afternoon\nhttps://missionlocal.org/event/artillery-ag-win
+ ter-art-market/
+URL:https://missionlocal.org/event/artillery-ag-winter-art-market/
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-13-author-susanna-kwan-awake-floating-city@sf_familyevent
  s
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T220000Z
 DTEND:20261213T233000Z
 SUMMARY:Author: Susanna Kwan\, Awake in the Floating City
@@ -1365,7 +471,7 @@ URL:https://sfpl.org/events/2026/12/13/author-susanna-kwan-awake-floating-
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-13-presentation-owls-poetry-reading@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:OWLs Poetry Reading
@@ -1379,22 +485,38 @@ DESCRIPTION:Older Writer's Laboratory (OWL) members will read and share t
 URL:https://sfpl.org/events/2026/12/13/presentation-owls-poetry-reading
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-10042140-2026-12-13@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261213T220000Z
+DTEND:20261213T233000Z
+SUMMARY:The Revolutionary Nutcracker Sweetie – The Kidz Version!
+LOCATION:Dance Mission Theater
+DESCRIPTION:Dance Mission Theater’s Grrrl Brigade presents The Revolutio
+ nary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316
+  24th St\, SF Tickets now on-sale! SHOWTIMES: Thursday\, Dec 10 at 6pm 
+ – Open dress rehea\nhttps://missionlocal.org/event/dance-mission-theate
+ r-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-13/1/
+URL:https://missionlocal.org/event/dance-mission-theater-the-revolutionary
+ -nutcracker-sweetie-the-kidz-version/2026-12-13/1/
+END:VEVENT
+BEGIN:VEVENT
 UID:ml-10041105-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:Amy Oppenheimer – Looking For Justice (In All The Wrong Places)
 LOCATION:The Marsh
-DESCRIPTION:Amy Oppenheimer performs her solo show Looking For Justice (In
-  All The Wrong Places)\, directed by David Ford.\nhttps://missionlocal.or
- g/event/the-marsh-amy-oppenheimer-looking-for-justice-in-all-the-wrong-pl
- aces/2026-12-13/
+DESCRIPTION:Amy Oppenheimer’s Looking For Justice (In All The Wrong Plac
+ es) The Marsh San Francisco Main Stage November 29 – December 13\, 2026
+  Sundays at 5:00 pm Written & Performed by: Amy Oppenheimer Director: Dav
+ id Ford Performan\nhttps://missionlocal.org/event/the-marsh-amy-oppenheim
+ er-looking-for-justice-in-all-the-wrong-places/2026-12-13/
 URL:https://missionlocal.org/event/the-marsh-amy-oppenheimer-looking-for-j
  ustice-in-all-the-wrong-places/2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39185-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:Nashville Honeymoon
@@ -1408,33 +530,34 @@ URL:https://birdbeckett.com/event/nashville-honeymoon_2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39639-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T033000Z
-DTEND:20261214T053000Z
+DTEND:20261214T043000Z
 SUMMARY:Ella Dair Ensemble
 LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:Ella Dair is a NYC-based jazz vocalist. Originally from San Fr
- ancisco\, she started singing at a young age\, performing with many Bay A
- rea legends in her aunt’s swing band “Lavay Smith & Her Red Hot Skill
- et Lickers.” Ella \nhttps://birdbeckett.com/event/ella-dair_2026-12-13/
+DESCRIPTION:Ella Dair\, vocals\; Chris Siebert\, piano\; Marcus Shelby\, b
+ ass\; Alex Spoto\, fiddle Ella Dair is a NYC-based jazz vocalist. Origina
+ lly from San Francisco\, she started singing at a young age\, performing 
+ with many Bay Area le\nhttps://birdbeckett.com/event/ella-dair_2026-12-13
+ /
 URL:https://birdbeckett.com/event/ella-dair_2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-great-american-music-matt-hansen-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
 SUMMARY:MATT HANSEN
 LOCATION:Great American Music Hall\, 859 O'Farrell St
 DESCRIPTION:Singer/Songwriter at Great American Music Hall. With with Ashl
- ey Singh. Doors at 7:00PM / Show at 8:00PM. $20.25-$110.00.\nhttps://wl.s
- eetickets.us/event/matt-hansen/692696?afflky=GreatAmericanMusicHall
+ ey Singh. Doors at 7:00PM / Show at 8:00PM. $27.00-$30.00.\nhttps://wl.se
+ etickets.us/event/matt-hansen/692696?afflky=GreatAmericanMusicHall
 URL:https://wl.seetickets.us/event/matt-hansen/692696?afflky=GreatAmerican
  MusicHall
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2609-2026-12-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T040000Z
 DTEND:20261214T060000Z
 SUMMARY:Swervedriver raise at 35
@@ -1446,7 +569,7 @@ URL:https://www.theindependentsf.com/tm-event/swervedriver-raise-at-35/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-14-film-mildred-pierce@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
 SUMMARY:Film: Mildred Pierce
@@ -1459,8 +582,58 @@ DESCRIPTION:A single mother in Los Angeles during the Depression attempts
 URL:https://sfpl.org/events/2026/12/14/film-mildred-pierce
 END:VEVENT
 BEGIN:VEVENT
+UID:cal-emtqjbpkfmqt9j7touou8o2jo0-google-com@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261215T010000Z
+DTEND:20261215T030000Z
+SUMMARY:Aaron Haldiman
+LOCATION:The Drawing Room\, 599 Valencia St
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-890486-2026-12-14@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261215T020000Z
+DTEND:20261215T053000Z
+SUMMARY:Whole Fish\, Three Ways
+LOCATION:18 Reasons
+DESCRIPTION:A whole fish is a showstopping centerpiece to a holiday meal o
+ r really any meal! Knowing how to confidently season\, adorn\, roast\, pa
+ n sear\, and serve a whole fish is a wonderful skill to tuck into your ba
+ ck pocket and pu\nhttps://missionlocal.org/event/18-reasons-whole-fish-th
+ ree-ways/
+URL:https://missionlocal.org/event/18-reasons-whole-fish-three-ways/
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-10040222-2026-12-14@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261215T030000Z
+DTEND:20261215T060000Z
+SUMMARY:Karaoke: NIGHTZ @ Z
+LOCATION:Z Space
+DESCRIPTION:In Z Space’s Lobby Hosted by Charlie Gray Join us in the Z S
+ pace Lobby every second Monday of the month for YouTube Karaoke with our 
+ artistic community (that means you!). This ain’t your average Karaoke n
+ ight. Whether yo\nhttps://missionlocal.org/event/z-space-karaoke-nightz-z
+ /2026-12-14/
+URL:https://missionlocal.org/event/z-space-karaoke-nightz-z/2026-12-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:artists-television-a-18031-2026-12-14@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261215T030000Z
+DTEND:20261215T030000Z
+SUMMARY:Studio 26: Fantom Classroom of the Art Institute
+LOCATION:Artists' Television Access\, 992 Valencia St
+DESCRIPTION:A free seminar\, investigating the 16mm experimental films in 
+ the collection of the SFAI Legacy Foundation and Archive.\nhttps://www.at
+ asite.org/event/studio-26-fantom-classroom-of-the-art-institute-4/
+URL:https://www.atasite.org/event/studio-26-fantom-classroom-of-the-art-in
+ stitute-4/
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39801-2026-12-14@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:Virtual Poets: Kim Shuck hosts featured readers TBA + open mic
@@ -1473,7 +646,7 @@ URL:https://birdbeckett.com/event/virtual-poets_2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2795-2026-12-14@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261215T040000Z
 DTEND:20261215T060000Z
 SUMMARY:Willi Carlisle
@@ -1485,21 +658,22 @@ URL:https://www.theindependentsf.com/tm-event/willi-carlisle-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-110359-2026-12-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261215T210000Z
 DTEND:20261215T220000Z
 SUMMARY:Jeff Sanford’s Cartoon Jazz Orchestra: Trip Down Memory Lane
 LOCATION:JCCSF
-DESCRIPTION:Jeff Sanford's orchestra performs a program of cartoon music t
- hat blends classical\, jazz\, pop and folk styles.\nhttps://www.jccsf.org
- /event/jeff-sanfords-cartoon-jazz-orchestra-trip-down-memory-lane/
+DESCRIPTION:Jeff Sanford's Cartoon Jazz Orchestra performs a concert of cl
+ assic cartoon music blending classical\, jazz\, pop\, and folk.\nhttps://
+ www.jccsf.org/event/jeff-sanfords-cartoon-jazz-orchestra-trip-down-memory
+ -lane/
 URL:https://www.jccsf.org/event/jeff-sanfords-cartoon-jazz-orchestra-trip-
  down-memory-lane/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-15-film-my-life-zucchini-screening-and-discussion@sf_fami
  lyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261216T010000Z
 DTEND:20261216T033000Z
 SUMMARY:Film: My Life as a Zucchini\, Screening and Discussion
@@ -1516,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-15-film-living-harriet-tubman-post-film-discussion-and-qa
  @sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261216T020000Z
 DTEND:20261216T033000Z
 SUMMARY:Film: Living Harriet Tubman with Post-Film Discussion and Q&A
@@ -1529,8 +703,23 @@ URL:https://sfpl.org/events/2026/12/15/film-living-harriet-tubman-post-fil
  m-discussion-and-qa
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-890483-2026-12-15@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261216T020000Z
+DTEND:20261216T053000Z
+SUMMARY:Korean Dumplings to Ring in The New Year
+LOCATION:18 Reasons
+DESCRIPTION:There is nothing more important than starting the new year wit
+ h all the good fortune you can muster\, and this class will help you do j
+ ust that!! A bowl of Tteok Mandu Guk | 떡만두국 | dumpling and rice c
+ ake soup is the tradi\nhttps://missionlocal.org/event/18-reasons-korean-d
+ umplings-to-ring-in-the-new-year/
+URL:https://missionlocal.org/event/18-reasons-korean-dumplings-to-ring-in-
+ the-new-year/
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-40040-2026-12-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261216T030000Z
 DTEND:20261216T050000Z
 SUMMARY:Genny Lim 80th Birthday! Tuesday\, December 15th at 7pm
@@ -1543,9 +732,24 @@ DESCRIPTION:San Francisco Poet Laureate Genny Lim celebrates! poetry\, mus
 URL:https://birdbeckett.com/event/genny-lim-80th-birthday/
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-10042114-2026-12-15@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261216T030000Z
+DTEND:20261216T050000Z
+SUMMARY:Tuesday Night Lindy Hop and Balboa Classes
+LOCATION:Verdi Club
+DESCRIPTION:In December 2026\, the Woodchopper’s Ball is offering monthl
+ y class series in LINDY HOP and BALBOA. All December 2026 monthly class s
+ eries run on Tuesdays for 4 weeks: December 1\, 8\, 15\, and 22. The Wood
+ chopper’s Ball wil\nhttps://missionlocal.org/event/verdi-club-tuesday-n
+ ight-lindy-hop-and-balboa-classes-8/2026-12-15/
+URL:https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-and-
+ balboa-classes-8/2026-12-15/
+END:VEVENT
+BEGIN:VEVENT
 UID:vp-medicine-for-nightma-letter-writing-and-fundraiser-hosted-by--2026-
  12-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261216T030000Z
 DTEND:20261216T050000Z
 SUMMARY:Letter Writing and Fundraiser hosted by Prison Radio
@@ -1560,7 +764,7 @@ URL:https://www.medicinefornightmares.com/events/letter-writing-night-host
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8418-2026-12-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261216T040000Z
 DTEND:20261216T060000Z
 SUMMARY:Labiahead - California Tour 2026 - 2 Nights!
@@ -1572,8 +776,23 @@ URL:https://www.theindependentsf.com/tm-event/labiahead-california-tour-20
  26/
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-10040172-2026-12-16@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261216T160000Z
+DTEND:20261217T010000Z
+SUMMARY:Clases de Yoga
+LOCATION:The Women’s Building
+DESCRIPTION:¡Regresan nuestras clases de Yoga! Acompáñanos todos los mi
+ ércoles desde el 15 de julio\, de 2:00 a 3:00 PM\, en El Edificio de Muj
+ eres\, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar C
+ omunitario para Ment\nhttps://missionlocal.org/event/the-womens-building-
+ clases-de-yoga/2026-12-16/
+URL:https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026
+ -12-16/
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-16-film-christmas-story@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:Film: A Christmas Story
@@ -1586,7 +805,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cwc-the-longevity-trap-why-the-obsessive-pursuit-of-lo-2026-12-16@sf_f
  amilyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
 SUMMARY:The Longevity Trap: Why the Obsessive Pursuit of Longevity Is Maki
@@ -1600,7 +819,7 @@ URL:https://www.commonwealthclub.org/events/2026-12-16/longevity-trap-why-
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-16-book-club-ulloa-reading-corner@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:Book Club: Ulloa Reading Corner
@@ -1613,9 +832,24 @@ DESCRIPTION:We will be discussing Into Thin Air by Jon Krakauer. Meetings
 URL:https://sfpl.org/events/2026/12/16/book-club-ulloa-reading-corner
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-890480-2026-12-16@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261217T020000Z
+DTEND:20261217T053000Z
+SUMMARY:Holiday Cookies: Family Classics
+LOCATION:18 Reasons
+DESCRIPTION:‘Tis the season to waft in the sweet sugary aroma of freshly
+  baked cookies! Join Chef Gracie and Facility Manager\, Alex Bitker (who 
+ happens to be a pastry chef and life long baker)\, for an evening of baki
+ ng and feasting.\nhttps://missionlocal.org/event/18-reasons-holiday-cooki
+ es-family-classics/
+URL:https://missionlocal.org/event/18-reasons-holiday-cookies-family-class
+ ics/
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-16-performance-poets-jen-siraganians-everything-has-been-
  moved-even-dead@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T020000Z
 DTEND:20261217T033000Z
 SUMMARY:Performance: Poets on Jen Siraganian’s Everything Has Been Moved
@@ -1630,9 +864,25 @@ URL:https://sfpl.org/events/2026/12/16/performance-poets-jen-siraganians-e
  verything-has-been-moved-even-dead
 END:VEVENT
 BEGIN:VEVENT
+UID:cwc-should-huckleberry-finn-be-banned-from-our-schools-2026-12-16@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261217T020000Z
+DTEND:20261217T040000Z
+SUMMARY:Should Huckleberry Finn Be Banned from Our Schools — For Its Own
+  Good?
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:The Adventures of Huckleberry Finn has been in trouble almost 
+ from the moment Mark Twain published it\, first in Britain in 1884 and th
+ en in the United States in 1885.\nhttps://www.commonwealthclub.org/events
+ /2026-12-16/should-huckleberry-finn-be-banned-our-schools-its-own-good
+URL:https://www.commonwealthclub.org/events/2026-12-16/should-huckleberry-
+ finn-be-banned-our-schools-its-own-good
+END:VEVENT
+BEGIN:VEVENT
 UID:vp-medicine-for-nightma-two-chapbooks-disability-ecopoetics-armi-2026-
  12-16@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T030000Z
 DTEND:20261217T050000Z
 SUMMARY:Two Chapbooks: Disability\, Ecopoetics & Armistice
@@ -1648,13 +898,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-great-american-music-amigo-the-devil-solo--2026-12-16@sf_familyeven
  ts
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T040000Z
 DTEND:20261217T060000Z
 SUMMARY:Amigo the Devil [SOLO]
 LOCATION:Great American Music Hall\, 859 O'Farrell St
 DESCRIPTION:Singer/Songwriter at Great American Music Hall. With with Nate
-  Bergman. Doors at 7:00PM / Show at 8:00PM. $30.00-$45.00.\nhttps://wl.se
+  Bergman. Doors at 7:00PM / Show at 8:00PM. $40.00-$45.00.\nhttps://wl.se
  etickets.us/event/amigo-the-devil-solo/708933?afflky=GreatAmericanMusicHa
  ll
 URL:https://wl.seetickets.us/event/amigo-the-devil-solo/708933?afflky=Grea
@@ -1662,7 +912,7 @@ URL:https://wl.seetickets.us/event/amigo-the-devil-solo/708933?afflky=Grea
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-the-chapel-fred-barchetta-rush-tribute--2026-12-16@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T040000Z
 DTEND:20261217T060000Z
 SUMMARY:Fred Barchetta (Rush Tribute)
@@ -1675,7 +925,7 @@ URL:https://wl.seetickets.us/event/fred-barchetta-rush-tribute/711661?affl
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8452-2026-12-16@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261217T040000Z
 DTEND:20261217T060000Z
 SUMMARY:Labiahead - California Tour 2026 - 2 Nights!
@@ -1688,20 +938,21 @@ URL:https://www.theindependentsf.com/tm-event/labiahead-california-tour-20
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-888827-2026-12-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261218T010000Z
 DTEND:20261218T060000Z
 SUMMARY:The 4th Annual Bat Show 2026
 LOCATION:111 Minna Gallery
-DESCRIPTION:Studio Fallout and Alternative Tentacles present the 4th annua
- l Bat Show\, a punk art exhibition with Winston Smith's work.\nhttps://mi
- ssionlocal.org/event/111-minna-gallery-the-4th-annual-bat-show-2026/
+DESCRIPTION:Punk art and bat-themed works from Studio Fallout and Alternat
+ ive Tentacles\, featuring Winston Smith\, at 111 Minna Gallery's annual h
+ oliday show.\nhttps://missionlocal.org/event/111-minna-gallery-the-4th-an
+ nual-bat-show-2026/
 URL:https://missionlocal.org/event/111-minna-gallery-the-4th-annual-bat-sh
  ow-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-great-american-music-82major-2026-12-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261218T030000Z
 DTEND:20261218T050000Z
 SUMMARY:82MAJOR
@@ -1713,7 +964,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-speaking-axolotl-presents-osmani-ochoa-a-2026-
  12-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261218T030000Z
 DTEND:20261218T050000Z
 SUMMARY:Speaking Axolotl presents Osmani Ochoa & anhelo
@@ -1728,7 +979,7 @@ URL:https://www.medicinefornightmares.com/events/speaking-axolotl-presents
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39144-2026-12-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261218T033000Z
 DTEND:20261218T050000Z
 SUMMARY:Walker Talks
@@ -1741,7 +992,7 @@ URL:https://birdbeckett.com/event/walker-talks_2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8477-2026-12-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261218T040000Z
 DTEND:20261218T060000Z
 SUMMARY:The Polish Ambassador
@@ -1751,24 +1002,35 @@ DESCRIPTION:Live at The Independent. Doors 07:30 PM\, show 08:00 PM.\nhttp
 URL:https://www.theindependentsf.com/tm-event/the-polish-ambassador-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:cal-evt-i4mku73oh94vrjr-events-lu-ma@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
+SUMMARY:Friday Aperitivos @ The Fold
+LOCATION:The Fold\, 3359 26th St
+DESCRIPTION:Address: The Fold San Francisco\, CA United States  Hosted by 
+ The Fold SF\nhttps://luma.com/ihmxdrm1
+URL:https://luma.com/ihmxdrm1
+END:VEVENT
+BEGIN:VEVENT
 UID:w-acci-n-latina-juan-r-fuentes-gallery-acci-n-latina-kalw-pres-2026-12
  -18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T020000Z
 DTEND:20261219T060000Z
 SUMMARY:Acción Latina & KALW Present: Encuentro del Canto Popular 45th An
  niversary featuring Mireya Ramos
 LOCATION:Juan R. Fuentes Gallery\, 2958 24th St
-DESCRIPTION:Latin Grammy-winning Mireya Ramos joins La Misa Negra\, Gina M
- adrid & Audiopharmacy\, and DJ La Femme Papi for a music evening benefiti
- ng Acción Latina and El Tecolote.\nhttps://accionlatina.org/fuentesgalle
- ry/
+DESCRIPTION:Latin Grammy-winning musician Mireya Ramos joins La Misa Negra
+ \, Gina Madrid & Audiopharmacy\, and DJ La Femme Papi for a benefit conce
+ rt celebrating 45 years of unity and resistance.\nhttps://accionlatina.or
+ g/fuentesgallery/
 URL:https://accionlatina.org/fuentesgallery/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-the-chapel-45th-annual-encuentro-del-canto-popular--2026-12-18@sf_f
  amilyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:45th Annual Encuentro Del Canto Popular ft. Mireya Ramos
@@ -1783,7 +1045,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-other-dimensions-in-sound-presents-btk-b-2026-
  12-18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Other Dimensions in Sound presents BTK(Boyce\, Trinidad\, and Kier
@@ -1799,21 +1061,21 @@ URL:https://www.medicinefornightmares.com/events/8g5mxfzexl52lkm66jhmmyzkf
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39149-2026-12-18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:Scott Foster Combo
 LOCATION:Bird & Beckett Books\, 653 Chenery St
 DESCRIPTION:Guitarist Scott Foster performs with an ever evolving cast of 
- collaborators on the 3rd Friday of every month. $20 cover charge\; byob S
- tudents $10 For a reservation\, call the bookshop at 415-586-3733\nhttps:
- //birdbeckett.com/event/scott-foster_2026-12-18/
+ collaborators on the 3rd Friday of every month. Tonight\, Scott is joined
+  by long-time close collaborators Larry De La Cruz (sax)\, Dan Foltz (dru
+ ms) and a bass\nhttps://birdbeckett.com/event/scott-foster_2026-12-18/
 URL:https://birdbeckett.com/event/scott-foster_2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-great-american-music-the-mother-hips-annual-holiday-show-2026-12-18
  @sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T040000Z
 DTEND:20261219T060000Z
 SUMMARY:The Mother Hips Annual Holiday Show
@@ -1828,19 +1090,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:w-the-lab-whitney-johnson-lia-kohl-macie-stewart-marguerite-br-2026-12
  -18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T043000Z
 DTEND:20261219T063000Z
 SUMMARY:Whitney Johnson\, Lia Kohl\, Macie Stewart + Marguerite Brown
 LOCATION:The Lab\, 2948 16th St
-DESCRIPTION:A live show featuring Whitney Johnson\, Lia Kohl\, Macie Stewa
- rt and Marguerite Brown\, with tickets $23 and discounts for members.\nht
+DESCRIPTION:Whitney Johnson\, Lia Kohl\, Macie Stewart and Marguerite Brow
+ n perform a ticketed show\; the listing gives no further description.\nht
  tps://www.thelab.org/
 URL:https://www.thelab.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8420-2026-12-18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T050000Z
 DTEND:20261219T070000Z
 SUMMARY:Petey USA
@@ -1850,8 +1112,22 @@ DESCRIPTION:Live at The Independent. Doors 08:30 PM\, show 09:00 PM.\nhttp
 URL:https://www.theindependentsf.com/tm-event/petey-usa/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2026-12-19-film-project-hail-mary@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261219T210000Z
+DTEND:20261219T233000Z
+SUMMARY:Film: Project Hail Mary
+LOCATION:Mission Branch Library
+DESCRIPTION:In the near future\, astronaut Ryland Grace wakes from a coma 
+ afflicted with amnesia. He gradually remembers that he was sent to the Ta
+ u Ceti solar system\, 12 light-years from Earth\, to find a means of reve
+ rsing a solar dimming event that could cause the extinction of humanity.\
+ nhttps://sfpl.org/events/2026/12/19/film-project-hail-mary
+URL:https://sfpl.org/events/2026/12/19/film-project-hail-mary
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-19-workshop-improv-theatre@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T210000Z
 DTEND:20261219T223000Z
 SUMMARY:Improv Theatre
@@ -1865,35 +1141,21 @@ URL:https://sfpl.org/events/2026/12/19/workshop-improv-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-888379-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Celebrate POISON IVY #50 with cover artist Jessica Fong!
 LOCATION:Mission Comics & Art
-DESCRIPTION:Celebrate 50 issues of POISON IVY with cover artist Jessica Fo
- ng! Read a preview of this landmark issue at https://aiptcomics.com/2026/
- 11/25/dc-preview-poison-ivy-50/\nhttps://missionlocal.org/event/mission-c
- omics-art-celebrate-poison-ivy-50-with-cover-artist-jessica-fong/
+DESCRIPTION:A celebration of POISON IVY's 50th issue with cover artist Jes
+ sica Fong\, offering a conversation and preview at Mission Comics & Art.\
+ nhttps://missionlocal.org/event/mission-comics-art-celebrate-poison-ivy-5
+ 0-with-cover-artist-jessica-fong/
 URL:https://missionlocal.org/event/mission-comics-art-celebrate-poison-ivy
  -50-with-cover-artist-jessica-fong/
 END:VEVENT
 BEGIN:VEVENT
-UID:sfpl-2026-12-19-film-project-hail-mary@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261219T220000Z
-DTEND:20261220T003000Z
-SUMMARY:Film: Project Hail Mary
-LOCATION:Mission Branch Library
-DESCRIPTION:In the near future\, astronaut Ryland Grace wakes from a coma 
- afflicted with amnesia. He gradually remembers that he was sent to the Ta
- u Ceti solar system\, 12 light-years from Earth\, to find a means of reve
- rsing a solar dimming event that could cause the extinction of humanity.\
- nhttps://sfpl.org/events/2026/12/19/film-project-hail-mary
-URL:https://sfpl.org/events/2026/12/19/film-project-hail-mary
-END:VEVENT
-BEGIN:VEVENT
 UID:sfpl-2026-12-19-film-comfort-and-joy@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T230000Z
 DTEND:20261220T004500Z
 SUMMARY:Film: Comfort and Joy
@@ -1907,7 +1169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-19-presentation-living-poets-society-words-without-walls@
  sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T230000Z
 DTEND:20261220T003000Z
 SUMMARY:Living Poets Society — Words Without Walls
@@ -1923,7 +1185,7 @@ URL:https://sfpl.org/events/2026/12/19/presentation-living-poets-society-w
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-19-performance-khachapuri-trio@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261219T230000Z
 DTEND:20261220T000000Z
 SUMMARY:Performance: Khachapuri Trio
@@ -1936,51 +1198,34 @@ URL:https://sfpl.org/events/2026/12/19/performance-khachapuri-trio
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-885628-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T013000Z
 DTEND:20261220T053000Z
 SUMMARY:Holiday Dinner Dance Party w/ Halsey & The Hi-Hats
 LOCATION:Verdi Club
-DESCRIPTION:Halsey and the Hi-Hats playing the very best retro holiday son
- gs and other fun jazz favorites. Holiday Dinner Dance Party w/ Halsey & T
- he Hi-Hats The Hi-Hats’ Holiday Extravaganza: Have Yourself a Merry Lit
- tle Christmas \nhttps://missionlocal.org/event/verdi-club-holiday-dinner-
- dance-party-w-halsey-the-hi-hats/
+DESCRIPTION:Halsey and the Hi-Hats play retro holiday songs and jazz favor
+ ites for a dinner dance at the Verdi Club.\nhttps://missionlocal.org/even
+ t/verdi-club-holiday-dinner-dance-party-w-halsey-the-hi-hats/
 URL:https://missionlocal.org/event/verdi-club-holiday-dinner-dance-party-w
  -halsey-the-hi-hats/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10041989-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T020000Z
 DTEND:20261220T050000Z
 SUMMARY:Subliminal Sublime – Emily Fromm solo exhibit
 LOCATION:Moth Belly Gallery
-DESCRIPTION:Emily Fromm artist statement: Emily Fromm is a Bay Area artist
-  and muralist known for creating contemporary landscapes characterized by
-  bold\, clean lines and flat\, limited color palettes which tell the stor
- ies of our urb\nhttps://missionlocal.org/event/moth-belly-gallery-sublimi
- nal-sublime-emily-fromm-solo-exhibit/2026-12-19/
+DESCRIPTION:Solo exhibition by Bay Area muralist Emily Fromm\, known for b
+ old\, flat-color contemporary landscapes about urban life.\nhttps://missi
+ onlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-
+ exhibit/2026-12-19/
 URL:https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-e
  mily-fromm-solo-exhibit/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-890468-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261220T023000Z
-DTEND:20261220T053000Z
-SUMMARY:Frede Pop-Up – Winter Dinner
-LOCATION:18 Reasons
-DESCRIPTION:Frede is the new concept from Gaby Maeda and Blake Cole – th
- e magnificent duo behind the beloved Oakland queer bar\, Friends and Fami
- ly. Their new concept is all about fostering queer celebration\, savoring
-  elevated and in\nhttps://missionlocal.org/event/18-reasons-frede-pop-up-
- winter-dinner/
-URL:https://missionlocal.org/event/18-reasons-frede-pop-up-winter-dinner/
-END:VEVENT
-BEGIN:VEVENT
 UID:bird-beckett-books-39187-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Nick Otis
@@ -1993,9 +1238,21 @@ DESCRIPTION:Nick Otis is the scion of the great Johnny Otis clan\, carrier
 URL:https://birdbeckett.com/event/nick-otis_2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
+UID:rpah-18625-2026-12-19@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261220T033000Z
+DTEND:20261220T050000Z
+SUMMARY:Walking Water
+LOCATION:Red Poppy Art House\, 2698 Folsom St
+DESCRIPTION:An intimate performance at Red Poppy Art House\, a small Missi
+ on arts space\; advance tickets recommended.\nhttps://redpoppyarthouse.or
+ g/event/walking-water/
+URL:https://redpoppyarthouse.org/event/walking-water/
+END:VEVENT
+BEGIN:VEVENT
 UID:vp-great-american-music-the-mother-hips-annual-holiday-show-2026-12-19
  @sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
 SUMMARY:The Mother Hips Annual Holiday Show
@@ -2009,7 +1266,7 @@ URL:https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show/704
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-the-chapel-ramones-x-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T043000Z
 DTEND:20261220T063000Z
 SUMMARY:RAMONES X
@@ -2021,7 +1278,7 @@ URL:https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8577-2026-12-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261220T050000Z
 DTEND:20261220T070000Z
 SUMMARY:The Emo Night Tour
@@ -2034,36 +1291,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-great-american-music-the-mother-hips-annual-holiday-show-acou-2026-
  12-20@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
+DTSTAMP:20261211T071126Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
 SUMMARY:The Mother Hips Annual Holiday Show - Acoustic Matinee
 LOCATION:Great American Music Hall\, 859 O'Farrell St
 DESCRIPTION:Rock at Great American Music Hall. With with Anna Hillburg. Do
- ors at 12:00PM / Show at 1:00PM. $34.00-$37.00.\nhttps://wl.seetickets.us
- /event/the-mother-hips-annual-holiday-show-acoustic-matinee/704856?afflky
- =GreatAmericanMusicHall
+ ors at 1:00PM / Show at 2:00PM. $34.00-$37.00.\nhttps://wl.seetickets.us/
+ event/the-mother-hips-annual-holiday-show-acoustic-matinee/704856?afflky=
+ GreatAmericanMusicHall
 URL:https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show-aco
  ustic-matinee/704856?afflky=GreatAmericanMusicHall
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-890474-2026-12-20@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261221T000000Z
-DTEND:20261221T040000Z
-SUMMARY:Winter Solstice\, A Vegetarian Feast
-LOCATION:18 Reasons
-DESCRIPTION:One of the ways that our head chef\, Gracie\, connects to food
-  is through the season. During the darkest time of year\, savoring the gr
- ounding\, restorative\, hearty flavors of winter brings her great joy and
-  comfort. She hop\nhttps://missionlocal.org/event/18-reasons-winter-solst
- ice-a-vegetarian-feast/
-URL:https://missionlocal.org/event/18-reasons-winter-solstice-a-vegetarian
- -feast/
-END:VEVENT
-BEGIN:VEVENT
 UID:bird-beckett-books-39317-2026-12-20@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261221T010000Z
 DTEND:20261221T030000Z
 SUMMARY:Tony Johnson’s 230 Jones Street Literary Jazz Band
@@ -2078,7 +1320,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-bay-area-queer-open-mic-2026-12-20@sf_familyev
  ents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261221T020000Z
 DTEND:20261221T050000Z
 SUMMARY:Bay Area Queer Open Mic
@@ -2093,7 +1335,7 @@ URL:https://www.medicinefornightmares.com/events/wznyxhgjg7trwph8w24kzgr8f
 END:VEVENT
 BEGIN:VEVENT
 UID:vp-the-chapel-ramones-x-2026-12-20@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261221T043000Z
 DTEND:20261221T063000Z
 SUMMARY:RAMONES X
@@ -2106,7 +1348,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-22-film-my-man-godfrey-screening-and-discussion@sf_family
  events
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261223T010000Z
 DTEND:20261223T033000Z
 SUMMARY:Film: My Man Godfrey\, Screening and Discussion
@@ -2121,24 +1363,9 @@ URL:https://sfpl.org/events/2026/12/22/film-my-man-godfrey-screening-and-d
  iscussion
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10042115-2026-12-22@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261223T030000Z
-DTEND:20261223T050000Z
-SUMMARY:Tuesday Night Lindy Hop and Balboa Classes
-LOCATION:Verdi Club
-DESCRIPTION:In December 2026\, the Woodchopper’s Ball is offering monthl
- y class series in LINDY HOP and BALBOA. All December 2026 monthly class s
- eries run on Tuesdays for 4 weeks: December 1\, 8\, 15\, and 22. The Wood
- chopper’s Ball wil\nhttps://missionlocal.org/event/verdi-club-tuesday-n
- ight-lindy-hop-and-balboa-classes-8/2026-12-22/
-URL:https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-and-
- balboa-classes-8/2026-12-22/
-END:VEVENT
-BEGIN:VEVENT
 UID:vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2026-12-22@sf_family
  events
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261223T030000Z
 DTEND:20261223T050000Z
 SUMMARY:Kinam y Sabiduría Tolteca
@@ -2152,23 +1379,8 @@ URL:https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-
  4
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10040173-2026-12-23@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261223T160000Z
-DTEND:20261224T010000Z
-SUMMARY:Clases de Yoga
-LOCATION:The Women’s Building
-DESCRIPTION:¡Regresan nuestras clases de Yoga! Acompáñanos todos los mi
- ércoles desde el 15 de julio\, de 2:00 a 3:00 PM\, en El Edificio de Muj
- eres\, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar C
- omunitario para Ment\nhttps://missionlocal.org/event/the-womens-building-
- clases-de-yoga/2026-12-23/
-URL:https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026
- -12-23/
-END:VEVENT
-BEGIN:VEVENT
 UID:indy-8500-2026-12-23@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261224T040000Z
 DTEND:20261224T060000Z
 SUMMARY:Ray and Paul
@@ -2178,9 +1390,23 @@ DESCRIPTION:Live at The Independent. Doors 07:30 PM\, show 08:00 PM.\nhttp
 URL:https://www.theindependentsf.com/tm-event/ray-and-paul-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:vp-the-chapel-the-fabulous-bud-e-luv-christmas-extrava-2026-12-23@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261224T040000Z
+DTEND:20261224T060000Z
+SUMMARY:The Fabulous Bud E. Luv Christmas Extravaganza
+LOCATION:The Chapel\, 777 Valencia St
+DESCRIPTION:Classic Rock at The Chapel. With Lady OFLO. Doors at 7:00PM / 
+ Show at 8:00PM. All Ages.\nhttps://wl.seetickets.us/event/the-fabulous-bu
+ d-e-luv-christmas-extravaganza/710438?afflky=TheChapel
+URL:https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extrav
+ aganza/710438?afflky=TheChapel
+END:VEVENT
+BEGIN:VEVENT
 UID:vp-great-american-music-oakland-interfaith-gospel-choir-early-sh-2026-
  12-24@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261225T030000Z
 DTEND:20261225T050000Z
 SUMMARY:Oakland Interfaith Gospel Choir [EARLY SHOW]
@@ -2192,8 +1418,22 @@ URL:https://wl.seetickets.us/event/oakland-interfaith-gospel-choir-early-s
  how/705284?afflky=GreatAmericanMusicHall
 END:VEVENT
 BEGIN:VEVENT
+UID:vp-great-american-music-oakland-interfaith-gospel-choir-late-sho-2026-
+ 12-24@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261225T053000Z
+DTEND:20261225T073000Z
+SUMMARY:Oakland Interfaith Gospel Choir [LATE SHOW]
+LOCATION:Great American Music Hall\, 859 O'Farrell St
+DESCRIPTION:Gospel at Great American Music Hall. Doors at 9:00PM / Show at
+  9:30PM. $22.00-$25.00.\nhttps://wl.seetickets.us/event/oakland-interfait
+ h-gospel-choir-late-show/705283?afflky=GreatAmericanMusicHall
+URL:https://wl.seetickets.us/event/oakland-interfaith-gospel-choir-late-sh
+ ow/705283?afflky=GreatAmericanMusicHall
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-26-performance-storytime-grown-ups@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
 SUMMARY:Performance: Storytime for Grown-ups
@@ -2205,7 +1445,7 @@ URL:https://sfpl.org/events/2026/12/26/performance-storytime-grown-ups
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39189-2026-12-26@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261227T033000Z
 DTEND:20261227T053000Z
 SUMMARY:Duncan James Memorial Trio
@@ -2217,8 +1457,34 @@ DESCRIPTION:Larry Chinn\, piano\; Carla Kaufman\, bass\; Bob Blankenship\,
 URL:https://birdbeckett.com/event/duncan-james_2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
+UID:vp-the-chapel-chuck-prophet-2026-12-26@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261227T040000Z
+DTEND:20261227T060000Z
+SUMMARY:Chuck Prophet
+LOCATION:The Chapel\, 777 Valencia St
+DESCRIPTION:Alternative at The Chapel. With Kelly McFarling. Doors at 7:00
+ PM / Show at 8:00PM. All Ages.\nhttps://wl.seetickets.us/event/chuck-prop
+ het/706760?afflky=TheChapel
+URL:https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel
+END:VEVENT
+BEGIN:VEVENT
+UID:vp-great-american-music-jerry-s-middle-finger-2026-12-26@sf_familyeven
+ ts
+DTSTAMP:20261211T071126Z
+DTSTART:20261227T040000Z
+DTEND:20261227T060000Z
+SUMMARY:Jerry's Middle Finger
+LOCATION:Great American Music Hall\, 859 O'Farrell St
+DESCRIPTION:Jam Band at Great American Music Hall. Doors at 7:00PM / Show 
+ at 8:00PM. $34.00-$37.00.\nhttps://wl.seetickets.us/event/jerrys-middle-f
+ inger/701372?afflky=GreatAmericanMusicHall
+URL:https://wl.seetickets.us/event/jerrys-middle-finger/701372?afflky=Grea
+ tAmericanMusicHall
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39951-2026-12-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
 SUMMARY:Morning Ragas: Bansuri player Akshay Naresh\, with tabla accompani
@@ -2234,7 +1500,7 @@ URL:https://birdbeckett.com/event/morning-ragas-bansuri-player-akshay-nare
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39319-2026-12-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261228T010000Z
 DTEND:20261228T030000Z
 SUMMARY:Jam Session\, hosted by the Vince Lateano Trio
@@ -2248,7 +1514,7 @@ URL:https://birdbeckett.com/event/jam-session_2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39321-2026-12-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261228T033000Z
 DTEND:20261228T053000Z
 SUMMARY:Annette A Aguilar Beans on the Left
@@ -2261,8 +1527,22 @@ DESCRIPTION:Annette A Aguilar \, NYC Latin/Brazilian drummer with San Fran
 URL:https://birdbeckett.com/event/beans-on-the-left_2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
+UID:vp-great-american-music-jerry-s-middle-finger-2026-12-27@sf_familyeven
+ ts
+DTSTAMP:20261211T071126Z
+DTSTART:20261228T040000Z
+DTEND:20261228T060000Z
+SUMMARY:Jerry's Middle Finger
+LOCATION:Great American Music Hall\, 859 O'Farrell St
+DESCRIPTION:Jam Band at Great American Music Hall. Doors at 7:00PM / Show 
+ at 8:00PM. $34.00-$37.00.\nhttps://wl.seetickets.us/event/Jerrys-Middle-F
+ inger/701374?afflky=GreatAmericanMusicHall
+URL:https://wl.seetickets.us/event/Jerrys-Middle-Finger/701374?afflky=Grea
+ tAmericanMusicHall
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-28-film-repeat-performance@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261228T230000Z
 DTEND:20261229T004500Z
 SUMMARY:Film: Repeat Performance
@@ -2277,7 +1557,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-29-film-high-life-screening-and-discussion@sf_familyevent
  s
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
 SUMMARY:Film: High Life\, Screening and Discussion
@@ -2293,7 +1573,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2026-12-29@sf_family
  events
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261230T030000Z
 DTEND:20261230T050000Z
 SUMMARY:Kinam y Sabiduría Tolteca
@@ -2307,23 +1587,19 @@ URL:https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-
  5
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10040174-2026-12-30@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20261230T160000Z
-DTEND:20261231T010000Z
-SUMMARY:Clases de Yoga
-LOCATION:The Women’s Building
-DESCRIPTION:¡Regresan nuestras clases de Yoga! Acompáñanos todos los mi
- ércoles desde el 15 de julio\, de 2:00 a 3:00 PM\, en El Edificio de Muj
- eres\, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar C
- omunitario para Ment\nhttps://missionlocal.org/event/the-womens-building-
- clases-de-yoga/2026-12-30/
-URL:https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026
- -12-30/
+UID:vp-the-chapel-scientist-2026-12-30@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20261231T040000Z
+DTEND:20261231T060000Z
+SUMMARY:Scientist
+LOCATION:The Chapel\, 777 Valencia St
+DESCRIPTION:Reggae at The Chapel. Doors at 7:00PM / Show at 8:00PM. All Ag
+ es.\nhttps://wl.seetickets.us/event/scientist/714434?afflky=TheChapel
+URL:https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8665-2026-12-30@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261231T050000Z
 DTEND:20261231T070000Z
 SUMMARY:Thievery Corporation
@@ -2335,7 +1611,7 @@ URL:https://www.theindependentsf.com/tm-event/thievery-corporation-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-31-film-20-feet-stardom@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20261231T230000Z
 DTEND:20270101T004500Z
 SUMMARY:Film: 20 Feet from Stardom
@@ -2348,22 +1624,20 @@ URL:https://sfpl.org/events/2026/12/31/film-20-feet-stardom
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-885631-2026-12-31@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270101T033000Z
 DTEND:20270101T075900Z
 SUMMARY:New Year’s Eve Dinner Dance Party w/ The Cosmo Alleycats
 LOCATION:Verdi Club
-DESCRIPTION:Ring in the New Year with the sensational sounds of Cosmo Alle
- ycats and a delectable dinner by Chef Fernando Ochoa! New Year’s Eve Di
- nner Dance Party w/ The Cosmo Alleycats Ring in the New Year in classic S
- an Francisco s\nhttps://missionlocal.org/event/verdi-club-new-years-eve-d
- inner-dance-party-w-the-cosmo-alleycats/
+DESCRIPTION:Live band The Cosmo Alleycats plays a New Year's Eve dance par
+ ty with a dinner by Chef Fernando Ochoa.\nhttps://missionlocal.org/event/
+ verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/
 URL:https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-p
  arty-w-the-cosmo-alleycats/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8563-2026-12-31@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270101T050000Z
 DTEND:20270101T070000Z
 SUMMARY:Thievery Corporation
@@ -2376,7 +1650,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-02-workshop-national-aids-memorial-quilt-repair-and-panel
  -making-workshop@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270102T200000Z
 DTEND:20270103T000000Z
 SUMMARY:National AIDS Memorial Quilt Repair and Panel Making Workshop
@@ -2391,7 +1665,7 @@ URL:https://sfpl.org/events/2027/01/02/workshop-national-aids-memorial-qui
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-02-activity-improv-theatre@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270102T230000Z
 DTEND:20270103T003000Z
 SUMMARY:Improv Theatre
@@ -2405,7 +1679,7 @@ URL:https://sfpl.org/events/2027/01/02/activity-improv-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39964-2027-01-02@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270103T033000Z
 DTEND:20270103T053000Z
 SUMMARY:Noel Jewkes Septet
@@ -2415,7 +1689,7 @@ URL:https://birdbeckett.com/event/2027-01-02_noel-jewkes/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8578-2027-01-02@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270103T050000Z
 DTEND:20270103T070000Z
 SUMMARY:SHĀHERI
@@ -2427,7 +1701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-03-presentation-entering-dao-through-music-flow-zuowang@s
  f_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270103T220000Z
 DTEND:20270104T000000Z
 SUMMARY:Entering the Dao through Music — From Flow to Zuowang
@@ -2442,7 +1716,7 @@ URL:https://sfpl.org/events/2027/01/03/presentation-entering-dao-through-m
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38865-2027-01-03@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270104T010000Z
 DTEND:20270104T030000Z
 SUMMARY:Avotcja & Modúpue: afro-latin jazz and poetry
@@ -2455,23 +1729,8 @@ DESCRIPTION:Poet / Playwright / Essayist / Fiction Writer / Multi-Percussi
 URL:https://birdbeckett.com/event/avotcja-modupue_2027-01-03/
 END:VEVENT
 BEGIN:VEVENT
-UID:ml-10040894-2027-01-03@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20270104T030000Z
-DTEND:20270104T073000Z
-SUMMARY:1st Sundays in SF are for Salsa | Salsa Lesson & Party
-LOCATION:Verdi Club
-DESCRIPTION:🔥 FIRST SUNDAYS ARE FOR SALSA in SAN FRANCISCO! 🔥 Join u
- s Sunday\, October 4 at the Verdi Club for SF Salsa Social\, a night dedi
- cated to 100% Salsa & Mambo in San Francisco. Come dance\, meet new peopl
- e\, catch up with frie\nhttps://missionlocal.org/event/verdi-club-1st-sun
- days-in-sf-are-for-salsa-salsa-lesson-party/2027-01-03/
-URL:https://missionlocal.org/event/verdi-club-1st-sundays-in-sf-are-for-sa
- lsa-salsa-lesson-party/2027-01-03/
-END:VEVENT
-BEGIN:VEVENT
 UID:bird-beckett-books-39789-2027-01-03@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270104T040000Z
 DTEND:20270104T060000Z
 SUMMARY:Craig Handy Saxophone Masterclass\, with the Joe Warner Trio
@@ -2484,7 +1743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-04-book-club-golden-gate-valley-reading-circle@sf_familye
  vents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270104T230000Z
 DTEND:20270105T000000Z
 SUMMARY:Book Club: Golden Gate Valley Reading Circle
@@ -2500,7 +1759,7 @@ URL:https://sfpl.org/events/2027/01/04/book-club-golden-gate-valley-readin
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-05-film-47-screening-and-discussion@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270106T010000Z
 DTEND:20270106T033000Z
 SUMMARY:Film: The 47\, Screening and Discussion
@@ -2515,7 +1774,7 @@ URL:https://sfpl.org/events/2027/01/05/film-47-screening-and-discussion
 END:VEVENT
 BEGIN:VEVENT
 UID:cal-72d8318a-55ed-449d-abeb-711591271079@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270106T013000Z
 DTEND:20270106T030000Z
 SUMMARY:Build or Die: A Conversation with Ned Resnikoff
@@ -2529,8 +1788,20 @@ URL:https://www.spur.org/events/2027-01-05/build-or-die-conversation-ned-r
  esnikoff
 END:VEVENT
 BEGIN:VEVENT
+UID:cwc-ai-and-the-economy-with-sf-fed-s-mary-c-daly-2027-01-06@sf_familye
+ vents
+DTSTAMP:20261211T071126Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:AI and the Economy\, with SF Fed’s Mary C. Daly
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:A Commonwealth Club talk\; tickets and details on the event pa
+ ge.\nhttps://www.commonwealthclub.org/events
+URL:https://www.commonwealthclub.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:cal-5e15738c-1008-44d5-ab5d-5a940fe42bec@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270106T200000Z
 DTEND:20270106T211500Z
 SUMMARY:The Evidence on Community-Based Public Safety
@@ -2545,22 +1816,36 @@ URL:https://www.spur.org/events/2027-01-06/evidence-community-based-public
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111295-2027-01-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270106T210000Z
 DTEND:20270106T220000Z
 SUMMARY:Sephardic Women: Guardians of Culture & Tradition
 LOCATION:JCCSF
-DESCRIPTION:A talk on the stories\, songs and rituals of Sephardic women a
- nd their role in preserving their culture.\nhttps://www.jccsf.org/event/s
- ephardic-women-guardians-of-culture-and-tradition/
+DESCRIPTION:A talk exploring the stories\, songs\, and rituals of Sephardi
+ c women who preserved and revived their culture.\nhttps://www.jccsf.org/e
+ vent/sephardic-women-guardians-of-culture-and-tradition/
 URL:https://www.jccsf.org/event/sephardic-women-guardians-of-culture-and-t
  radition/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-06-performance-mutants-live@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270107T013000Z
+DTEND:20270107T021500Z
+SUMMARY:Performance: MUTANTS LIVE
+LOCATION:Main Library
+DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the Koret 
+ Auditorium stage as part of the opening reception of “ The Wild\, The B
+ eautiful\, and The Damned \,” celebrating the 1970's Bay Area music sce
+ ne through the eyes of photographer Larry Schorr.\nhttps://sfpl.org/event
+ s/2027/01/06/performance-mutants-live
+URL:https://sfpl.org/events/2027/01/06/performance-mutants-live
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2027-01-06-social-wild-beautiful-and-damned-opening-reception@sf_
  familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20270107T013000Z
+DTSTAMP:20261211T071126Z
+DTSTART:20270107T021500Z
 DTEND:20270107T033000Z
 SUMMARY:The Wild\, The Beautiful\, and The Damned Opening Reception
 LOCATION:Main Library
@@ -2573,7 +1858,7 @@ URL:https://sfpl.org/events/2027/01/06/social-wild-beautiful-and-damned-op
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39783-2027-01-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270107T030000Z
 DTEND:20270107T043000Z
 SUMMARY:Poets Lucille Lang Day & Lisa Rosenberg
@@ -2584,7 +1869,7 @@ URL:https://birdbeckett.com/event/poets-lucille-lang-day-lisa-rosenberg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8592-2027-01-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270107T040000Z
 DTEND:20270107T060000Z
 SUMMARY:Sab Star
@@ -2594,8 +1879,24 @@ DESCRIPTION:Live at The Independent. Doors 07:30 PM\, show 08:00 PM.\nhttp
 URL:https://www.theindependentsf.com/tm-event/sab-star/
 END:VEVENT
 BEGIN:VEVENT
+UID:cwc-michael-shellenberger-and-alex-gutentag-the-left-s-2027-01-07@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270108T013000Z
+DTEND:20270108T033000Z
+SUMMARY:Michael Shellenberger and Alex Gutentag: The Left’s War on Reali
+ ty
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:In The Left’s War on Reality\, Michael Shellenberger and Ale
+ x Gutentag\, two former progressives\, delve into the unsettling truth be
+ hind the left’s policies.\nhttps://www.commonwealthclub.org/events/2027
+ -01-07/michael-shellenberger-and-alex-gutentag-lefts-war-reality-0
+URL:https://www.commonwealthclub.org/events/2027-01-07/michael-shellenberg
+ er-and-alex-gutentag-lefts-war-reality-0
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2027-01-07-film-ali-and-cavett-tale-tapes@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270108T020000Z
 DTEND:20270108T034500Z
 SUMMARY:Film: Ali and Cavett: The Tale of the Tapes
@@ -2610,7 +1911,7 @@ URL:https://sfpl.org/events/2027/01/07/film-ali-and-cavett-tale-tapes
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38875-2027-01-07@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270108T030000Z
 DTEND:20270108T050000Z
 SUMMARY:POETS! Featured Readers + Open Mic
@@ -2622,7 +1923,7 @@ URL:https://birdbeckett.com/event/poets-open-mic_2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8422-2027-01-07@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270108T040000Z
 DTEND:20270108T060000Z
 SUMMARY:Live on the Stoop
@@ -2633,7 +1934,7 @@ URL:https://www.theindependentsf.com/tm-event/stoop-sessions-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2027-01-08-film-american-fiction@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270108T220000Z
 DTEND:20270109T000000Z
 SUMMARY:Film: American Fiction
@@ -2646,7 +1947,7 @@ URL:https://sfpl.org/events/2027/01/08/film-american-fiction
 END:VEVENT
 BEGIN:VEVENT
 UID:cal-uum8ip276v3arhljaradcqpg14-r20260801t010@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270109T020000Z
 DTEND:20270109T050000Z
 SUMMARY:NO COMMUNAL TABLE
@@ -2655,7 +1956,7 @@ DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38878-2027-01-08@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
 SUMMARY:Eric & the In Crowd
@@ -2669,7 +1970,7 @@ URL:https://birdbeckett.com/event/eric-the-in-crowd_2027-01-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2773-2027-01-08@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
 SUMMARY:Com Truise b2b Matthew Dear
@@ -2680,21 +1981,21 @@ URL:https://www.theindependentsf.com/tm-event/com-truise-b2b-matthew-dear/
 END:VEVENT
 BEGIN:VEVENT
 UID:ml-10041990-2027-01-09@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270110T020000Z
 DTEND:20270110T050000Z
 SUMMARY:Subliminal Sublime – Emily Fromm solo exhibit
 LOCATION:Moth Belly Gallery
-DESCRIPTION:Bay Area artist and muralist Emily Fromm presents contemporary
-  landscapes with bold lines and flat palettes that depict urban stories.\
- nhttps://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emi
- ly-fromm-solo-exhibit/2027-01-09/
+DESCRIPTION:Bay Area artist and muralist Emily Fromm presents a solo show 
+ of contemporary landscapes with bold lines and flat colors.\nhttps://miss
+ ionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo
+ -exhibit/2027-01-09/
 URL:https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-e
  mily-fromm-solo-exhibit/2027-01-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38881-2027-01-09@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270110T033000Z
 DTEND:20270110T053000Z
 SUMMARY:Yoav Konig Quartet featuring Kazemde George
@@ -2708,7 +2009,7 @@ URL:https://birdbeckett.com/event/yoav-konig-quartet_2027-01-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8494-2027-01-09@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270110T050000Z
 DTEND:20270110T070000Z
 SUMMARY:Scott Pemberton + The Westones + Boot Juice
@@ -2720,8 +2021,24 @@ URL:https://www.theindependentsf.com/tm-event/scott-pemberton-the-westones
  -boot-juice/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-10-author-shulami-sofia-oy-joy-making-best-rest-your-life
+ @sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270110T230000Z
+DTEND:20270111T000000Z
+SUMMARY:Author: Shulami Sofia\, From Oy to Joy—Making the Best of the Re
+ st of Your Life
+LOCATION:Main Library
+DESCRIPTION:Learn tips and techniques to help you feel and do better rega
+ rdless of circumstances\, with local author Shulamit Sofia\, MSW.\nhttps:
+ //sfpl.org/events/2027/01/10/author-shulami-sofia-oy-joy-making-best-rest
+ -your-life
+URL:https://sfpl.org/events/2027/01/10/author-shulami-sofia-oy-joy-making-
+ best-rest-your-life
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39459-2027-01-10@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270111T010000Z
 DTEND:20270111T030000Z
 SUMMARY:Nashville Honeymoon
@@ -2731,33 +2048,93 @@ DESCRIPTION:\nhttps://birdbeckett.com/event/nashville-honeymoon_2027-01-10
 URL:https://birdbeckett.com/event/nashville-honeymoon_2027-01-10/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-11-film-big-sleep@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270111T230000Z
+DTEND:20270112T010000Z
+SUMMARY:Film: The Big Sleep
+LOCATION:Golden Gate Valley Branch Library
+DESCRIPTION:A private investigator is hired by a retired general with two 
+ wayward daughters to locate his missing personal assistant. Directed by H
+ oward Hawks\, The Big Sleep stars Humphrey Bogart and Lauren Bacall. TV-P
+ G\, 114 mins.\, 1946. Closed captions (CC) in English.\nhttps://sfpl.org/
+ events/2027/01/11/film-big-sleep
+URL:https://sfpl.org/events/2027/01/11/film-big-sleep
+END:VEVENT
+BEGIN:VEVENT
+UID:cwc-mike-lynch-escape-from-alcatraz-part-ii-2027-01-11@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270112T013000Z
+DTEND:20270112T033000Z
+SUMMARY:Mike Lynch: Escape From Alcatraz—Part II
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:On June 6\, 2024\, Commonwealth Club World Affairs hosted Mike
+  Lynch and Ken Widner to discuss Ken’s uncles’ famous\, and assumed t
+ o be famously failed\, 1962 escape from Alcatraz.\nhttps://www.commonweal
+ thclub.org/events/2027-01-11/mike-lynch-escape-alcatraz-part-ii
+URL:https://www.commonwealthclub.org/events/2027-01-11/mike-lynch-escape-a
+ lcatraz-part-ii
+END:VEVENT
+BEGIN:VEVENT
 UID:jccsf-111316-2027-01-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270112T030000Z
 DTEND:20270112T053000Z
 SUMMARY:The Lonely Child
 LOCATION:JCCSF
 DESCRIPTION:A theatrical performance of a Yiddish lullaby story about a mo
- ther and child separated by war and their descendant's search.\nhttps://w
+ ther and child torn apart by war and a granddaughter's search.\nhttps://w
  ww.jccsf.org/event/the-lonely-child/
 URL:https://www.jccsf.org/event/the-lonely-child/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111169-2027-01-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270112T210000Z
 DTEND:20270112T223000Z
 SUMMARY:Understanding the Range of End-of-Life Choices in California
 LOCATION:JCCSF
 DESCRIPTION:A lecture explaining end-of-life healthcare options and what d
- ying on your own terms means in California.\nhttps://www.jccsf.org/event/
- understanding-the-range-of-end-of-life-choices-in-california/
+ ying on your own terms means under California law.\nhttps://www.jccsf.org
+ /event/understanding-the-range-of-end-of-life-choices-in-california/
 URL:https://www.jccsf.org/event/understanding-the-range-of-end-of-life-cho
  ices-in-california/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-12-film-suspiria-screening-and-discussion@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270113T010000Z
+DTEND:20270113T033000Z
+SUMMARY:Film: Suspiria\, Screening and Discussion
+LOCATION:North Beach Branch Library
+DESCRIPTION:Watch the weekly cinema screening of Suspiria \, followed by a
+  discussion with local photographer and film enthusiast\, Tommy Milutin. 
+ A young woman arrives at an elite ballet academy only to discover it hide
+ s a sinister supernatural secret behind a string of brutal murders.\nhttp
+ s://sfpl.org/events/2027/01/12/film-suspiria-screening-and-discussion
+URL:https://sfpl.org/events/2027/01/12/film-suspiria-screening-and-discuss
+ ion
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-12-author-mercilee-jenkins-words-you-cant-eat-public@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270113T013000Z
+DTEND:20270113T023000Z
+SUMMARY:Author: Mercilee Jenkins\, Words You Can't Eat in Public
+LOCATION:Eureka Valley Branch Library
+DESCRIPTION:Join poet Mercilee Jenkins for a reading from her new book\, W
+ ords You Can’t Eat in Public . Blending humor\, irony and personal refl
+ ection\, Jenkins explores identity\, friendship\, love and life’s unans
+ wered questions through twenty poems. Hear her share her work and the sto
+ ries behind the book. Dr.\nhttps://sfpl.org/events/2027/01/12/author-merc
+ ilee-jenkins-words-you-cant-eat-public
+URL:https://sfpl.org/events/2027/01/12/author-mercilee-jenkins-words-you-c
+ ant-eat-public
+END:VEVENT
+BEGIN:VEVENT
 UID:cal-ed20d4ed-76b9-4a7b-84fd-b6a888c2c70a@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270113T013000Z
 DTEND:20270113T030000Z
 SUMMARY:What Makes a Neighborhood Thrive? Measuring Vibrancy in San Franci
@@ -2771,8 +2148,69 @@ URL:https://www.spur.org/events/2027-01-12/what-makes-neighborhood-thrive-
  measuring-vibrancy-san-francisco
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-12-performance-page-page@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270113T020000Z
+DTEND:20270113T033000Z
+SUMMARY:Performance: On the Page\, Off the Page
+LOCATION:Park Branch Library
+DESCRIPTION:Listen and perform at our monthly poetry and music open mic se
+ ssion. Poetry Programs designed to celebrate the art of the poem\, includ
+ ing readings and talks. Many library programs are made possible through t
+ he generous support of the Friends of the San Francisco Public Library.\n
+ https://sfpl.org/events/2027/01/12/performance-page-page
+URL:https://sfpl.org/events/2027/01/12/performance-page-page
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-13-performance-san-francisco-symphonys-community-chamber@
+ sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270114T013000Z
+DTEND:20270114T023000Z
+SUMMARY:Performance: San Francisco Symphony's Community Chamber
+LOCATION:Ingleside Branch Library
+DESCRIPTION:Enjoy early evening music with San Francisco Symphony’s Comm
+ unity Chamber\, in concert. This program brings small ensembles to commun
+ ity spaces across San Francisco to provide community members an opportuni
+ ty to meet SF Symphony musicians and see them perform in an intimate sett
+ ing.\nhttps://sfpl.org/events/2027/01/13/performance-san-francisco-sympho
+ nys-community-chamber
+URL:https://sfpl.org/events/2027/01/13/performance-san-francisco-symphonys
+ -community-chamber
+END:VEVENT
+BEGIN:VEVENT
+UID:cwc-reinventing-local-government-in-the-bay-area-from--2027-01-13@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270114T013000Z
+DTEND:20270114T033000Z
+SUMMARY:Reinventing Local Government in the Bay Area: From Incremental Ref
+ orm to Systemic Change
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:Join us for "Reinventing Local Government in the Bay Area\," a
+  member-led forum program featuring Ben Rosenfield.\nhttps://www.commonwe
+ althclub.org/events/2027-01-13/reinventing-local-government-bay-area-incr
+ emental-reform-systemic-change
+URL:https://www.commonwealthclub.org/events/2027-01-13/reinventing-local-g
+ overnment-bay-area-incremental-reform-systemic-change
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-13-author-sung-sohn@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270114T020000Z
+DTEND:20270114T033000Z
+SUMMARY:Author: Sung Sohn
+LOCATION:Main Library
+DESCRIPTION:The Korean Independence Movement in San Francisco and Its Lega
+ cy (2025) provides a concise overview of Korean political landscape at th
+ e turn of the twentieth century\, with a focus on early Korean immigrants
+  in the San Francisco Bay Area.\nhttps://sfpl.org/events/2027/01/13/autho
+ r-sung-sohn
+URL:https://sfpl.org/events/2027/01/13/author-sung-sohn
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39787-2027-01-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270114T033000Z
 DTEND:20270114T033000Z
 SUMMARY:Poets Michael Schuffler and Yates cessna\, with introductions by A
@@ -2788,7 +2226,7 @@ URL:https://birdbeckett.com/event/poet-michael-schuffler-prose-writer-yate
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8604-2027-01-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270114T040000Z
 DTEND:20270114T060000Z
 SUMMARY:An Evening With Karl Denson's AfroSonic
@@ -2800,8 +2238,85 @@ URL:https://www.theindependentsf.com/tm-event/an-evening-with-karl-densons
  -afrosonic/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-14-dialogue-aging-and-dying-circle-normalizing-and-talkin
+ g-about-inevitable@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270114T230000Z
+DTEND:20270115T000000Z
+SUMMARY:Aging and Dying Circle—Normalizing and Talking about the Inevita
+ ble
+LOCATION:Glen Park Branch Library
+DESCRIPTION:Discover meaningful conversations about aging and end of life\
+ , embracing the joys\, frustrations\, memories\, and transitions we all f
+ ace. Engage with others in a supportive space of reflection and learning.
+  Led by Robin Lim-Healy\, Heartbridge End of Life Doula.\nhttps://sfpl.or
+ g/events/2027/01/14/dialogue-aging-and-dying-circle-normalizing-and-talki
+ ng-about-inevitable
+URL:https://sfpl.org/events/2027/01/14/dialogue-aging-and-dying-circle-nor
+ malizing-and-talking-about-inevitable
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-14-social-french-conversation@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270115T010000Z
+DTEND:20270115T020000Z
+SUMMARY:French Conversation
+LOCATION:Excelsior Branch Library
+DESCRIPTION:Improve your French in a fun\, relaxed space with other Franco
+ phones in a group facilitated by an advanced French learner. All skill le
+ vels are welcome\, some knowledge of French and a willingness to speak ar
+ e essential.\nhttps://sfpl.org/events/2027/01/14/social-french-conversati
+ on
+URL:https://sfpl.org/events/2027/01/14/social-french-conversation
+END:VEVENT
+BEGIN:VEVENT
+UID:cwc-chinese-americans-the-most-litigious-civilly-disob-2027-01-14@sf_f
+ amilyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270115T013000Z
+DTEND:20270115T033000Z
+SUMMARY:Chinese Americans: The Most Litigious\, Civilly Disobedient Americ
+ ans
+LOCATION:Commonwealth Club\, 110 The Embarcadero
+DESCRIPTION:David Y. Lei\, born in Taiwan\, immigrated to the United State
+ s in 1956.\nhttps://www.commonwealthclub.org/events/2027-01-14/chinese-am
+ ericans-most-litigious-civilly-disobedient-americans
+URL:https://www.commonwealthclub.org/events/2027-01-14/chinese-americans-m
+ ost-litigious-civilly-disobedient-americans
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-14-film-mahogany@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270115T014500Z
+DTEND:20270115T034500Z
+SUMMARY:Film: Mahogany
+LOCATION:Potrero Branch Library
+DESCRIPTION:Feel the poignancy of Diana Ross' bittersweet rendition of The
+ me from Mahogany\, while delighting in the exotic costumes that she desig
+ ned for her character\, Mahogany.\nhttps://sfpl.org/events/2027/01/14/fil
+ m-mahogany
+URL:https://sfpl.org/events/2027/01/14/film-mahogany
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-14-performance-kim-shucks-poem-jam-celebrates-iranian-ame
+ rican-poets@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270115T020000Z
+DTEND:20270115T031500Z
+SUMMARY:Performance: Kim Shuck's Poem Jam Celebrates Iranian American Poet
+ s
+LOCATION:Main Library
+DESCRIPTION:San Francisco Poet Laureate emerita Kim Shuck invites Dena Rod
+  and other Iranian American poets to read at SFPL’s monthly poetry read
+ ing. Kim Shuck was San Francisco’s seventh Poet Laureate.\nhttps://sfpl
+ .org/events/2027/01/14/performance-kim-shucks-poem-jam-celebrates-iranian
+ -american-poets
+URL:https://sfpl.org/events/2027/01/14/performance-kim-shucks-poem-jam-cel
+ ebrates-iranian-american-poets
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39461-2027-01-14@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270115T033000Z
 DTEND:20270115T053000Z
 SUMMARY:Freddie Bryant\, solo guitar
@@ -2814,7 +2329,7 @@ URL:https://birdbeckett.com/event/freddie-bryant_2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8632-2027-01-14@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270115T040000Z
 DTEND:20270115T060000Z
 SUMMARY:mayday mae!
@@ -2826,7 +2341,7 @@ URL:https://www.theindependentsf.com/tm-event/mayday-mae/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38883-2027-01-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270116T033000Z
 DTEND:20270116T053000Z
 SUMMARY:Scott Foster Combo
@@ -2839,7 +2354,7 @@ URL:https://birdbeckett.com/event/scott-foster_2027-01-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8448-2027-01-15@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270116T050000Z
 DTEND:20270116T070000Z
 SUMMARY:Sister Nancy & the Steady Rock Band
@@ -2851,7 +2366,7 @@ URL:https://www.theindependentsf.com/tm-event/sister-nancy-the-steady-rock
 END:VEVENT
 BEGIN:VEVENT
 UID:cal-7fj5lurmlmaj2o7ant9alhb43i-google-com@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270116T080000Z
 DTEND:20270125T080000Z
 SUMMARY:SF ART WEEK
@@ -2859,8 +2374,53 @@ LOCATION:The Drawing Room\, 599 Valencia St
 DESCRIPTION:
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2027-01-16-activity-drawing-film-holy-mountain@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Drawing From Film—The Holy Mountain
+LOCATION:Main Library
+DESCRIPTION:We'll be pausing Jodorowsky’s surrealist film\, The Holy Mou
+ ntain \, to draw striking frames. Prepare to draw odd images and surprisi
+ ng colors. Basic materials (pencils\, paper\, erasers) will be provided. 
+ You may bring your own materials\, but please no fume-creating paint or p
+ aint pens.\nhttps://sfpl.org/events/2027/01/16/activity-drawing-film-holy
+ -mountain
+URL:https://sfpl.org/events/2027/01/16/activity-drawing-film-holy-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-16-author-portia-elan-conversation-julia-vee@sf_familyeve
+ nts
+DTSTAMP:20261211T071126Z
+DTSTART:20270116T220000Z
+DTEND:20270116T233000Z
+SUMMARY:Author: Portia Elan in conversation with Julia Vee
+LOCATION:Main Library
+DESCRIPTION:Explore the themes and inspiration behind Homebound as author 
+ Portia Elan discusses her novel with Julia Vee. Together\, they delve int
+ o the book’s richly layered stories\, its exploration of humanity\, bel
+ onging\, and connection\, and the ideas that brought this imaginative tal
+ e to life.\nhttps://sfpl.org/events/2027/01/16/author-portia-elan-convers
+ ation-julia-vee
+URL:https://sfpl.org/events/2027/01/16/author-portia-elan-conversation-jul
+ ia-vee
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2027-01-16-film-frida@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270116T220000Z
+DTEND:20270117T000000Z
+SUMMARY:Film: Frida
+LOCATION:Mission Branch Library
+DESCRIPTION:Salma Hayek's Oscar-nominated performance drives this fascinat
+ ing biopic about Mexican surrealist Frida Kahlo and her fiery marriage to
+  fellow painter Diego Rivera (Alfred Molina).\nhttps://sfpl.org/events/20
+ 27/01/16/film-frida
+URL:https://sfpl.org/events/2027/01/16/film-frida
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-38885-2027-01-16@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270117T033000Z
 DTEND:20270117T053000Z
 SUMMARY:Sandor Y Su Mecanica: Cuban & traditional salsa\, Musica Tipica\, 
@@ -2875,7 +2435,7 @@ URL:https://birdbeckett.com/event/sandor-y-su-mecanica_2027-01-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8501-2027-01-16@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270117T050000Z
 DTEND:20270117T070000Z
 SUMMARY:Taper's Choice
@@ -2886,7 +2446,7 @@ URL:https://www.theindependentsf.com/tm-event/tapers-choice/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38888-2027-01-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270118T010000Z
 DTEND:20270118T030000Z
 SUMMARY:Vince Lateano Trio
@@ -2899,7 +2459,7 @@ URL:https://birdbeckett.com/event/vince-lateano_2027-01-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39757-2027-01-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270118T033000Z
 DTEND:20270118T033000Z
 SUMMARY:Tate Swindell/Thomas Antonic on Allen Ginsberg/William Burroughs
@@ -2914,7 +2474,7 @@ URL:https://birdbeckett.com/event/tate-swindell-thomas-antonic-on-allen-gi
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-7325-2027-01-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270118T040000Z
 DTEND:20270118T060000Z
 SUMMARY:STS9
@@ -2926,19 +2486,19 @@ URL:https://www.theindependentsf.com/tm-event/sts9/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111321-2027-01-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270120T033000Z
 DTEND:20270120T050000Z
 SUMMARY:Alicia Ostriker – Turn It & Turn It
 LOCATION:JCCSF
 DESCRIPTION:Poet and critic Alicia Ostriker discusses her new collection o
- n poetry\, midrash and the power of tradition.\nhttps://www.jccsf.org/eve
- nt/alicia-ostriker-turn-it-turn-it/
+ n poetry\, midrash\, and the power of tradition.\nhttps://www.jccsf.org/e
+ vent/alicia-ostriker-turn-it-turn-it/
 URL:https://www.jccsf.org/event/alicia-ostriker-turn-it-turn-it/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8650-2027-01-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270120T040000Z
 DTEND:20270120T060000Z
 SUMMARY:Rin
@@ -2949,20 +2509,35 @@ URL:https://www.theindependentsf.com/tm-event/rin/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111171-2027-01-20@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270120T210000Z
 DTEND:20270120T223000Z
 SUMMARY:French Jewish Directors: Film Noir & the Nazi Occupation
 LOCATION:JCCSF
-DESCRIPTION:A screening and discussion of film noir crime dramas by French
-  Jewish directors who also documented the Nazi occupation.\nhttps://www.j
- ccsf.org/event/french-jewish-directors-film-noir-the-nazi-occupation/
+DESCRIPTION:A screening and talk on film noir crime dramas by French Jewis
+ h directors who also documented the Nazi occupation.\nhttps://www.jccsf.o
+ rg/event/french-jewish-directors-film-noir-the-nazi-occupation/
 URL:https://www.jccsf.org/event/french-jewish-directors-film-noir-the-nazi
  -occupation/
 END:VEVENT
 BEGIN:VEVENT
+UID:bird-beckett-books-40101-2027-01-20@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270121T030000Z
+DTEND:20270121T043000Z
+SUMMARY:Author Event: Elaine Elinson and Monona Wali
+LOCATION:Bird & Beckett Books\, 653 Chenery St
+DESCRIPTION:Elaine Elinson\, a Bernal Heights neighbor\, presents her nove
+ l Radiant as the Stars. Monona Wali presents her novel SutraAmericana. Bo
+ th novels based on family histories: Wali’s on three generations of a f
+ amily that immig\nhttps://birdbeckett.com/event/author-event-elaine-elins
+ on-and-monona-wali/
+URL:https://birdbeckett.com/event/author-event-elaine-elinson-and-monona-w
+ ali/
+END:VEVENT
+BEGIN:VEVENT
 UID:indy-8637-2027-01-20@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270121T040000Z
 DTEND:20270121T060000Z
 SUMMARY:josh conway
@@ -2973,7 +2548,7 @@ URL:https://www.theindependentsf.com/tm-event/josh-conway/
 END:VEVENT
 BEGIN:VEVENT
 UID:cal-23746e4d-9f3c-4d87-a974-19ffe0ea418e@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Saving 4 Seconds Film Screening [New Date]
@@ -2988,7 +2563,7 @@ URL:https://www.spur.org/events/2027-01-21/saving-4-seconds-film-screening
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38890-2027-01-21@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270122T033000Z
 DTEND:20270122T050000Z
 SUMMARY:Walker Talks
@@ -3001,7 +2576,7 @@ URL:https://birdbeckett.com/event/walker-talks_2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8583-2027-01-21@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270122T040000Z
 DTEND:20270122T060000Z
 SUMMARY:The Stinkfoot Orchestra
@@ -3013,7 +2588,7 @@ URL:https://www.theindependentsf.com/tm-event/the-stinkfoot-orchestra/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8533-2027-01-22@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270123T050000Z
 DTEND:20270123T070000Z
 SUMMARY:The Brothers Comatose
@@ -3024,8 +2599,21 @@ DESCRIPTION:Live at The Independent (Two Nights!). Doors 08:30 PM\, show 0
 URL:https://www.theindependentsf.com/tm-event/the-brothers-comatose/
 END:VEVENT
 BEGIN:VEVENT
+UID:rpah-18565-2027-01-23@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270124T033000Z
+DTEND:20270124T050000Z
+SUMMARY:Banda Sin Nombre
+LOCATION:Red Poppy Art House\, 2698 Folsom St
+DESCRIPTION:SHOW POSTPONED TO JANUARY 23\, 2027 Due to a family emergency\
+ , the Banda Sin Nombre concert originally scheduled for December 12 has b
+ een rescheduled to Saturday\, January 23\, 2027. Advance tickets are avai
+ lable online . Y\nhttps://redpoppyarthouse.org/event/banda-sin-nombre/
+URL:https://redpoppyarthouse.org/event/banda-sin-nombre/
+END:VEVENT
+BEGIN:VEVENT
 UID:bird-beckett-books-39466-2027-01-23@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270124T033000Z
 DTEND:20270124T053000Z
 SUMMARY:Benny Amon’s New Orleans Pearls Mardi Gras Show
@@ -3038,7 +2626,7 @@ URL:https://birdbeckett.com/event/benny-amon_2027-01-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8535-2027-01-23@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270124T050000Z
 DTEND:20270124T070000Z
 SUMMARY:The Brothers Comatose
@@ -3049,23 +2637,35 @@ DESCRIPTION:Live at The Independent (Two Nights!). Doors 08:30 PM\, show 0
 URL:https://www.theindependentsf.com/tm-event/the-brothers-comatose-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:bird-beckett-books-40107-2027-01-24@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+SUMMARY:Saxophonist Donald Harrison Masterclass
+LOCATION:Bird & Beckett Books\, 653 Chenery St
+DESCRIPTION:The Joe Warner trio hosts the second of six saxophones masterc
+ lasses\, this one with saxophonist Donald Harrison.\nhttps://birdbeckett.
+ com/event/saxophonist-donald-harrison-masterclass/
+URL:https://birdbeckett.com/event/saxophonist-donald-harrison-masterclass/
+END:VEVENT
+BEGIN:VEVENT
 UID:jccsf-111310-2027-01-26@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270127T030000Z
 DTEND:20270127T043000Z
 SUMMARY:Marion Ein Lewin & Nadine Epstein – Inseparable: A Story of Surv
  ival
 LOCATION:JCCSF
-DESCRIPTION:Holocaust survivor Marion Ein Lewin\, one of few surviving twi
- ns\, recounts her family's journey from Bergen-Belsen to America with aut
- hor Nadine Epstein.\nhttps://www.jccsf.org/event/marion-ein-lewin-nadine-
- epstein-inseparable-a-story-of-survival/
+DESCRIPTION:Marion Ein Lewin\, one of few twins to survive the Nazi camps\
+ , and Nadine Epstein discuss her family's survival story.\nhttps://www.jc
+ csf.org/event/marion-ein-lewin-nadine-epstein-inseparable-a-story-of-surv
+ ival/
 URL:https://www.jccsf.org/event/marion-ein-lewin-nadine-epstein-inseparabl
  e-a-story-of-survival/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8502-2027-01-26@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270127T040000Z
 DTEND:20270127T060000Z
 SUMMARY:The Flatliners
@@ -3077,7 +2677,7 @@ URL:https://www.theindependentsf.com/tm-event/the-flatliners/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8519-2027-01-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270128T040000Z
 DTEND:20270128T060000Z
 SUMMARY:Mollie Elizabeth
@@ -3089,17 +2689,20 @@ URL:https://www.theindependentsf.com/tm-event/mollie-elizabeth/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39930-2027-01-28@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270129T033000Z
 DTEND:20270129T053000Z
-SUMMARY:Ray Skjelbred Trio
+SUMMARY:Ray Skjelbred Quartet
 LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:details tba\nhttps://birdbeckett.com/event/ray-skjelbred-trio/
+DESCRIPTION:Ray Skjelbred\, piano Katie Cavera\, guitar Clint Baker\, bass
+  Riley Baker\, drums Ray Skjelbred is an exemplary practitioner of classi
+ c Chicago style hot jazz\, with many decades of development and diversifi
+ cation from the m\nhttps://birdbeckett.com/event/ray-skjelbred-trio/
 URL:https://birdbeckett.com/event/ray-skjelbred-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8532-2027-01-28@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270129T040000Z
 DTEND:20270129T060000Z
 SUMMARY:City of the Sun
@@ -3111,7 +2714,7 @@ URL:https://www.theindependentsf.com/tm-event/city-of-the-sun-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39932-2027-01-29@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270130T010000Z
 DTEND:20270130T023000Z
 SUMMARY:California School Library Association Poetry Reading
@@ -3122,7 +2725,7 @@ URL:https://birdbeckett.com/event/csla-poetry-reading_2026-01-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39646-2027-01-29@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270130T033000Z
 DTEND:20270130T053000Z
 SUMMARY:Jinx Jones Jazz Trio
@@ -3133,7 +2736,7 @@ URL:https://birdbeckett.com/event/jinx-jones-jazz-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8580-2027-01-29@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270130T050000Z
 DTEND:20270130T070000Z
 SUMMARY:Jim E. Brown
@@ -3144,7 +2747,7 @@ URL:https://www.theindependentsf.com/tm-event/jim-e-brown/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38892-2027-01-30@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270131T033000Z
 DTEND:20270131T053000Z
 SUMMARY:Beth Schenck Saxophone Quartet
@@ -3157,7 +2760,7 @@ URL:https://birdbeckett.com/event/beth-schenck_2027-01-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39468-2027-01-31@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270201T010000Z
 DTEND:20270201T030000Z
 SUMMARY:Jam Session w/ Vince Lateano Trio
@@ -3171,7 +2774,7 @@ URL:https://birdbeckett.com/event/jam-session_2027-01-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8498-2027-01-31@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270201T040000Z
 DTEND:20270201T060000Z
 SUMMARY:Winona Fighter
@@ -3183,46 +2786,50 @@ URL:https://www.theindependentsf.com/tm-event/winona-fighter/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111483-2027-02-01@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270202T030000Z
 DTEND:20270202T043000Z
 SUMMARY:Daniel Grossman – Spies\, Lies & Diplomacy
 LOCATION:JCCSF
 DESCRIPTION:Former U.S. diplomat Daniel Grossman shares stories of KGB sur
- veillance\, encounters with Putin\, and the fight for Soviet Jews' freedo
- m.\nhttps://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/
+ veillance\, Putin encounters\, and the fight for Soviet Jewish freedom.\n
+ https://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/
 URL:https://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39680-2027-02-03@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270204T023000Z
 DTEND:20270204T040000Z
-SUMMARY:Glen Park History Project with Evelyn Rose
+SUMMARY:Glen Park History Project with Evelyn Rose presents “Sights and 
+ Sounds: Glen Park Histories Through the Lens and Microphone”
 LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:details tba\nhttps://birdbeckett.com/event/glen-park-history-p
- roject-with-evelyn-rose/
+DESCRIPTION:Those Eureka! moments of Glen Park’s many histories have bee
+ n uncovered using books\, journals\, newspapers\, and archives. Some of t
+ hose histories can be further enlivened and contextualized by audiovisual
+  and cinematic wo\nhttps://birdbeckett.com/event/glen-park-history-projec
+ t-with-evelyn-rose/
 URL:https://birdbeckett.com/event/glen-park-history-project-with-evelyn-ro
  se/
 END:VEVENT
 BEGIN:VEVENT
 UID:jccsf-111401-2027-02-03@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270204T030000Z
 DTEND:20270204T050000Z
 SUMMARY:Dov Waxman – The Question of Antisemitism: A Guide for a World D
  ivided by Israel-Palestine
 LOCATION:JCCSF
-DESCRIPTION:UCLA professor Dov Waxman discusses when criticism of Israel c
- rosses into antisemitism and the divisive debate around it.\nhttps://www.
- jccsf.org/event/dov-waxman-the-question-of-antisemitism-a-guide-for-a-wor
- ld-divided-by-israel-palestine/
+DESCRIPTION:UCLA professor Dov Waxman examines where criticism of Israel c
+ rosses into antisemitism\, in a talk on a divisive issue.\nhttps://www.jc
+ csf.org/event/dov-waxman-the-question-of-antisemitism-a-guide-for-a-world
+ -divided-by-israel-palestine/
 URL:https://www.jccsf.org/event/dov-waxman-the-question-of-antisemitism-a-
  guide-for-a-world-divided-by-israel-palestine/
 END:VEVENT
 BEGIN:VEVENT
 UID:cal-bfe8420a-ab25-4684-91ec-0d70c886980d@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270205T020000Z
 DTEND:20270205T033000Z
 SUMMARY:Oakland City Trivia
@@ -3235,7 +2842,7 @@ URL:https://www.spur.org/events/2027-02-04/oakland-city-trivia
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38901-2027-02-04@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270205T030000Z
 DTEND:20270205T050000Z
 SUMMARY:POETS! Featured Readers + Open Mic
@@ -3247,7 +2854,7 @@ URL:https://birdbeckett.com/event/poets-open-mic_2027-02-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8504-2027-02-04@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270205T040000Z
 DTEND:20270205T060000Z
 SUMMARY:Lotus
@@ -3258,7 +2865,7 @@ URL:https://www.theindependentsf.com/tm-event/lotus/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39682-2027-02-05@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270206T033000Z
 DTEND:20270206T053000Z
 SUMMARY:Dymaxion Trio: Ackley / Schmitt / Brandt
@@ -3270,7 +2877,7 @@ URL:https://birdbeckett.com/event/dymaxion-trio_2027-02-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-1750-2027-02-05@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270206T040000Z
 DTEND:20270206T060000Z
 SUMMARY:Odezenne
@@ -3281,7 +2888,7 @@ URL:https://www.theindependentsf.com/tm-event/odezenne/
 END:VEVENT
 BEGIN:VEVENT
 UID:mapp-2027-02-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270207T020000Z
 DTEND:20270207T060000Z
 SUMMARY:MAPP: Mission Arts & Performance Project
@@ -3294,18 +2901,32 @@ URL:https://www.redpoppyarthouse.org/tag/mission-arts-performance-project/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39684-2027-02-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270207T033000Z
 DTEND:20270207T053000Z
-SUMMARY:Carlo Robano Quartet
+SUMMARY:Carlo Rabano Quintet
 LOCATION:Bird & Beckett Books\, 653 Chenery St
-DESCRIPTION:details tba\nhttps://birdbeckett.com/event/carlo-robano_2027-0
- 2-06/
+DESCRIPTION:Carlo Rabano\, trombone Lucas Davis\, trumpet Brahm Sasner\, p
+ iano Alan Jones\, bass Miles Turk\, drums $25 cover charge / byob. Studen
+ ts $10. cash at the door\, please! For a reservation\, call the bookshop 
+ at 415-586-3733.\nhttps://birdbeckett.com/event/carlo-robano_2027-02-06/
 URL:https://birdbeckett.com/event/carlo-robano_2027-02-06/
 END:VEVENT
 BEGIN:VEVENT
+UID:vp-the-chapel-marty-o-reilly-2027-02-06@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270207T043000Z
+DTEND:20270207T063000Z
+SUMMARY:Marty O’Reilly
+LOCATION:The Chapel\, 777 Valencia St
+DESCRIPTION:Alternative at The Chapel. Doors at 7:30PM / Show at 8:30PM. A
+ ll Ages.\nhttps://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheC
+ hapel
+URL:https://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheChapel
+END:VEVENT
+BEGIN:VEVENT
 UID:indy-8432-2027-02-06@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270207T050000Z
 DTEND:20270207T070000Z
 SUMMARY:Romare (Live + DJ)
@@ -3316,7 +2937,7 @@ URL:https://www.theindependentsf.com/tm-event/romare-live-dj/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39115-2027-02-07@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270208T010000Z
 DTEND:20270208T030000Z
 SUMMARY:Next Gen Jam w/ Armaan Mishra Quartet
@@ -3329,7 +2950,7 @@ URL:https://birdbeckett.com/event/next-gen-jam_2026-02-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39934-2027-02-08@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270209T023000Z
 DTEND:20270209T043000Z
 SUMMARY:Saxophone Masterclass\, with the Joe Warner Trio
@@ -3340,7 +2961,7 @@ URL:https://birdbeckett.com/event/sax-masterclass_2026-02-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8644-2027-02-08@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270209T040000Z
 DTEND:20270209T060000Z
 SUMMARY:BabyTron
@@ -3351,7 +2972,7 @@ URL:https://www.theindependentsf.com/tm-event/babytron/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8574-2027-02-09@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270210T040000Z
 DTEND:20270210T060000Z
 SUMMARY:Two Gallants
@@ -3363,7 +2984,7 @@ URL:https://www.theindependentsf.com/tm-event/two-gallants-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8557-2027-02-10@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270211T040000Z
 DTEND:20270211T060000Z
 SUMMARY:Two Gallants: Two-Day Pass
@@ -3375,7 +2996,7 @@ URL:https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39686-2027-02-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270212T033000Z
 DTEND:20270212T053000Z
 SUMMARY:Sukhawat Ali Khan Sufi Ensemble
@@ -3389,7 +3010,7 @@ URL:https://birdbeckett.com/event/sukhawat-ali-khan_2027-02-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8560-2027-02-11@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270212T040000Z
 DTEND:20270212T060000Z
 SUMMARY:Two Gallants
@@ -3400,7 +3021,7 @@ URL:https://www.theindependentsf.com/tm-event/two-gallants-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39688-2027-02-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270213T033000Z
 DTEND:20270213T053000Z
 SUMMARY:Brian Melvin Trio
@@ -3411,7 +3032,7 @@ URL:https://birdbeckett.com/event/brian-melvin_2027-02-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8442-2027-02-12@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270213T050000Z
 DTEND:20270213T070000Z
 SUMMARY:Ely Oaks
@@ -3422,7 +3043,7 @@ URL:https://www.theindependentsf.com/tm-event/ely-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39886-2027-02-13@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270214T033000Z
 DTEND:20270214T053000Z
 SUMMARY:Kazemde George / Kai Lyons
@@ -3434,7 +3055,7 @@ URL:https://birdbeckett.com/event/kazemde-george-kai-lyons/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8424-2027-02-14@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270215T040000Z
 DTEND:20270215T060000Z
 SUMMARY:Ikkimel
@@ -3446,7 +3067,7 @@ URL:https://www.theindependentsf.com/tm-event/ikkimel/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8569-2027-02-17@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270218T040000Z
 DTEND:20270218T060000Z
 SUMMARY:CODEFENDANTS + Jakob Nowell and THE CASTLE
@@ -3459,7 +3080,7 @@ URL:https://www.theindependentsf.com/tm-event/codefendants-jakob-nowell-an
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39936-2027-02-18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270219T033000Z
 DTEND:20270219T050000Z
 SUMMARY:Walker Talks…on topics tba
@@ -3472,7 +3093,7 @@ URL:https://birdbeckett.com/event/walker-talks_2027-02-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8672-2027-02-18@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270219T040000Z
 DTEND:20270219T060000Z
 SUMMARY:Empress Of
@@ -3483,7 +3104,7 @@ URL:https://www.theindependentsf.com/tm-event/empress-of/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38915-2027-02-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270220T033000Z
 DTEND:20270220T053000Z
 SUMMARY:Scott Foster Combo
@@ -3494,20 +3115,8 @@ DESCRIPTION:Guitarist Scott Foster performs with an ever evolving cast of
 URL:https://birdbeckett.com/event/scott-foster_2027-02-19/
 END:VEVENT
 BEGIN:VEVENT
-UID:vp-the-chapel-sun-ra-arkestra-2027-02-19@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20270220T043000Z
-DTEND:20270220T063000Z
-SUMMARY:SUN RA ARKESTRA
-LOCATION:The Chapel\, 777 Valencia St
-DESCRIPTION:Jazz at The Chapel. With Travel the Spaceways. Doors at 7:30PM
-  / Show at 8:30PM. All Ages.\nhttps://wl.seetickets.us/event/sun-ra-arkes
- tra/713260?afflky=TheChapel
-URL:https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel
-END:VEVENT
-BEGIN:VEVENT
 UID:indy-7744-2027-02-19@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270220T050000Z
 DTEND:20270220T070000Z
 SUMMARY:Fink
@@ -3518,7 +3127,7 @@ URL:https://www.theindependentsf.com/tm-event/fink/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39690-2027-02-20@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270221T033000Z
 DTEND:20270221T053000Z
 SUMMARY:Trio Pezano: Noertker / Peterson / Zamula
@@ -3528,20 +3137,8 @@ DESCRIPTION:Jim Peterson\, woodwinds\; Annalise Zamula\, woodwinds\; Bill
 URL:https://birdbeckett.com/event/trio-pezano_2027-02-20/
 END:VEVENT
 BEGIN:VEVENT
-UID:vp-the-chapel-sun-ra-arkestra-2027-02-20@sf_familyevents
-DTSTAMP:20261205T215900Z
-DTSTART:20270221T043000Z
-DTEND:20270221T063000Z
-SUMMARY:SUN RA ARKESTRA
-LOCATION:The Chapel\, 777 Valencia St
-DESCRIPTION:Jazz at The Chapel. With featuring the music of John Coltrane.
-  Doors at 7:30PM / Show at 8:30PM. All Ages.\nhttps://wl.seetickets.us/ev
- ent/sun-ra-arkestra/713261?afflky=TheChapel
-URL:https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel
-END:VEVENT
-BEGIN:VEVENT
 UID:bird-beckett-books-39692-2027-02-21@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270222T010000Z
 DTEND:20270222T030000Z
 SUMMARY:Tony Johnson’s 230 Jones Street Literary Jazz Band
@@ -3554,7 +3151,7 @@ URL:https://birdbeckett.com/event/tony-johnson_2027-02-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8470-2027-02-21@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270222T040000Z
 DTEND:20270222T060000Z
 SUMMARY:Bella Poarch
@@ -3566,7 +3163,7 @@ URL:https://www.theindependentsf.com/tm-event/bella-poarch/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8536-2027-02-22@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270223T033000Z
 DTEND:20270223T053000Z
 SUMMARY:Lady Radiator
@@ -3578,7 +3175,7 @@ URL:https://www.theindependentsf.com/tm-event/lady-radiator/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8616-2027-02-23@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270224T040000Z
 DTEND:20270224T060000Z
 SUMMARY:Amira Elfeky
@@ -3590,7 +3187,7 @@ URL:https://www.theindependentsf.com/tm-event/amira-elfeky/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2643-2027-02-24@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270225T040000Z
 DTEND:20270225T060000Z
 SUMMARY:Way Dynamic
@@ -3602,7 +3199,7 @@ URL:https://www.theindependentsf.com/tm-event/way-dynamic/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8555-2027-02-25@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270226T040000Z
 DTEND:20270226T060000Z
 SUMMARY:Asaf Avidan
@@ -3614,7 +3211,7 @@ URL:https://www.theindependentsf.com/tm-event/asaf-avidan/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39464-2027-02-26@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270227T033000Z
 DTEND:20270227T053000Z
 SUMMARY:The Lenny Carlson Music Collective
@@ -3628,7 +3225,7 @@ URL:https://birdbeckett.com/event/lenny-carlson_2027-02-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8458-2027-02-26@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270227T050000Z
 DTEND:20270227T070000Z
 SUMMARY:Jack Kays and his Band
@@ -3639,7 +3236,7 @@ URL:https://www.theindependentsf.com/tm-event/jack-kays/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39889-2027-02-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270228T033000Z
 DTEND:20270228T053000Z
 SUMMARY:Saul Sierra Quartet
@@ -3651,7 +3248,7 @@ URL:https://birdbeckett.com/event/saul-sierra-quartet/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8600-2027-02-27@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270228T050000Z
 DTEND:20270228T070000Z
 SUMMARY:MC4D
@@ -3662,7 +3259,7 @@ URL:https://www.theindependentsf.com/tm-event/mc4d/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39694-2027-02-28@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270301T010000Z
 DTEND:20270301T030000Z
 SUMMARY:Jam session hosted by the Vince Lateano Trio
@@ -3676,7 +3273,7 @@ URL:https://birdbeckett.com/event/jam-session_2027-02-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-40055-2027-02-28@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270301T033000Z
 DTEND:20270301T053000Z
 SUMMARY:Idris Ackamoor & the Pyramids
@@ -3690,7 +3287,7 @@ URL:https://birdbeckett.com/event/idris-ackamoor-the-pyramids/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8428-2027-03-01@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270302T040000Z
 DTEND:20270302T060000Z
 SUMMARY:Valley
@@ -3701,7 +3298,7 @@ URL:https://www.theindependentsf.com/tm-event/valley/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8529-2027-03-02@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270303T040000Z
 DTEND:20270303T060000Z
 SUMMARY:Vincent Lima
@@ -3713,7 +3310,7 @@ URL:https://www.theindependentsf.com/tm-event/vincent-lima-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-8525-2027-03-03@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270304T040000Z
 DTEND:20270304T060000Z
 SUMMARY:Tommy Lefroy
@@ -3724,7 +3321,7 @@ URL:https://www.theindependentsf.com/tm-event/tommy-lefroy/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-38903-2027-03-04@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270305T030000Z
 DTEND:20270305T050000Z
 SUMMARY:POETS! Featured Readers + Open Mic
@@ -3736,7 +3333,7 @@ URL:https://birdbeckett.com/event/poets-open-mic_2027-03-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:bird-beckett-books-39696-2027-03-05@sf_familyevents
-DTSTAMP:20261205T215900Z
+DTSTAMP:20261211T071126Z
 DTSTART:20270306T033000Z
 DTEND:20270306T053000Z
 SUMMARY:Hal Richards Quintet
@@ -3745,5 +3342,76 @@ DESCRIPTION:Hal Richards\, reeds\; Henry Hung\, trumpet\; Rumi Abe\, piano
  \; Ron Belcher\, bass\; tbd\, drums\nhttps://birdbeckett.com/event/hal-ri
  chards_2027-03-05/
 URL:https://birdbeckett.com/event/hal-richards_2027-03-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-8694-2027-03-05@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270306T050000Z
+DTEND:20270306T070000Z
+SUMMARY:Mild Universe
+LOCATION:The Independent\, 628 Divisadero St
+DESCRIPTION:Live at The Independent. Doors 08:30 PM\, show 09:00 PM.\nhttp
+ s://www.theindependentsf.com/tm-event/mild-universe/
+URL:https://www.theindependentsf.com/tm-event/mild-universe/
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-8439-2027-03-06@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270307T050000Z
+DTEND:20270307T070000Z
+SUMMARY:Rayland Baxter
+LOCATION:The Independent\, 628 Divisadero St
+DESCRIPTION:Live at The Independent (The True Violet Tour). Doors 08:30 PM
+ \, show 09:00 PM.\nhttps://www.theindependentsf.com/tm-event/rayland-baxt
+ er/
+URL:https://www.theindependentsf.com/tm-event/rayland-baxter/
+END:VEVENT
+BEGIN:VEVENT
+UID:bird-beckett-books-39452-2027-03-07@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270308T010000Z
+DTEND:20270308T030000Z
+SUMMARY:Next Gen Jam w/ Bishop O’Dowd Jazz Ensemble
+LOCATION:Bird & Beckett Books\, 653 Chenery St
+DESCRIPTION:On the 1st Sunday of every month\, bands of local youth\, ofte
+ n fielded from one or another of the many fine music programs in colleges
+  and high schools in San Francisco and around the bay\, perform a set\, t
+ hen host a stude\nhttps://birdbeckett.com/event/next-gen-jam_2027-03-07/
+URL:https://birdbeckett.com/event/next-gen-jam_2027-03-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-8489-2027-03-07@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270308T040000Z
+DTEND:20270308T060000Z
+SUMMARY:Danielle Ponder
+LOCATION:The Independent\, 628 Divisadero St
+DESCRIPTION:Live at The Independent (Everything Has Changed: The Tour). Do
+ ors 07:30 PM\, show 08:00 PM.\nhttps://www.theindependentsf.com/tm-event/
+ danielle-ponder/
+URL:https://www.theindependentsf.com/tm-event/danielle-ponder/
+END:VEVENT
+BEGIN:VEVENT
+UID:bird-beckett-books-39938-2027-03-08@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270309T023000Z
+DTEND:20270309T043000Z
+SUMMARY:James Carter Saxophone Masterclass\, with the Joe Warner Trio
+LOCATION:Bird & Beckett Books\, 653 Chenery St
+DESCRIPTION:\nhttps://birdbeckett.com/event/james-carter-sax-masterclass_2
+ 026-03-08/
+URL:https://birdbeckett.com/event/james-carter-sax-masterclass_2026-03-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:indy-2696-2027-03-09@sf_familyevents
+DTSTAMP:20261211T071126Z
+DTSTART:20270310T040000Z
+DTEND:20270310T060000Z
+SUMMARY:strongboi - MOVED TO CASTRO THEATRE
+LOCATION:The Independent\, 628 Divisadero St
+DESCRIPTION:Live at The Independent (the fall tour - MOVED TO CASTRO THEAT
+ RE). Doors 07:30 PM\, show 08:00 PM.\nhttps://www.theindependentsf.com/tm
+ -event/strongboi/
+URL:https://www.theindependentsf.com/tm-event/strongboi/
 END:VEVENT
 END:VCALENDAR
