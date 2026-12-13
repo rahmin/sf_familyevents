@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T23:11-08:00",
- "coverage": "Dec 10–Mar 10",
+ "generated": "2026-12-12T21:45-08:00",
+ "coverage": "Dec 12–Mar 12",
  "sources": [
   "SF Public Library (adult programs)",
   "Calendar feeds (Luma, SPUR and others)",
@@ -21,10 +21,10 @@
  ],
  "events": [
   {
-   "id": "cmc-coro-de-camara-guitar-ensemble-fall-concert-2026-12-10",
+   "id": "cmc-ymp-mdymp-fall-concerts-3-2026-12-12",
    "kind": "event",
    "source": "Community Music Center",
-   "name": "Coro de Cámara & Guitar Ensemble Fall Concert",
+   "name": "YMP & MDYMP Fall Concerts",
    "area": "Community Music Center, 544 Capp St",
    "lat": 37.7588,
    "lng": -122.4177,
@@ -32,411 +32,13 @@
    "exp": 0,
    "off": 0,
    "free": true,
-   "start": "2026-12-10T19:00:00-08:00",
-   "end": "2026-12-10T20:00:00-08:00",
+   "start": "2026-12-12T09:30:00-08:00",
+   "end": "2026-12-12T13:30:00-08:00",
    "note": "Free.",
-   "url": "https://sfcmc.org/event/coro-de-camara-guitar-ensemble-fall-concert/",
+   "url": "https://sfcmc.org/event/ymp-mdymp-fall-concerts-3/",
    "tags": [
     "music"
    ]
-  },
-  {
-   "id": "ml-10042203-2026-12-10",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Bard Theatre presents The Importance of Being Earnest",
-   "area": "Victoria Theatre",
-   "lat": 37.764859,
-   "lng": -122.418865,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-10T19:30:00-08:00",
-   "end": "2026-12-10T21:00:00-08:00",
-   "note": "Bard Theatre's production of Oscar Wilde's comedy, with a focus on LGBTQ+ themes in the original text.",
-   "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-10/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042203-2026-12-10"
-   }
-  },
-  {
-   "id": "bird-beckett-books-39431-2026-12-10",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Taurean Horn Poets: Jack Crimmins, Melissa Eleftherion & Bill Vartnaw",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-10T19:30:00-08:00",
-   "end": "2026-12-10T21:30:00-08:00",
-   "note": "Jack Crimmins is the Sonoma County-based author of seven poetry collections, including his latest trilogy, “The Light in California” (Taurean Horn Press). In her introduction to his first book, “Kit Fox Blues,” Diane di ",
-   "url": "https://birdbeckett.com/event/taurean-horn-poets_2026-12-10/",
-   "bookAhead": false
-  },
-  {
-   "id": "ml-10042070-2026-12-10",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-10T20:00:00-08:00",
-   "end": "2026-12-10T22:00:00-08:00",
-   "note": "A Noh-style theater retelling of Dickens' Christmas Carol, moved to Meiji-era Japan.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-10/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042070-2026-12-10"
-   }
-  },
-  {
-   "id": "ml-889965-2026-12-10",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Tradworms, Spring Trio, Fugitive Gods, mit Darm",
-   "area": "Peacock Lounge",
-   "lat": 37.7721881,
-   "lng": -122.4313871,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-10T20:00:00-08:00",
-   "end": "2026-12-10T22:00:00-08:00",
-   "note": "An all-ages bill of experimental bands Tradworms, Spring Trio, Fugitive Gods, and mit Darm, with tickets $5 to $15.",
-   "url": "https://missionlocal.org/event/peacock-lounge-tradworms-spring-trio-fugitive-gods-mit-darm/",
-   "price": "$5–15",
-   "also": {
-    "page": "index.html",
-    "id": "ml-889965-2026-12-10"
-   }
-  },
-  {
-   "id": "indy-2646-2026-12-10",
-   "kind": "event",
-   "source": "The Independent",
-   "name": "feeble little horse",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-10T20:00:00-08:00",
-   "end": null,
-   "bookAhead": true,
-   "note": "Live at The Independent (bitknot tour). Doors 07:30 PM, show 08:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/feeble-little-horse-with-mop/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "cmc-jazz-funk-ensemble-fall-concert-2026-12-10",
-   "kind": "event",
-   "source": "Community Music Center",
-   "name": "Jazz & Funk Ensemble Fall Concert",
-   "area": "Community Music Center, 544 Capp St",
-   "lat": 37.7588,
-   "lng": -122.4177,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-10T20:15:00-08:00",
-   "end": "2026-12-10T21:45:00-08:00",
-   "note": "Free.",
-   "url": "https://sfcmc.org/event/jazz-funk-ensemble-fall-concert/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "ml-10042251-2026-12-11",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Communities Woven: Community Arts and Brain Health Exhibition",
-   "area": "SOMArts Cultural Center",
-   "lat": 37.7710595,
-   "lng": -122.4065654,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T13:00:00-08:00",
-   "end": "2026-12-11T15:00:00-08:00",
-   "note": "An exhibition from UCSF's Creative Minds program showing community art made to support brain health and memory.",
-   "url": "https://missionlocal.org/event/somarts-cultural-center-communities-woven-community-arts-and-brain-health-exhibition/2026-12-11/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042251-2026-12-11"
-   }
-  },
-  {
-   "id": "ml-889712-2026-12-11",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Dragiate",
-   "area": "Galería de la Raza",
-   "lat": 37.7527095,
-   "lng": -122.4094198,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T19:00:00-08:00",
-   "end": "2026-12-11T22:00:00-08:00",
-   "note": "A fundraising drag art night at Galería de la Raza, featuring performers from the East Bay drag scene.",
-   "url": "https://missionlocal.org/event/galeria-de-la-raza-dragiate/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-889712-2026-12-11"
-   }
-  },
-  {
-   "id": "artists-television-a-18027-2026-12-11",
-   "kind": "event",
-   "source": "Artists' Television Access",
-   "name": "University of San Francisco Student Showcase",
-   "area": "Artists' Television Access, 992 Valencia St",
-   "lat": 37.7569,
-   "lng": -122.4212,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T19:00:00-08:00",
-   "end": "2026-12-11T19:00:00-08:00",
-   "note": "Find out what’s on the minds of the students from The University of San Francisco. Tonight’s screening will feature a night of mini-masterpieces from our Advanced Narrative classes. Filmmakers include: Natalia Acevedo, Z",
-   "url": "https://www.atasite.org/event/university-of-san-francisco-student-showcase/",
-   "bookAhead": false
-  },
-  {
-   "kind": "event",
-   "source": "Medicine for Nightmares",
-   "area": "Medicine for Nightmares, 3036 24th St",
-   "lat": 37.7527,
-   "lng": -122.4123,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": false,
-   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-tj-us-2026-12-11",
-   "name": "Other Dimensions in Sound presents TJ Usiyan",
-   "start": "2026-12-11T19:00:00.719000-08:00",
-   "end": "2026-12-11T21:00:00.719000-08:00",
-   "free": null,
-   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
-   "url": "https://www.medicinefornightmares.com/events/zpkh7a3skzk3bfwjygm37672nskapw"
-  },
-  {
-   "id": "ml-10041101-2026-12-11",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Janet Thornburg – Cognitive Divine",
-   "area": "The Marsh",
-   "lat": 37.7558531,
-   "lng": -122.4212321,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-11T19:30:00-08:00",
-   "end": "2026-12-11T21:00:00-08:00",
-   "note": "Janet Thornburg performs her solo show Cognitive Divine, a ticketed one-woman theater piece directed by David Ford.",
-   "url": "https://missionlocal.org/event/the-marsh-janet-thornburg-cognitive-divine/2026-12-11/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10041101-2026-12-11"
-   }
-  },
-  {
-   "id": "bird-beckett-books-39181-2026-12-11",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "John Calloway’s Fall to Winter Musings",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-11T19:30:00-08:00",
-   "end": "2026-12-11T21:30:00-08:00",
-   "note": "John Calloway, flutes; Ken Cook, piano; David Belove, bass; Dillon Vado, drums San Francisco native flautist, composer and arranger Dr. John Calloway has spent the last four decades in the Bay Area as one of the vanguard",
-   "url": "https://birdbeckett.com/event/john-calloway_2026-12-11/",
-   "bookAhead": false,
-   "price": "$20"
-  },
-  {
-   "id": "rpah-18546-2026-12-11",
-   "kind": "event",
-   "source": "Red Poppy Art House",
-   "name": "Khachapuri Trio",
-   "area": "Red Poppy Art House, 2698 Folsom St",
-   "lat": 37.7544,
-   "lng": -122.4146,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T19:30:00-08:00",
-   "end": "2026-12-11T21:00:00-08:00",
-   "note": "An intimate performance at Red Poppy Art House, a small Mission arts space; advance tickets recommended.",
-   "url": "https://redpoppyarthouse.org/event/khachapuri-trio/",
-   "bookAhead": true,
-   "also": {
-    "page": "index.html",
-    "id": "ml-885004-2026-12-11"
-   }
-  },
-  {
-   "id": "ml-10042071-2026-12-11",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T20:00:00-08:00",
-   "end": "2026-12-11T22:00:00-08:00",
-   "note": "A Noh-style theater retelling of Dickens' Christmas Carol, moved to Meiji-era Japan.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-11/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042071-2026-12-11"
-   }
-  },
-  {
-   "id": "ml-10042152-2026-12-11",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "The Infinite Wrench: Best of 2026 (Z Below)",
-   "area": "Z Space",
-   "lat": 37.7637026,
-   "lng": -122.411551,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-11T20:30:00-08:00",
-   "end": "2026-12-11T22:00:00-08:00",
-   "note": "The San Francisco Neo-Futurists perform the year's best short plays in their annual Best of 2026 show.",
-   "url": "https://missionlocal.org/event/z-space-the-infinite-wrench-best-of-2026-z-below/2026-12-11/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042152-2026-12-11"
-   }
-  },
-  {
-   "id": "indy-2616-2026-12-11",
-   "kind": "event",
-   "source": "The Independent",
-   "name": "THE BOBBY LEES",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-11T21:00:00-08:00",
-   "end": null,
-   "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/the-bobby-lees/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "sfpl-2026-12-12-social-longform-article-reading-club",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "Longform Article Reading Club",
-   "area": "Main Library",
-   "lat": 37.779,
-   "lng": -122.4157,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-12T10:00:00-08:00",
-   "end": "2026-12-12T12:00:00-08:00",
-   "note": "Discuss a longform magazine or newspaper article with a group of longreads fans in this monthly club from the Magazines and Newspapers Center. Read the article ahead of time and come prepared to discuss following the shared inquiry method .",
-   "url": "https://sfpl.org/events/2026/12/12/social-longform-article-reading-club"
-  },
-  {
-   "id": "gdlr-2988-2026-12-12",
-   "kind": "event",
-   "source": "Galería de la Raza",
-   "name": "Human Rights Day- Public Art Walk",
-   "area": "24th Street Mission Bart Plaza",
-   "lat": 37.7527,
-   "lng": -122.4108,
-   "indoor": false,
-   "exp": 0.5,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-12T12:00:00-08:00",
-   "end": "2026-12-12T15:00:00-08:00",
-   "note": "A walking public art tour from the 24th Street BART plaza honoring International Human Rights Day with Galería de la Raza and partners.",
-   "url": "https://galeriadelaraza.org/calendar/human-rights-day-public-art-walk/",
-   "also": {
-    "page": "index.html",
-    "id": "gdlr-2988-2026-12-12"
-   }
-  },
-  {
-   "id": "sfpl-2026-12-12-workshop-national-aids-memorial-quilt-repair-panel-making-workshop",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "National AIDS Memorial Quilt Repair & Panel Making Workshop",
-   "area": "Main Library",
-   "lat": 37.779,
-   "lng": -122.4157,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-12T12:00:00-08:00",
-   "end": "2026-12-12T16:00:00-08:00",
-   "note": "Help preserve a powerful piece of history and create new ways to honor loved ones at this hands-on workshop with the National AIDS Memorial. No sewing experience needed — all are welcome.",
-   "url": "https://sfpl.org/events/2026/12/12/workshop-national-aids-memorial-quilt-repair-panel-making-workshop"
-  },
-  {
-   "id": "sfpl-2026-12-12-postponed-performance-free-press-music",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "Postponed: Performance: Free Press Music",
-   "area": "Noe Valley Branch Library",
-   "lat": 37.7505,
-   "lng": -122.4329,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-12T13:00:00-08:00",
-   "end": "2026-12-12T14:00:00-08:00",
-   "note": "This program has been postponed, date to be determined.",
-   "url": "https://sfpl.org/events/2026/12/12/postponed-performance-free-press-music"
   },
   {
    "kind": "event",
@@ -470,7 +72,7 @@
    "free": true,
    "start": "2026-12-12T14:00:00-08:00",
    "end": "2026-12-12T16:00:00-08:00",
-   "note": "Featured readers and an open mic where community members share readings and performances, with doors opening at 2:00pm.",
+   "note": "Featured readers and an open mic for poetry and writing, with doors opening at 2:00pm and the open mic starting at 2:30pm.",
    "url": "https://www.ruthstable.org/programs",
    "bookAhead": false
   },
@@ -495,27 +97,6 @@
    ]
   },
   {
-   "id": "ml-890493-2026-12-12",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Taiwanese Dumpling Party",
-   "area": "18 Reasons",
-   "lat": 37.7615756,
-   "lng": -122.4253905,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-12T16:00:00-08:00",
-   "end": "2026-12-12T20:00:00-08:00",
-   "note": "It’s always dumpling season, but especially during the holidays if you’re looking for a fun activity to share with family and friends! In this class, you’ll learn how to make dumplings from scratch, wrappers and all! Fir",
-   "url": "https://missionlocal.org/event/18-reasons-taiwanese-dumpling-party/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-890493-2026-12-12"
-   }
-  },
-  {
    "id": "w-ruth-s-table-a-stitch-in-time-threads-of-connection-artist-r-2026-12-12",
    "kind": "event",
    "source": "Ruth's Table",
@@ -529,7 +110,7 @@
    "free": true,
    "start": "2026-12-12T16:30:00-08:00",
    "end": "2026-12-12T18:00:00-08:00",
-   "note": "Artist reception for a fiber arts exhibition by many local artists exploring memory, heritage, identity, and belonging through weaving, quilting, and embroidery.",
+   "note": "Artist reception for a fiber arts exhibition on memory, heritage, and identity, featuring weaving, quilting, embroidery, and other textile works by many artists.",
    "url": "https://www.ruthstable.org/programs",
    "bookAhead": false
   },
@@ -541,13 +122,13 @@
    "area": "GLBT History Museum",
    "lat": 37.7606979,
    "lng": -122.4356494,
-   "indoor": true,
+   "indoor": false,
    "exp": 0,
    "off": 0,
    "free": null,
    "start": "2026-12-12T16:30:00-08:00",
    "end": "2026-12-12T18:00:00-08:00",
-   "note": "RSVP and reserve tickets here https://events.humanitix.com/unspeakable-vice-castro-on-fire-1979-1989?c=glbt_history The GLBT Historical Society Museum is pleased to partner with Unspeakable Vice to offer a monthly walkin",
+   "note": "A guided walking tour with Unspeakable Vice covering Castro queer resistance history from 1979 to 1989.",
    "url": "https://missionlocal.org/event/glbt-history-museum-castro-on-fire-a-queer-resistance-walking-tour-by-unspeakable-vice-2/",
    "also": {
     "page": "index.html",
@@ -568,7 +149,7 @@
    "free": null,
    "start": "2026-12-12T17:00:00-08:00",
    "end": "2026-12-12T18:30:00-08:00",
-   "note": "The critically acclaimed San Francisco Neo-Futurists are back for their annual performance of the year’s best plays in The Infinite Wrench: Best Of 2026! Named “SF’s premiere performance art troupe” (48 Hills) & one of “",
+   "note": "The San Francisco Neo-Futurists perform short plays selected as the year's best in this annual revue.",
    "url": "https://missionlocal.org/event/z-space-the-infinite-wrench-best-of-2026-z-below/2026-12-12/1/",
    "also": {
     "page": "index.html",
@@ -576,21 +157,22 @@
    }
   },
   {
-   "id": "ml-10042139-2026-12-12",
+   "id": "w-make-out-room-enorchestra-brian-eno-tribute-2026-12-12",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "The Revolutionary Nutcracker Sweetie – The Kidz Version!",
-   "area": "Dance Mission Theater",
-   "lat": 37.7524015,
-   "lng": -122.4188994,
+   "source": "Make-Out Room",
+   "name": "ENORCHESTRA: Brian Eno Tribute",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
+   "free": false,
    "start": "2026-12-12T19:00:00-08:00",
-   "end": "2026-12-12T20:30:00-08:00",
-   "note": "Dance Mission Theater’s Grrrl Brigade presents The Revolutionary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316 24th St, SF Tickets now on-sale! SHOWTIMES: Thursday, Dec 10 at 6pm – Open dress rehea",
-   "url": "https://missionlocal.org/event/dance-mission-theater-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-12/2/"
+   "end": "2026-12-12T21:30:00-08:00",
+   "note": "ENORCHESTRA performs a tribute to Brian Eno's music.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "ml-885007-2026-12-12",
@@ -606,7 +188,7 @@
    "free": null,
    "start": "2026-12-12T19:30:00-08:00",
    "end": "2026-12-12T21:00:00-08:00",
-   "note": "Banda Sin Nombre presents an evening of historic protest songs and cantos alongside original music we’ve composed in the spirit of resistance. Your presence at this live recording will bring a collective energy that we c",
+   "note": "Banda Sin Nombre performs historic protest songs and original resistance music at a live recording.",
    "url": "https://missionlocal.org/event/red-poppy-art-house-banda-sin-nombre/",
    "also": {
     "page": "index.html",
@@ -627,7 +209,7 @@
    "free": null,
    "start": "2026-12-12T19:30:00-08:00",
    "end": "2026-12-12T21:00:00-08:00",
-   "note": "Bard Theatre cordially invites you to join us for Oscar Wilde’s beloved romantic comedy, The Importance of Being Earnest! With a focus on highlighting LGBTQ+ themes from the original text, this production infuses Wilde’s",
+   "note": "Bard Theatre stages Oscar Wilde's comedy, highlighting its LGBTQ+ themes in a contemporary production.",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-12/",
    "also": {
     "page": "index.html",
@@ -667,7 +249,7 @@
    "free": null,
    "start": "2026-12-12T20:00:00-08:00",
    "end": "2026-12-12T22:00:00-08:00",
-   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
+   "note": "Theatre of Yugen presents a Noh-style retelling of A Christmas Carol, transposed to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-12/",
    "also": {
     "page": "index.html",
@@ -688,9 +270,30 @@
    "free": true,
    "start": "2026-12-12T20:00:00-08:00",
    "end": "2026-12-12T21:00:00-08:00",
-   "note": "Fargo Nissim Tbakhi presents a show titled The Book of Dust; the listing gives no further description.",
+   "note": "Fargo Nissim Tbakhi presents a work titled The Book of Dust; the page gives no further description. Doors open at 7:30pm.",
    "url": "https://www.thelab.org/",
    "bookAhead": false
+  },
+  {
+   "id": "ml-10042269-2026-12-12",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "ODC presents Pilot 76: PULL UP",
+   "area": "ODC Dance Commons",
+   "lat": 37.762738,
+   "lng": -122.415905,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-12T20:00:00-08:00",
+   "end": "2026-12-12T21:30:00-08:00",
+   "note": "ODC's Pilot 76 showcases six new contemporary dance works by emerging Bay Area choreographers.",
+   "url": "https://missionlocal.org/event/odc-dance-commons-odc-presents-pilot-76-pull-up/2026-12-12/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042269-2026-12-12"
+   }
   },
   {
    "id": "ml-888376-2026-12-12",
@@ -703,79 +306,76 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-12T21:00:00-08:00",
    "end": "2026-12-12T23:59:00-08:00",
-   "note": "Saturday, December 12th, 9pm – 3am Full Space / 21+ / Limited Capacity Want free entry? Check out the PW Union where members get event access, drinks, skip the line, and more starting at just $12/month or $10 with an ann",
+   "note": "Drum and bass DJs Goldie and Photek headline a late-night electronic music night at Public Works.",
    "url": "https://missionlocal.org/event/public-works-metalheadz-goldie-photek-presented-by-stamina-pw/",
-   "price": "$10–12",
    "also": {
     "page": "index.html",
     "id": "ml-888376-2026-12-12"
    }
   },
   {
-   "id": "ml-10042217-2026-12-13",
+   "id": "cmc-fall-quarter-student-recital-3-2026-12-13",
    "kind": "event",
-   "source": "Mission Local",
+   "source": "Community Music Center",
    "name": "Fall Quarter Student Recital",
-   "area": "Community Music Center",
-   "lat": 37.7579453,
-   "lng": -122.4182226,
+   "area": "Community Music Center, 544 Capp St",
+   "lat": 37.7588,
+   "lng": -122.4177,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
-   "start": "2026-12-13T11:00:00-08:00",
-   "end": "2026-12-13T12:00:00-08:00",
-   "note": "CMC musicians in the spotlight! The Mission District Branch will host end-of-quarter recitals for students enrolled in classes and private lessons (both branches welcome to participate) to showcase their hard work in a s",
-   "url": "https://missionlocal.org/event/community-music-center-fall-quarter-student-recital/2026-12-13/1/",
+   "free": true,
+   "start": "2026-12-13T11:30:00-08:00",
+   "end": "2026-12-13T12:30:00-08:00",
+   "note": "CMC musicians in the spotlight! Free.",
+   "url": "https://sfcmc.org/event/fall-quarter-student-recital-3/",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "ml-891772-2026-12-13",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Family Matters with ODC",
+   "area": "ODC Theater",
+   "lat": 37.7634025,
+   "lng": -122.4164619,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-13T13:00:00-08:00",
+   "end": "2026-12-13T14:30:00-08:00",
+   "note": "A free one-hour ODC performance series introducing audiences to live dance, with accessible entry points for newcomers.",
+   "url": "https://missionlocal.org/event/odc-theater-family-matters-with-odc-2/",
    "also": {
     "page": "index.html",
-    "id": "ml-10042217-2026-12-13"
+    "id": "odc-family-matters-2026-12-13"
    }
   },
   {
-   "id": "ml-886965-2026-12-13",
+   "id": "cmc-fall-quarter-student-recital-rdb-2-2026-12-13",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "Word for WordPlay presents: Winter Fam Jam!",
-   "area": "Z Space",
-   "lat": 37.7637026,
-   "lng": -122.411551,
+   "source": "Community Music Center",
+   "name": "Fall Quarter Student Recital (RDB Youth)",
+   "area": "St. John’s Presbyterian Church",
+   "lat": 37.7867004,
+   "lng": -122.4596881,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
-   "start": "2026-12-13T11:00:00-08:00",
-   "end": "2026-12-13T13:00:00-08:00",
-   "note": "Bring your holiday cheer, let your imaginations run wild with our creative art stations, and put on your dancing feet for our special Jingle Bell Rock experience. Enjoy some refreshments, decorate some cookies, have a (p",
-   "url": "https://missionlocal.org/event/z-space-word-for-wordplay-presents-winter-fam-jam/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-886965-2026-12-13"
-   }
-  },
-  {
-   "id": "ml-885010-2026-12-13",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Winter Art Market",
-   "area": "Artillery AG",
-   "lat": 37.7530691,
-   "lng": -122.4183712,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-13T12:00:00-08:00",
-   "end": "2026-12-13T17:00:00-08:00",
-   "note": "✨ Save the date! Our Winter Art Market is coming to the Mission District! 🤎Shop small, support local artists, and celebrate the season with us at Artillery AG! Join us Sunday, December 13th, from 12–5 PM for an afternoon",
-   "url": "https://missionlocal.org/event/artillery-ag-winter-art-market/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-885010-2026-12-13"
-   }
+   "free": true,
+   "start": "2026-12-13T13:30:00-08:00",
+   "end": "2026-12-13T15:00:00-08:00",
+   "note": "CMC musicians in the spotlight! Free.",
+   "url": "https://sfcmc.org/event/fall-quarter-student-recital-rdb-2/",
+   "tags": [
+    "music"
+   ]
   },
   {
    "id": "sfpl-2026-12-13-author-susanna-kwan-awake-floating-city",
@@ -812,27 +412,6 @@
    "url": "https://sfpl.org/events/2026/12/13/presentation-owls-poetry-reading"
   },
   {
-   "id": "ml-10042140-2026-12-13",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "The Revolutionary Nutcracker Sweetie – The Kidz Version!",
-   "area": "Dance Mission Theater",
-   "lat": 37.7524015,
-   "lng": -122.4188994,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-13T14:00:00-08:00",
-   "end": "2026-12-13T15:30:00-08:00",
-   "note": "Dance Mission Theater’s Grrrl Brigade presents The Revolutionary Nutcracker Sweetie: The Kidz Version! At Dance Mission Theater: 3316 24th St, SF Tickets now on-sale! SHOWTIMES: Thursday, Dec 10 at 6pm – Open dress rehea",
-   "url": "https://missionlocal.org/event/dance-mission-theater-the-revolutionary-nutcracker-sweetie-the-kidz-version/2026-12-13/1/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042140-2026-12-13"
-   }
-  },
-  {
    "id": "ml-10042206-2026-12-13",
    "kind": "event",
    "source": "Mission Local",
@@ -846,7 +425,7 @@
    "free": null,
    "start": "2026-12-13T14:30:00-08:00",
    "end": "2026-12-13T16:00:00-08:00",
-   "note": "Bard Theatre cordially invites you to join us for Oscar Wilde’s beloved romantic comedy, The Importance of Being Earnest! With a focus on highlighting LGBTQ+ themes from the original text, this production infuses Wilde’s",
+   "note": "Bard Theatre stages Oscar Wilde's comedy, highlighting its LGBTQ+ themes in a contemporary production.",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-13/",
    "also": {
     "page": "index.html",
@@ -867,11 +446,32 @@
    "free": null,
    "start": "2026-12-13T15:00:00-08:00",
    "end": "2026-12-13T17:00:00-08:00",
-   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
+   "note": "Theatre of Yugen presents a Noh-style retelling of A Christmas Carol, transposed to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-13/",
    "also": {
     "page": "index.html",
     "id": "ml-10042073-2026-12-13"
+   }
+  },
+  {
+   "id": "ml-10042270-2026-12-13",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "ODC presents Pilot 76: PULL UP",
+   "area": "ODC Dance Commons",
+   "lat": 37.762738,
+   "lng": -122.415905,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-13T16:00:00-08:00",
+   "end": "2026-12-13T17:30:00-08:00",
+   "note": "Six new works by emerging Bay Area choreographers, mentored by ODC faculty, explore kinesthetic connection and psychological tension in contemporary dance.",
+   "url": "https://missionlocal.org/event/odc-dance-commons-odc-presents-pilot-76-pull-up/2026-12-13/1/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042270-2026-12-13"
    }
   },
   {
@@ -888,7 +488,7 @@
    "free": null,
    "start": "2026-12-13T17:00:00-08:00",
    "end": "2026-12-13T19:00:00-08:00",
-   "note": "Amy Oppenheimer’s Looking For Justice (In All The Wrong Places) The Marsh San Francisco Main Stage November 29 – December 13, 2026 Sundays at 5:00 pm Written & Performed by: Amy Oppenheimer Director: David Ford Performan",
+   "note": "Amy Oppenheimer writes and performs a solo show, directed by David Ford, about searching for justice in unexpected places.",
    "url": "https://missionlocal.org/event/the-marsh-amy-oppenheimer-looking-for-justice-in-all-the-wrong-places/2026-12-13/",
    "also": {
     "page": "index.html",
@@ -911,6 +511,45 @@
    "end": "2026-12-13T19:00:00-08:00",
    "note": "Lynne Maes, rhythm guitar & vocals; Hank Maninger, lead guitar & vocals; Tim Wagar, bass guitar; Paul Revelli drums You’re in for two sets in honky tonk heaven. Mainstays of the Bay Area Americana scene, and the Bird & B",
    "url": "https://birdbeckett.com/event/nashville-honeymoon_2026-12-13/",
+   "bookAhead": false
+  },
+  {
+   "id": "ml-891795-2026-12-13",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "L’Italiana is back!",
+   "area": "Fiore Caffé",
+   "lat": 37.751871,
+   "lng": -122.4226633,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-13T17:30:00-08:00",
+   "end": "2026-12-13T19:30:00-08:00",
+   "note": "Italian singer Maria Signorile performs a lively evening of Italian songs at Fiore Caffé alongside its menu.",
+   "url": "https://missionlocal.org/event/fiore-caffe-litaliana-is-back/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-891795-2026-12-13"
+   }
+  },
+  {
+   "id": "w-make-out-room-the-verms-okie-rosette-record-release-party-vi-2026-12-13",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "The VERMS + Okie Rosette Record Release Party + Virgil Shaw & The Killer Views",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-13T18:30:00-08:00",
+   "end": "2026-12-13T22:00:00-08:00",
+   "note": "The VERMS and Okie Rosette celebrate a record release, joined by Virgil Shaw & The Killer Views.",
+   "url": "https://www.makeoutroom.com/",
    "bookAhead": false
   },
   {
@@ -994,84 +633,6 @@
    "url": "https://sfpl.org/events/2026/12/14/film-mildred-pierce"
   },
   {
-   "id": "cal-emtqjbpkfmqt9j7touou8o2jo0-google-com",
-   "kind": "event",
-   "source": "The Drawing Room",
-   "name": "Aaron Haldiman",
-   "area": "The Drawing Room, 599 Valencia St",
-   "lat": 37.7635,
-   "lng": -122.4214,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "bookAhead": false,
-   "start": "2026-12-14T17:00:00-08:00",
-   "end": "2026-12-14T19:00:00-08:00",
-   "note": "",
-   "url": null
-  },
-  {
-   "id": "ml-890486-2026-12-14",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Whole Fish, Three Ways",
-   "area": "18 Reasons",
-   "lat": 37.7615756,
-   "lng": -122.4253905,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-14T18:00:00-08:00",
-   "end": "2026-12-14T21:30:00-08:00",
-   "note": "A whole fish is a showstopping centerpiece to a holiday meal or really any meal! Knowing how to confidently season, adorn, roast, pan sear, and serve a whole fish is a wonderful skill to tuck into your back pocket and pu",
-   "url": "https://missionlocal.org/event/18-reasons-whole-fish-three-ways/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-890486-2026-12-14"
-   }
-  },
-  {
-   "id": "ml-10040222-2026-12-14",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Karaoke: NIGHTZ @ Z",
-   "area": "Z Space",
-   "lat": 37.7637026,
-   "lng": -122.411551,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-14T19:00:00-08:00",
-   "end": "2026-12-14T22:00:00-08:00",
-   "note": "In Z Space’s Lobby Hosted by Charlie Gray Join us in the Z Space Lobby every second Monday of the month for YouTube Karaoke with our artistic community (that means you!). This ain’t your average Karaoke night. Whether yo",
-   "url": "https://missionlocal.org/event/z-space-karaoke-nightz-z/2026-12-14/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10040222-2026-12-14"
-   }
-  },
-  {
-   "id": "artists-television-a-18031-2026-12-14",
-   "kind": "event",
-   "source": "Artists' Television Access",
-   "name": "Studio 26: Fantom Classroom of the Art Institute",
-   "area": "Artists' Television Access, 992 Valencia St",
-   "lat": 37.7569,
-   "lng": -122.4212,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-14T19:00:00-08:00",
-   "end": "2026-12-14T19:00:00-08:00",
-   "note": "A free seminar, investigating the 16mm experimental films in the collection of the SFAI Legacy Foundation and Archive.",
-   "url": "https://www.atasite.org/event/studio-26-fantom-classroom-of-the-art-institute-4/",
-   "bookAhead": false
-  },
-  {
    "id": "bird-beckett-books-39801-2026-12-14",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -1124,7 +685,7 @@
    "free": true,
    "start": "2026-12-15T13:00:00-08:00",
    "end": "2026-12-15T14:00:00-08:00",
-   "note": "Jeff Sanford's Cartoon Jazz Orchestra performs a concert of classic cartoon music blending classical, jazz, pop, and folk.",
+   "note": "Jeff Sanford's Cartoon Jazz Orchestra performs music from classic cartoon scores, blending classical, jazz, pop, and folk.",
    "url": "https://www.jccsf.org/event/jeff-sanfords-cartoon-jazz-orchestra-trip-down-memory-lane/"
   },
   {
@@ -1162,25 +723,22 @@
    "url": "https://sfpl.org/events/2026/12/15/film-living-harriet-tubman-post-film-discussion-and-qa"
   },
   {
-   "id": "ml-890483-2026-12-15",
+   "id": "w-make-out-room-jazz-at-the-make-out-room-2026-12-15",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "Korean Dumplings to Ring in The New Year",
-   "area": "18 Reasons",
-   "lat": 37.7615756,
-   "lng": -122.4253905,
+   "source": "Make-Out Room",
+   "name": "Jazz at the Make-Out Room",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
-   "start": "2026-12-15T18:00:00-08:00",
+   "free": true,
+   "start": "2026-12-15T18:30:00-08:00",
    "end": "2026-12-15T21:30:00-08:00",
-   "note": "There is nothing more important than starting the new year with all the good fortune you can muster, and this class will help you do just that!! A bowl of Tteok Mandu Guk | 떡만두국 | dumpling and rice cake soup is the tradi",
-   "url": "https://missionlocal.org/event/18-reasons-korean-dumplings-to-ring-in-the-new-year/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-890483-2026-12-15"
-   }
+   "note": "Karl Evangelista and Grex play A Love Supreme, then Rent Romus's Spirit Ensemble celebrates John Coltrane's centennial year.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "bird-beckett-books-40040-2026-12-15",
@@ -1199,27 +757,6 @@
    "note": "San Francisco Poet Laureate Genny Lim celebrates! poetry, music, food, drink & good friends Genny has decades of poetry to draw on and she’s in top form! Pianist Erika Oba, bassist Chris Trinidad & percussionist Jimmy Bi",
    "url": "https://birdbeckett.com/event/genny-lim-80th-birthday/",
    "bookAhead": false
-  },
-  {
-   "id": "ml-10042114-2026-12-15",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Tuesday Night Lindy Hop and Balboa Classes",
-   "area": "Verdi Club",
-   "lat": 37.7634058,
-   "lng": -122.4079386,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-15T19:00:00-08:00",
-   "end": "2026-12-15T21:00:00-08:00",
-   "note": "In December 2026, the Woodchopper’s Ball is offering monthly class series in LINDY HOP and BALBOA. All December 2026 monthly class series run on Tuesdays for 4 weeks: December 1, 8, 15, and 22. The Woodchopper’s Ball wil",
-   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-and-balboa-classes-8/2026-12-15/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042114-2026-12-15"
-   }
   },
   {
    "kind": "event",
@@ -1261,24 +798,24 @@
    ]
   },
   {
-   "id": "ml-10040172-2026-12-16",
+   "id": "ml-891749-2026-12-15",
    "kind": "event",
    "source": "Mission Local",
-   "name": "Clases de Yoga",
-   "area": "The Women’s Building",
-   "lat": 37.7614397,
-   "lng": -122.4226557,
+   "name": "Lucky 7 at the Woodchopper’s Ball",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
    "indoor": true,
    "exp": 0,
    "off": 0,
    "free": null,
-   "start": "2026-12-16T08:00:00-08:00",
-   "end": "2026-12-16T17:00:00-08:00",
-   "note": "¡Regresan nuestras clases de Yoga! Acompáñanos todos los miércoles desde el 15 de julio, de 2:00 a 3:00 PM, en El Edificio de Mujeres, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar Comunitario para Ment",
-   "url": "https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026-12-16/",
+   "start": "2026-12-15T21:00:00-08:00",
+   "end": "2026-12-15T23:30:00-08:00",
+   "note": "Trombonist Scott Larson's Lucky 7 plays New Orleans hot jazz and 1920s to 1940s dance music for the Woodchopper's Ball.",
+   "url": "https://missionlocal.org/event/verdi-club-lucky-7-at-the-woodchoppers-ball/",
    "also": {
     "page": "index.html",
-    "id": "ml-10040172-2026-12-16"
+    "id": "ml-891749-2026-12-15"
    }
   },
   {
@@ -1332,27 +869,6 @@
    "end": "2026-12-16T19:00:00-08:00",
    "note": "We will be discussing Into Thin Air by Jon Krakauer. Meetings are held the third Wednesday of every month. Book Club reading list Book Clubs Read, discuss ideas and connect through the many book clubs hosted by SFPL.",
    "url": "https://sfpl.org/events/2026/12/16/book-club-ulloa-reading-corner"
-  },
-  {
-   "id": "ml-890480-2026-12-16",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Holiday Cookies: Family Classics",
-   "area": "18 Reasons",
-   "lat": 37.7615756,
-   "lng": -122.4253905,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-16T18:00:00-08:00",
-   "end": "2026-12-16T21:30:00-08:00",
-   "note": "‘Tis the season to waft in the sweet sugary aroma of freshly baked cookies! Join Chef Gracie and Facility Manager, Alex Bitker (who happens to be a pastry chef and life long baker), for an evening of baking and feasting.",
-   "url": "https://missionlocal.org/event/18-reasons-holiday-cookies-family-classics/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-890480-2026-12-16"
-   }
   },
   {
    "id": "sfpl-2026-12-16-performance-poets-jen-siraganians-everything-has-been-moved-even-dead",
@@ -1490,7 +1006,7 @@
    "free": null,
    "start": "2026-12-17T17:00:00-08:00",
    "end": "2026-12-17T22:00:00-08:00",
-   "note": "Punk art and bat-themed works from Studio Fallout and Alternative Tentacles, featuring Winston Smith, at 111 Minna Gallery's annual holiday show.",
+   "note": "Punk and pop-culture art exhibition with Winston Smith's bat-themed works, presented with Alternative Tentacles and Studio Fallout.",
    "url": "https://missionlocal.org/event/111-minna-gallery-the-4th-annual-bat-show-2026/",
    "also": {
     "page": "index.html",
@@ -1551,7 +1067,7 @@
    "free": null,
    "start": "2026-12-17T19:30:00-08:00",
    "end": "2026-12-17T21:00:00-08:00",
-   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, with its LGBTQ+ themes highlighted.",
+   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, highlighting its LGBTQ+ themes.",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-17/",
    "also": {
     "page": "index.html",
@@ -1590,7 +1106,7 @@
    "free": null,
    "start": "2026-12-17T20:00:00-08:00",
    "end": "2026-12-17T22:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen transplants Dickens's Christmas Carol to Meiji-era Japan, told through Noh theater traditions.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-17/",
    "also": {
     "page": "index.html",
@@ -1650,8 +1166,26 @@
    "free": false,
    "start": "2026-12-18T18:00:00-08:00",
    "end": "2026-12-18T22:00:00-08:00",
-   "note": "Latin Grammy-winning musician Mireya Ramos joins La Misa Negra, Gina Madrid & Audiopharmacy, and DJ La Femme Papi for a benefit concert celebrating 45 years of unity and resistance.",
+   "note": "Latin Grammy-winning Mireya Ramos joins La Misa Negra, Gina Madrid & Audiopharmacy, and DJ La Femme Papi for a music evening celebrating unity and resistance, benefiting Acción Latina and El Tecolote.",
    "url": "https://accionlatina.org/fuentesgallery/",
+   "bookAhead": false
+  },
+  {
+   "id": "w-make-out-room-fantasy-xmas-special-w-shitty-shitty-band-2026-12-18",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "FANTASY XMAS SPECIAL w/ Shitty Shitty Band",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-18T18:30:00-08:00",
+   "end": "2026-12-18T21:30:00-08:00",
+   "note": "A holiday show featuring Shitty Shitty Band with Beth McKenna, Jeff Swartz, David Sanner, John B and Rick Kvoriak.",
+   "url": "https://www.makeoutroom.com/",
    "bookAhead": false
   },
   {
@@ -1712,7 +1246,7 @@
    "free": null,
    "start": "2026-12-18T19:30:00-08:00",
    "end": "2026-12-18T21:00:00-08:00",
-   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, with its LGBTQ+ themes highlighted.",
+   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, highlighting its LGBTQ+ themes.",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-18/",
    "also": {
     "page": "index.html",
@@ -1752,7 +1286,7 @@
    "free": null,
    "start": "2026-12-18T20:00:00-08:00",
    "end": "2026-12-18T22:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen transplants Dickens's Christmas Carol to Meiji-era Japan, told through Noh theater traditions.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-18/",
    "also": {
     "page": "index.html",
@@ -1793,10 +1327,10 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-18T20:30:00-08:00",
    "end": "2026-12-18T22:00:00-08:00",
-   "note": "Circus Something's physical theater show The Longest Night: Addiction explores compulsions ranging from drugs and sex to shopping and technology.",
+   "note": "Circus Something's circus show explores addiction in its many forms, from drugs and technology to shopping and food.",
    "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-18/",
    "also": {
     "page": "index.html",
@@ -1817,9 +1351,10 @@
    "free": false,
    "start": "2026-12-18T20:30:00-08:00",
    "end": "2026-12-18T22:30:00-08:00",
-   "note": "Whitney Johnson, Lia Kohl, Macie Stewart and Marguerite Brown perform a ticketed show; the listing gives no further description.",
+   "note": "A bill of performers Whitney Johnson, Lia Kohl, Macie Stewart and Marguerite Brown; the page gives no further description. Tickets are $23, with doors at 8pm.",
    "url": "https://www.thelab.org/",
-   "bookAhead": false
+   "bookAhead": false,
+   "price": "$23"
   },
   {
    "id": "indy-8420-2026-12-18",
@@ -1875,27 +1410,6 @@
    "end": "2026-12-19T14:30:00-08:00",
    "note": "Improvisational theatre consists of games, exercises, and techniques to create spontaneous monologues and scenes. These quarterly sessions are open to everyone, no prior experience necessary. Have fun with others and make stuff up based on your background and imagination.",
    "url": "https://sfpl.org/events/2026/12/19/workshop-improv-theatre"
-  },
-  {
-   "id": "ml-888379-2026-12-19",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Celebrate POISON IVY #50 with cover artist Jessica Fong!",
-   "area": "Mission Comics & Art",
-   "lat": 37.7609677,
-   "lng": -122.4196149,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-19T14:00:00-08:00",
-   "end": "2026-12-19T16:00:00-08:00",
-   "note": "A celebration of POISON IVY's 50th issue with cover artist Jessica Fong, offering a conversation and preview at Mission Comics & Art.",
-   "url": "https://missionlocal.org/event/mission-comics-art-celebrate-poison-ivy-50-with-cover-artist-jessica-fong/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-888379-2026-12-19"
-   }
   },
   {
    "id": "sfpl-2026-12-19-film-comfort-and-joy",
@@ -1959,10 +1473,10 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-19T16:30:00-08:00",
    "end": "2026-12-19T18:00:00-08:00",
-   "note": "Circus Something's physical theater show The Longest Night: Addiction explores compulsions ranging from drugs and sex to shopping and technology.",
+   "note": "Circus Something's circus show explores addiction in its many forms, from drugs and technology to shopping and food.",
    "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-19/1/",
    "also": {
     "page": "index.html",
@@ -1980,10 +1494,10 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-19T17:30:00-08:00",
    "end": "2026-12-19T21:30:00-08:00",
-   "note": "Halsey and the Hi-Hats play retro holiday songs and jazz favorites for a dinner dance at the Verdi Club.",
+   "note": "Halsey and the Hi-Hats play retro holiday songs and jazz favorites at a dinner dance party.",
    "url": "https://missionlocal.org/event/verdi-club-holiday-dinner-dance-party-w-halsey-the-hi-hats/",
    "also": {
     "page": "index.html",
@@ -2004,12 +1518,30 @@
    "free": null,
    "start": "2026-12-19T18:00:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
-   "note": "Solo exhibition by Bay Area muralist Emily Fromm, known for bold, flat-color contemporary landscapes about urban life.",
+   "note": "Bay Area artist and muralist Emily Fromm presents contemporary landscapes with bold lines and limited color palettes.",
    "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2026-12-19/",
    "also": {
     "page": "index.html",
     "id": "ml-10041989-2026-12-19"
    }
+  },
+  {
+   "id": "w-make-out-room-the-aerosols-paula-frazer-and-tarnation-2026-12-19",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "The AEROSOLS + Paula Frazer and Tarnation",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-19T19:00:00-08:00",
+   "end": "2026-12-19T21:30:00-08:00",
+   "note": "The Aerosols, Paula Frazer and Tarnation perform a live music show.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "ml-10042209-2026-12-19",
@@ -2025,7 +1557,7 @@
    "free": null,
    "start": "2026-12-19T19:30:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
-   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, with its LGBTQ+ themes highlighted.",
+   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, highlighting its LGBTQ+ themes.",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-19/",
    "also": {
     "page": "index.html",
@@ -2083,7 +1615,7 @@
    "free": null,
    "start": "2026-12-19T20:00:00-08:00",
    "end": "2026-12-19T22:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-19/",
    "also": {
     "page": "index.html",
@@ -2197,7 +1729,7 @@
    "free": null,
    "start": "2026-12-20T15:00:00-08:00",
    "end": "2026-12-20T17:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-20/",
    "also": {
     "page": "index.html",
@@ -2218,7 +1750,7 @@
    "free": false,
    "start": "2026-12-20T16:30:00-08:00",
    "end": "2026-12-20T18:00:00-08:00",
-   "note": "Circus Something's physical theater show The Longest Night: Addiction explores compulsions ranging from drugs and sex to shopping and technology.",
+   "note": "Circus Something's stage show The Longest Night: Addiction explores drugs, sex, work, and technology as compulsions.",
    "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-20/",
    "also": {
     "page": "index.html",
@@ -2260,6 +1792,24 @@
    "free": null,
    "note": "A welcoming space for queer musicians and songwriters to share their work, connect, and build community. Performers can sign up online in advance, join as walk-ins, or be featured as a monthly Featured Artist.",
    "url": "https://www.medicinefornightmares.com/events/wznyxhgjg7trwph8w24kzgr8f5spb3"
+  },
+  {
+   "id": "w-make-out-room-recliner-the-nines-kicking-rocks-2026-12-20",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "RECLINER + The NINES + KICKING ROCKS",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-20T19:00:00-08:00",
+   "end": "2026-12-20T22:00:00-08:00",
+   "note": "Three bands perform a rock show: Recliner, The Nines, and Kicking Rocks.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "kind": "event",
@@ -2323,6 +1873,24 @@
    "url": "https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-4"
   },
   {
+   "id": "w-make-out-room-sad-bastard-club-sf-tenants-union-fundraiser-s-2026-12-22",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "Sad Bastard Club: SF Tenants Union Fundraiser Songwriter Round-Robin",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-22T19:30:00-08:00",
+   "end": "2026-12-22T21:30:00-08:00",
+   "note": "Host Tom Heyman leads a songwriter round-robin with Peter Case and Jesse DeNatale to benefit the SF Tenants Union.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "ml-10042078-2026-12-22",
    "kind": "event",
    "source": "Mission Local",
@@ -2336,12 +1904,51 @@
    "free": null,
    "start": "2026-12-22T20:00:00-08:00",
    "end": "2026-12-22T22:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-22/",
    "also": {
     "page": "index.html",
     "id": "ml-10042078-2026-12-22"
    }
+  },
+  {
+   "id": "ml-891752-2026-12-22",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Nick Rossi Swing Six & After-Hours Jam at the Woodchopper’s Ball Holiday Swing Party",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-22T21:00:00-08:00",
+   "end": "2026-12-22T23:59:00-08:00",
+   "note": "Guitarist Nick Rossi leads his Swing Six in hard-driving 1930s and 1940s small-band jazz, followed by an after-hours jam.",
+   "url": "https://missionlocal.org/event/verdi-club-nick-rossi-swing-six-after-hours-jam-at-the-woodchoppers-ball-holiday-swing-party/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-891752-2026-12-22"
+   }
+  },
+  {
+   "id": "w-make-out-room-winter-wonderland-love-for-lotusland-benefit-b-2026-12-23",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "Winter Wonderland: Love for Lotusland Benefit Ball",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-23T18:30:00-08:00",
+   "end": "2026-12-23T21:30:00-08:00",
+   "note": "A fundraiser ball with performers including Karina Denike and Meryl Press, DJ sets and a silent auction for the Lotusland yoga center.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "ml-10042079-2026-12-23",
@@ -2357,7 +1964,7 @@
    "free": null,
    "start": "2026-12-23T20:00:00-08:00",
    "end": "2026-12-23T22:00:00-08:00",
-   "note": "Theatre of Yugen restages A Christmas Carol in a Noh-style production that moves Dickens's story to Edo-to-Meiji Japan.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-23/",
    "also": {
     "page": "index.html",
@@ -2405,7 +2012,11 @@
    "tags": [
     "music",
     "songs"
-   ]
+   ],
+   "also": {
+    "page": "index.html",
+    "id": "ml-891799-2026-12-23"
+   }
   },
   {
    "kind": "event",
@@ -2501,7 +2112,7 @@
    "free": null,
    "start": "2026-12-26T20:00:00-08:00",
    "end": "2026-12-26T22:00:00-08:00",
-   "note": "Theatre of Yugen stages a Noh-style adaptation of Dickens' A Christmas Carol, transplanted to Japan's Edo-to-Meiji transition.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-26/",
    "also": {
     "page": "index.html",
@@ -2528,7 +2139,11 @@
    "tags": [
     "music",
     "songs"
-   ]
+   ],
+   "also": {
+    "page": "index.html",
+    "id": "ml-891803-2026-12-26"
+   }
   },
   {
    "kind": "event",
@@ -2585,7 +2200,7 @@
    "free": null,
    "start": "2026-12-27T15:00:00-08:00",
    "end": "2026-12-27T17:00:00-08:00",
-   "note": "Theatre of Yugen stages a Noh-style adaptation of Dickens' A Christmas Carol, transplanted to Japan's Edo-to-Meiji transition.",
+   "note": "Theatre of Yugen restages Dickens's Christmas Carol in Noh style, moved to Meiji-era Japan.",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-27/",
    "also": {
     "page": "index.html",
@@ -2723,7 +2338,11 @@
    "tags": [
     "music",
     "world"
-   ]
+   ],
+   "also": {
+    "page": "index.html",
+    "id": "ml-891807-2026-12-30"
+   }
   },
   {
    "id": "indy-8665-2026-12-30",
@@ -2777,8 +2396,38 @@
    "free": null,
    "start": "2026-12-31T19:30:00-08:00",
    "end": "2026-12-31T23:59:00-08:00",
-   "note": "Live band The Cosmo Alleycats plays a New Year's Eve dance party with a dinner by Chef Fernando Ochoa.",
-   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/"
+   "note": "The Cosmo Alleycats play a New Year's Eve dinner dance party with a multi-course meal by Chef Fernando Ochoa.",
+   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-885631-2026-12-31"
+   }
+  },
+  {
+   "kind": "event",
+   "source": "The Chapel",
+   "area": "The Chapel, 777 Valencia St",
+   "lat": 37.7604,
+   "lng": -122.4213,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-the-chapel-the-lemon-twigs-2026-12-31",
+   "name": "The Lemon Twigs",
+   "start": "2026-12-31T21:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Alternative at The Chapel. With Tchotchke, DJ Matt Stout, Candle. Doors at 8:00PM / Show at 9:00PM. All Ages.",
+   "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+   "tags": [
+    "music",
+    "songs"
+   ],
+   "also": {
+    "page": "index.html",
+    "id": "ml-891813-2026-12-31"
+   }
   },
   {
    "id": "indy-8563-2026-12-31",
@@ -3030,7 +2679,7 @@
    "free": true,
    "start": "2027-01-06T13:00:00-08:00",
    "end": "2027-01-06T14:00:00-08:00",
-   "note": "A talk exploring the stories, songs, and rituals of Sephardic women who preserved and revived their culture.",
+   "note": "A talk on the stories, songs, and rituals of Sephardic women and their role in preserving Jewish culture.",
    "url": "https://www.jccsf.org/event/sephardic-women-guardians-of-culture-and-tradition/"
   },
   {
@@ -3269,8 +2918,12 @@
    "free": null,
    "start": "2027-01-09T18:00:00-08:00",
    "end": "2027-01-09T21:00:00-08:00",
-   "note": "Bay Area artist and muralist Emily Fromm presents a solo show of contemporary landscapes with bold lines and flat colors.",
-   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/"
+   "note": "Bay Area muralist Emily Fromm presents a solo show of contemporary landscapes with bold lines and flat, limited color that tell urban stories.",
+   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10041990-2027-01-09"
+   }
   },
   {
    "id": "bird-beckett-books-38881-2027-01-09",
@@ -3396,7 +3049,7 @@
    "free": null,
    "start": "2027-01-11T19:00:00-08:00",
    "end": "2027-01-11T21:30:00-08:00",
-   "note": "A theatrical performance of a Yiddish lullaby story about a mother and child torn apart by war and a granddaughter's search.",
+   "note": "A theatrical performance of a haunting Yiddish lullaby about a family torn apart by war and a granddaughter's search.",
    "url": "https://www.jccsf.org/event/the-lonely-child/"
   },
   {
@@ -3413,7 +3066,7 @@
    "free": true,
    "start": "2027-01-12T13:00:00-08:00",
    "end": "2027-01-12T14:30:00-08:00",
-   "note": "A lecture explaining end-of-life healthcare options and what dying on your own terms means under California law.",
+   "note": "A lecture explaining end-of-life options and healthcare alternatives available to Californians.",
    "url": "https://www.jccsf.org/event/understanding-the-range-of-end-of-life-choices-in-california/"
   },
   {
@@ -3811,6 +3464,23 @@
    "url": "https://sfpl.org/events/2027/01/16/film-frida"
   },
   {
+   "id": "sfpl-2027-01-16-film-nam-june-paik-moon-oldest-tv",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Film: Nam June Paik—Moon is the Oldest TV",
+   "area": "Western Addition Branch Library",
+   "lat": 37.7834,
+   "lng": -122.4373,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-16T15:00:00-08:00",
+   "end": "2027-01-16T16:30:00-08:00",
+   "note": "Nam June Paik: Moon Is the Oldest TV is a documentary that explores the life and visionary work of the \"father of video art,\" who revolutionized modern technology as a medium for creative expression.",
+   "url": "https://sfpl.org/events/2027/01/16/film-nam-june-paik-moon-oldest-tv"
+  },
+  {
    "id": "bird-beckett-books-38885-2027-01-16",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -3849,6 +3519,23 @@
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "sfpl-2027-01-17-book-club-great-books-discussions",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Book Club: Great Books Discussions",
+   "area": "Richmond Branch Library",
+   "lat": 37.7814,
+   "lng": -122.4675,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-17T14:00:00-08:00",
+   "end": "2027-01-17T16:00:00-08:00",
+   "note": "Join the fun, as we read and discuss essays, short stories, plays, and novellas about human condition. Along the way, we not only get to appreciate great works of writing, but we also learn how to become better thinkers and readers.",
+   "url": "https://sfpl.org/events/2027/01/17/book-club-great-books-discussions"
   },
   {
    "id": "bird-beckett-books-38888-2027-01-17",
@@ -3959,7 +3646,7 @@
    "free": true,
    "start": "2027-01-20T13:00:00-08:00",
    "end": "2027-01-20T14:30:00-08:00",
-   "note": "A screening and talk on film noir crime dramas by French Jewish directors who also documented the Nazi occupation.",
+   "note": "A screening-and-lecture look at film noir crime dramas by French Jewish directors who documented the Nazi occupation.",
    "url": "https://www.jccsf.org/event/french-jewish-directors-film-noir-the-nazi-occupation/"
   },
   {
@@ -4168,7 +3855,7 @@
    "free": true,
    "start": "2027-01-26T19:00:00-08:00",
    "end": "2027-01-26T20:30:00-08:00",
-   "note": "Marion Ein Lewin, one of few twins to survive the Nazi camps, and Nadine Epstein discuss her family's survival story.",
+   "note": "Holocaust survivor Marion Ein Lewin, one of few surviving twins, recounts her family's journey with co-author Nadine Epstein.",
    "url": "https://www.jccsf.org/event/marion-ein-lewin-nadine-epstein-inseparable-a-story-of-survival/"
   },
   {
@@ -4383,7 +4070,7 @@
    "free": true,
    "start": "2027-02-01T19:00:00-08:00",
    "end": "2027-02-01T20:30:00-08:00",
-   "note": "Former U.S. diplomat Daniel Grossman shares stories of KGB surveillance, Putin encounters, and the fight for Soviet Jewish freedom.",
+   "note": "Former U.S. diplomat Daniel Grossman shares stories of KGB surveillance, Putin encounters, and the fight for Soviet Jews' freedom.",
    "url": "https://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/"
   },
   {
@@ -4418,7 +4105,7 @@
    "free": true,
    "start": "2027-02-03T19:00:00-08:00",
    "end": "2027-02-03T21:00:00-08:00",
-   "note": "UCLA professor Dov Waxman examines where criticism of Israel crosses into antisemitism, in a talk on a divisive issue.",
+   "note": "UCLA professor Dov Waxman discusses where criticism of Israel crosses into antisemitism in a divided world.",
    "url": "https://www.jccsf.org/event/dov-waxman-the-question-of-antisemitism-a-guide-for-a-world-divided-by-israel-palestine/"
   },
   {
@@ -5397,6 +5084,67 @@
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "indy-8668-2027-03-10",
+   "kind": "event",
+   "source": "The Independent",
+   "name": "Beach Weather",
+   "area": "The Independent, 628 Divisadero St",
+   "lat": 37.7755,
+   "lng": -122.4378,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-10T20:00:00-08:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "Live at The Independent (New Aesthetic Tour). Doors 07:30 PM, show 08:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/beach-weather/",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "indy-8625-2027-03-11",
+   "kind": "event",
+   "source": "The Independent",
+   "name": "SML",
+   "area": "The Independent, 628 Divisadero St",
+   "lat": 37.7755,
+   "lng": -122.4378,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-11T20:00:00-08:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/sml/",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "bird-beckett-books-38911-2027-03-12",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Eric & the In Crowd",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-12T19:30:00-08:00",
+   "end": "2027-03-12T21:30:00-08:00",
+   "note": "Pianist/vocalist Eric Shifrin performs with a variety of friends on the 2nd Friday every other month (i.e. Jan, March, May, July, September, November). $20 cover charge; byob Students $10 For a reservation, call the book",
+   "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-03-12/",
+   "bookAhead": false,
+   "price": "$20"
   }
  ]
 }
