@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T11:01-08:00",
- "coverage": "Dec 17–Mar 17",
+ "generated": "2026-12-19T10:19-08:00",
+ "coverage": "Dec 19–Mar 19",
  "sources": [
   "SF Public Library (adult programs)",
   "Calendar feeds (Luma, SPUR and others)",
@@ -21,396 +21,25 @@
  ],
  "events": [
   {
-   "id": "ml-888827-2026-12-17",
+   "id": "ml-10042266-2026-12-19",
    "kind": "event",
    "source": "Mission Local",
-   "name": "The 4th Annual Bat Show 2026",
-   "area": "111 Minna Gallery",
-   "lat": 37.7874657,
-   "lng": -122.3993218,
+   "name": "A Very Merry Valencia",
+   "area": "The Marsh",
+   "lat": 37.7558531,
+   "lng": -122.4212321,
    "indoor": true,
    "exp": 0,
    "off": 0,
    "free": null,
-   "start": "2026-12-17T17:00:00-08:00",
-   "end": "2026-12-17T22:00:00-08:00",
-   "note": "Punk art exhibition and party with Winston Smith and Studio Fallout, celebrating Alternative Tentacles' bat-themed holiday show.",
-   "url": "https://missionlocal.org/event/111-minna-gallery-the-4th-annual-bat-show-2026/"
-  },
-  {
-   "kind": "event",
-   "source": "Great American Music Hall",
-   "area": "Great American Music Hall, 859 O'Farrell St",
-   "lat": 37.7848,
-   "lng": -122.4189,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-great-american-music-82major-2026-12-17",
-   "name": "82MAJOR",
-   "start": "2026-12-17T19:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Pop at Great American Music Hall. Doors at 6:00PM / Show at 7:00PM.",
-   "url": "https://gamh.com/calendar/",
-   "tags": [
-    "music",
-    "songs"
-   ]
-  },
-  {
-   "kind": "event",
-   "source": "Medicine for Nightmares",
-   "area": "Medicine for Nightmares, 3036 24th St",
-   "lat": 37.7527,
-   "lng": -122.4123,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": false,
-   "id": "vp-medicine-for-nightma-speaking-axolotl-presents-osmani-ochoa-a-2026-12-17",
-   "name": "Speaking Axolotl presents Osmani Ochoa & anhelo",
-   "start": "2026-12-17T19:00:00.146000-08:00",
-   "end": "2026-12-17T21:00:00.146000-08:00",
-   "free": null,
-   "note": "TONIGHT come hear decolonized verses, spanglish poesia, Latine spokenword, Pocho poemas and neighborhood chisme at Speaking Axolotl, the Bay Area’s long running monthly Latine Reading series. 10 slot open mic goes up a las 6:50PM.",
-   "url": "https://www.medicinefornightmares.com/events/speaking-axolotl-presents-osmani-ochoa"
-  },
-  {
-   "id": "artists-television-a-18044-2026-12-17",
-   "kind": "event",
-   "source": "Artists' Television Access",
-   "name": "CCSF Experimental Film Finals",
-   "area": "Artists' Television Access, 992 Valencia St",
-   "lat": 37.7569,
-   "lng": -122.4212,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-17T19:30:00-08:00",
-   "end": "2026-12-17T19:30:00-08:00",
-   "note": "Student-made work created in CCSF’s Experimental Film class. Work by: Irene Anaya, Maddie Bigelow, Laura Cohen, Greggy Francis Cruz, Pedro Cruz, Rowel Factor, Nolan Gray, Keisuke Hagiwara, Homiya Jones, Thamarai Jones, J",
-   "url": "https://www.atasite.org/event/ccsf-experimental-film-finals/",
-   "bookAhead": false
-  },
-  {
-   "id": "bird-beckett-books-39144-2026-12-17",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Walker Talks",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-17T19:30:00-08:00",
-   "end": "2026-12-17T21:00:00-08:00",
-   "note": "An almost-monthly series of talks by Walker Brents III (9 or 10 talks a year for more than two decades) on various topics in poetry, mythology, folklore, philosophy, etc. Although primarily a live stream viewable on our ",
-   "url": "https://birdbeckett.com/event/walker-talks_2026-12-17/",
-   "bookAhead": false
-  },
-  {
-   "id": "ml-10042074-2026-12-17",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-17T20:00:00-08:00",
-   "end": "2026-12-17T22:00:00-08:00",
-   "note": "Theatre of Yugen presents A Noh Christmas Carol, transporting Dickens' tale to Edo-to-Meiji-era Japan in Noh style.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-17/"
-  },
-  {
-   "id": "indy-8477-2026-12-17",
-   "kind": "event",
-   "source": "The Independent",
-   "name": "The Polish Ambassador",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-17T20:00:00-08:00",
-   "end": null,
-   "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/the-polish-ambassador-2/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "w-bottom-of-the-hill-throwin-bo-s-presents-christopher-owens-2026-12-17",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Throwin' Bo's presents Christopher Owens",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-17T20:00:00-08:00",
-   "end": null,
-   "note": "Christopher Owens headlines an indie rock bill with support from Trinity Ace and Poor Image, spanning folk, alt-country and post-rock.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "cal-evt-i4mku73oh94vrjr-events-lu-ma",
-   "kind": "event",
-   "source": "The Fold",
-   "name": "Friday Aperitivos @ The Fold",
-   "area": "The Fold, 3359 26th St",
-   "lat": 37.7489607,
-   "lng": -122.4172885,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "bookAhead": false,
-   "start": "2026-12-18T17:00:00-08:00",
-   "end": "2026-12-18T20:00:00-08:00",
-   "note": "Address: The Fold San Francisco, CA United States  Hosted by The Fold SF",
-   "url": "https://luma.com/ihmxdrm1"
-  },
-  {
-   "id": "w-acci-n-latina-juan-r-fuentes-gallery-acci-n-latina-kalw-pres-2026-12-18",
-   "kind": "event",
-   "source": "Acción Latina: Juan R. Fuentes Gallery",
-   "name": "Acción Latina & KALW Present: Encuentro del Canto Popular 45th Anniversary featuring Mireya Ramos",
-   "area": "Juan R. Fuentes Gallery, 2958 24th St",
-   "lat": 37.7529,
-   "lng": -122.4113,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-18T18:00:00-08:00",
-   "end": "2026-12-18T22:00:00-08:00",
-   "note": "Latin Grammy-winning musician Mireya Ramos joins La Misa Negra, Gina Madrid & Audiopharmacy, and DJ La Femme Papi in a music evening benefiting Acción Latina and El Tecolote.",
-   "url": "https://accionlatina.org/fuentesgallery/",
-   "bookAhead": false
-  },
-  {
-   "kind": "event",
-   "source": "The Chapel",
-   "area": "The Chapel, 777 Valencia St",
-   "lat": 37.7604,
-   "lng": -122.4213,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-the-chapel-45th-annual-encuentro-del-canto-popular--2026-12-18",
-   "name": "45th Annual Encuentro Del Canto Popular ft. Mireya Ramos",
-   "start": "2026-12-18T19:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Latin at The Chapel. With Gina Madrid, Audiopharmacy, La Misa Negra, DJ La Femme Papi. Doors at 6:00PM / Show at 7:00PM. All Ages.",
-   "url": "https://wl.seetickets.us/event/45th-annual-encuentro-del-canto-popular-ft-mireya-ramos/711950?afflky=TheChapel",
-   "tags": [
-    "music",
-    "world"
-   ]
-  },
-  {
-   "kind": "event",
-   "source": "Medicine for Nightmares",
-   "area": "Medicine for Nightmares, 3036 24th St",
-   "lat": 37.7527,
-   "lng": -122.4123,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": false,
-   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-btks--2026-12-18",
-   "name": "Other Dimensions in Sound presents BTKS(Boyce, Trinidad, Kierbel, & Shalhoub)",
-   "start": "2026-12-18T19:00:00.892000-08:00",
-   "end": "2026-12-18T21:00:00.892000-08:00",
-   "free": null,
-   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
-   "url": "https://www.medicinefornightmares.com/events/8g5mxfzexl52lkm66jhmmyzkfwa7g5"
-  },
-  {
-   "id": "ml-10042208-2026-12-18",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Bard Theatre presents The Importance of Being Earnest",
-   "area": "Victoria Theatre",
-   "lat": 37.764859,
-   "lng": -122.418865,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-18T19:30:00-08:00",
-   "end": "2026-12-18T21:00:00-08:00",
-   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, with a focus on its LGBTQ+ themes.",
-   "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-18/"
-  },
-  {
-   "id": "bird-beckett-books-39149-2026-12-18",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Scott Foster Combo",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-18T19:30:00-08:00",
-   "end": "2026-12-18T21:30:00-08:00",
-   "note": "Tonight, Scott is joined by long-time close collaborators Larry De La Cruz (sax) and Dan Foltz (drums), with the great young bassist Dexter Williams joining the fun. Larry will be setting the repertoire! Come hang and en",
-   "url": "https://birdbeckett.com/event/scott-foster_2026-12-18/",
-   "bookAhead": false,
-   "price": "$20"
-  },
-  {
-   "id": "ml-10042075-2026-12-18",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-18T20:00:00-08:00",
-   "end": "2026-12-18T22:00:00-08:00",
-   "note": "Theatre of Yugen presents A Noh Christmas Carol, transporting Dickens' tale to Edo-to-Meiji-era Japan in Noh style.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-18/"
-  },
-  {
-   "kind": "event",
-   "source": "Great American Music Hall",
-   "area": "Great American Music Hall, 859 O'Farrell St",
-   "lat": 37.7848,
-   "lng": -122.4189,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-great-american-music-the-mother-hips-annual-holiday-show-2026-12-18",
-   "name": "The Mother Hips Annual Holiday Show",
-   "start": "2026-12-18T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Rock at Great American Music Hall. With with The New Suburbans. Doors at 7:00PM / Show at 8:00PM. $34.00-$37.00.",
-   "url": "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show/704853?afflky=GreatAmericanMusicHall",
-   "tags": [
-    "music",
-    "songs"
-   ],
-   "price": "$34–37"
-  },
-  {
-   "id": "ml-10042219-2026-12-18",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Circus Something presents The Longest Night: Addiction",
-   "area": "Dance Mission Theater",
-   "lat": 37.7524015,
-   "lng": -122.4188994,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-18T20:30:00-08:00",
-   "end": "2026-12-18T22:00:00-08:00",
-   "note": "Circus Something's show The Longest Night: Addiction explores drugs, sex, work, food, technology, and shopping as compulsions.",
-   "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-18/"
-  },
-  {
-   "id": "w-the-lab-whitney-johnson-lia-kohl-macie-stewart-marguerite-br-2026-12-18",
-   "kind": "event",
-   "source": "The Lab",
-   "name": "Whitney Johnson, Lia Kohl, Macie Stewart + Marguerite Brown",
-   "area": "The Lab, 2948 16th St",
-   "lat": 37.7653,
-   "lng": -122.4184,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-18T20:30:00-08:00",
-   "end": "2026-12-18T22:30:00-08:00",
-   "note": "Performers Whitney Johnson, Lia Kohl, Macie Stewart and Marguerite Brown give a live show; the listing gives no further description.",
-   "url": "https://www.thelab.org/",
-   "bookAhead": false
-  },
-  {
-   "id": "indy-8420-2026-12-18",
-   "kind": "event",
-   "source": "The Independent",
-   "name": "Petey USA",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-18T21:00:00-08:00",
-   "end": null,
-   "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/petey-usa/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "w-bottom-of-the-hill-two-gallants-with-the-wind-ups-2026-12-18",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Two Gallants with The Wind-Ups",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-18T21:00:00-08:00",
-   "end": null,
-   "note": "Two Gallants play rock, blues and folk, with lo-fi power pop from The Wind-Ups; 21 and over.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "ml-892060-2026-12-18",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "CASA TULUM – A Tulum Inspired House Music Party",
-   "area": "Public Works",
-   "lat": 37.7689012,
-   "lng": -122.4193734,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-18T21:30:00-08:00",
-   "end": "2026-12-18T23:59:00-08:00",
-   "note": "A 21+ night of Tulum-inspired deep and melodic house music with DJs at Public Works.",
-   "url": "https://missionlocal.org/event/public-works-casa-tulum-a-tulum-inspired-house-music-party/"
+   "start": "2026-12-19T13:00:00-08:00",
+   "end": "2026-12-19T19:00:00-08:00",
+   "note": "A Very Merry Valencia San Francisco Cafe & Mainstage December 19 & 20, 2026 1:00 pm – 7:00 pm Food Vendor: Cali Sweet Cakes Performances Featuring: 1:00 pm – 2:00 pm Puppet Show and Star Making with Lauren Smith “Witch H",
+   "url": "https://missionlocal.org/event/the-marsh-a-very-merry-valencia/2026-12-19/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042266-2026-12-19"
+   }
   },
   {
    "id": "sfpl-2026-12-19-film-project-hail-mary",
@@ -460,7 +89,7 @@
    "free": null,
    "start": "2026-12-19T14:00:00-08:00",
    "end": "2026-12-19T16:00:00-08:00",
-   "note": "Cover artist Jessica Fong celebrates the 50th issue of DC's POISON IVY at Mission Comics & Art.",
+   "note": "Celebrate 50 issues of POISON IVY with cover artist Jessica Fong! Read a preview of this landmark issue at https://aiptcomics.com/2026/11/25/dc-preview-poison-ivy-50/",
    "url": "https://missionlocal.org/event/mission-comics-art-celebrate-poison-ivy-50-with-cover-artist-jessica-fong/"
   },
   {
@@ -528,7 +157,7 @@
    "free": null,
    "start": "2026-12-19T16:30:00-08:00",
    "end": "2026-12-19T18:00:00-08:00",
-   "note": "Circus Something's show The Longest Night: Addiction explores drugs, sex, work, food, technology, and shopping as compulsions.",
+   "note": "Circus Something presents The Longest Night: Addiction at Dance Mission Theater Dec 18-20, 2026 Fri 8:30pm Sat 4:30 & 8:30pm Sun 4:30pm Tickets: https://circussomething.com/ Drugs, sex, work, food, technology, shopping, ",
    "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-19/1/"
   },
   {
@@ -545,7 +174,7 @@
    "free": null,
    "start": "2026-12-19T17:30:00-08:00",
    "end": "2026-12-19T21:30:00-08:00",
-   "note": "Halsey and the Hi-Hats play retro holiday and jazz favorites at a dinner dance party.",
+   "note": "Halsey and the Hi-Hats playing the very best retro holiday songs and other fun jazz favorites. Holiday Dinner Dance Party w/ Halsey & The Hi-Hats The Hi-Hats’ Holiday Extravaganza: Have Yourself a Merry Little Christmas ",
    "url": "https://missionlocal.org/event/verdi-club-holiday-dinner-dance-party-w-halsey-the-hi-hats/"
   },
   {
@@ -562,8 +191,44 @@
    "free": null,
    "start": "2026-12-19T18:00:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
-   "note": "Solo exhibition by Bay Area muralist Emily Fromm, known for bold, flat-colored contemporary landscapes of urban life.",
+   "note": "Emily Fromm artist statement: Emily Fromm is a Bay Area artist and muralist known for creating contemporary landscapes characterized by bold, clean lines and flat, limited color palettes which tell the stories of our urb",
    "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2026-12-19/"
+  },
+  {
+   "id": "ml-890468-2026-12-19",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Frede Pop-Up – Winter Dinner",
+   "area": "18 Reasons",
+   "lat": 37.7615756,
+   "lng": -122.4253905,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-19T18:30:00-08:00",
+   "end": "2026-12-19T21:30:00-08:00",
+   "note": "Frede is the new concept from Gaby Maeda and Blake Cole – the magnificent duo behind the beloved Oakland queer bar, Friends and Family. Their new concept is all about fostering queer celebration, savoring elevated and in",
+   "url": "https://missionlocal.org/event/18-reasons-frede-pop-up-winter-dinner/",
+   "price": "$120"
+  },
+  {
+   "id": "w-make-out-room-the-aerosols-paula-frazer-and-tarnation-2026-12-19",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "The AEROSOLS + PAULA FRAZER and TARNATION",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-19T19:00:00-08:00",
+   "end": "2026-12-19T21:30:00-08:00",
+   "note": "Live music bill with The Aerosols, Paula Frazer and Tarnation.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "ml-10042209-2026-12-19",
@@ -579,7 +244,7 @@
    "free": null,
    "start": "2026-12-19T19:30:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
-   "note": "Bard Theatre stages Oscar Wilde's comedy The Importance of Being Earnest, with a focus on its LGBTQ+ themes.",
+   "note": "Bard Theatre cordially invites you to join us for Oscar Wilde’s beloved romantic comedy, The Importance of Being Earnest! With a focus on highlighting LGBTQ+ themes from the original text, this production infuses Wilde’s",
    "url": "https://missionlocal.org/event/victoria-theatre-bard-theatre-presents-the-importance-of-being-earnest/2026-12-19/"
   },
   {
@@ -602,22 +267,21 @@
    "price": "$20"
   },
   {
-   "id": "rpah-18625-2026-12-19",
+   "id": "ml-892030-2026-12-19",
    "kind": "event",
-   "source": "Red Poppy Art House",
+   "source": "Mission Local",
    "name": "Walking Water",
-   "area": "Red Poppy Art House, 2698 Folsom St",
-   "lat": 37.7544,
-   "lng": -122.4146,
+   "area": "Red Poppy Art House",
+   "lat": 37.7542156,
+   "lng": -122.4145376,
    "indoor": true,
    "exp": 0,
    "off": 0,
    "free": null,
    "start": "2026-12-19T19:30:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
-   "note": "An intimate performance at Red Poppy Art House, a small Mission arts space; advance tickets recommended.",
-   "url": "https://redpoppyarthouse.org/event/walking-water/",
-   "bookAhead": true
+   "note": "An Odyssey of Sound and Movement | Live Music & Contemporary Dance | Jackeline Rago · Carlos Caminos · Juliana Mendonca Water knows no borders. It travels, transforms, and connects continents. We are water in motion, car",
+   "url": "https://missionlocal.org/event/red-poppy-art-house-walking-water/"
   },
   {
    "id": "ml-10042076-2026-12-19",
@@ -633,7 +297,7 @@
    "free": null,
    "start": "2026-12-19T20:00:00-08:00",
    "end": "2026-12-19T22:00:00-08:00",
-   "note": "Theatre of Yugen presents A Noh Christmas Carol, transporting Dickens' tale to Edo-to-Meiji-era Japan in Noh style.",
+   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-19/"
   },
   {
@@ -650,7 +314,7 @@
    "free": false,
    "start": "2026-12-19T20:00:00-08:00",
    "end": null,
-   "note": "A holiday pop punk and emo show featuring Like Roses, Kiss the Scientist and Ikana.",
+   "note": "Like Roses, Kiss the Scientist, and Ikana play pop punk, emo, and alternative rock in an all-ages holiday show.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -713,7 +377,7 @@
    "free": null,
    "start": "2026-12-19T21:00:00-08:00",
    "end": "2026-12-19T23:00:00-08:00",
-   "note": "A 21+ electronic music night with Supertask and Goopsteppa at Public Works.",
+   "note": "Saturday, December 19th, 9:00pm – 2am Main Room / 21+ / Limited Capacity —— LINEUP: Supertask Goopsteppa —— SUPERTASK BIO: For the people who love to experience music, look no further than Supertask. With deep roots in h",
    "url": "https://missionlocal.org/event/public-works-supertask-goopsteppa-presented-by-pw-bicycle-day/"
   },
   {
@@ -731,11 +395,29 @@
    "start": "2026-12-19T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (It's Relative! Presents). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (It's Relative! Presents). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/the-emo-night-tour-14/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "w-make-out-room-el-superritmo-2026-12-19",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "El SUPERRITMO!",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-19T22:00:00-08:00",
+   "end": "2026-12-19T02:00:00-08:00",
+   "note": "DJ El Kool Kyle and DJ Roger Más play cumbia, dancehall, hip-hop, reggaeton and salsa.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "rpah-18660-2026-12-20",
@@ -812,12 +494,29 @@
    "free": null,
    "start": "2026-12-20T15:00:00-08:00",
    "end": "2026-12-20T17:00:00-08:00",
-   "note": "Theatre of Yugen presents A Noh Christmas Carol, transporting Dickens' tale to Edo-to-Meiji-era Japan in Noh style.",
+   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
    "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-20/",
    "also": {
     "page": "index.html",
     "id": "ml-10042077-2026-12-20"
    }
+  },
+  {
+   "id": "ml-890474-2026-12-20",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Winter Solstice, A Vegetarian Feast",
+   "area": "18 Reasons",
+   "lat": 37.7615756,
+   "lng": -122.4253905,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-20T16:00:00-08:00",
+   "end": "2026-12-20T20:00:00-08:00",
+   "note": "One of the ways that our head chef, Gracie, connects to food is through the season. During the darkest time of year, savoring the grounding, restorative, hearty flavors of winter brings her great joy and comfort. She hop",
+   "url": "https://missionlocal.org/event/18-reasons-winter-solstice-a-vegetarian-feast/"
   },
   {
    "id": "ml-10042222-2026-12-20",
@@ -830,15 +529,11 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-20T16:30:00-08:00",
    "end": "2026-12-20T18:00:00-08:00",
-   "note": "Circus Something's aerial and physical performance The Longest Night: Addiction explores drugs, sex, work, food, and technology through circus art.",
-   "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-20/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042222-2026-12-20"
-   }
+   "note": "Circus Something presents The Longest Night: Addiction at Dance Mission Theater Dec 18-20, 2026 Fri 8:30pm Sat 4:30 & 8:30pm Sun 4:30pm Tickets: https://circussomething.com/ Drugs, sex, work, food, technology, shopping, ",
+   "url": "https://missionlocal.org/event/dance-mission-theater-circus-something-presents-the-longest-night-addiction/2026-12-20/"
   },
   {
    "id": "bird-beckett-books-39317-2026-12-20",
@@ -877,10 +572,28 @@
    "url": "https://www.medicinefornightmares.com/events/wznyxhgjg7trwph8w24kzgr8f5spb3"
   },
   {
-   "id": "w-bottom-of-the-hill-just-friends-new-order-tribute-with-carpo-2026-12-20",
+   "id": "w-make-out-room-recliner-the-nines-kicking-rocks-2026-12-20",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "RECLINER + The NINES + KICKING ROCKS",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-20T19:00:00-08:00",
+   "end": "2026-12-20T22:00:00-08:00",
+   "note": "Live rock bill featuring the bands Recliner, The Nines and Kicking Rocks.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
+   "id": "w-bottom-of-the-hill-just-friends-a-tribute-to-new-order-2026-12-20",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Just Friends (New Order tribute) with Carpool Tunnel and Bones Shredder",
+   "name": "Just Friends (a tribute to New Order)",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -890,7 +603,7 @@
    "free": false,
    "start": "2026-12-20T19:30:00-08:00",
    "end": null,
-   "note": "A New Order tribute by Just Friends, joined by indie rock Carpool Tunnel and power pop punk Bones Shredder.",
+   "note": "Just Friends plays a New Order tribute, supported by Carpool Tunnel and Bones Shredder, in an all-ages show.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -914,11 +627,25 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042229-2026-12-20"
-   }
+   ]
+  },
+  {
+   "id": "w-make-out-room-dimensions-w-dj-2nite-2026-12-20",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DIMENSIONS w/ DJ 2NITE",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-20T22:00:00-08:00",
+   "end": "2026-12-20T02:00:00-08:00",
+   "note": "DJ 2NITE plays the Dimensions night, themed Heart beeps and Brain waves.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "kind": "event",
@@ -955,7 +682,7 @@
    "free": false,
    "start": "2026-12-21T20:00:00-08:00",
    "end": null,
-   "note": "Goth and post-punk night with tributes to Siouxsie, the Sisters of Mercy and Pixies, plus Cult Strange; 21 and over.",
+   "note": "Voodoo Dolly, Cult Strange, and Debased play goth, post-punk, and Pixies-tribute sets at a 21+ ball.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -977,6 +704,23 @@
    "url": "https://sfpl.org/events/2026/12/22/film-my-man-godfrey-screening-and-discussion"
   },
   {
+   "id": "ml-10042115-2026-12-22",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Tuesday Night Lindy Hop and Balboa Classes",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-22T19:00:00-08:00",
+   "end": "2026-12-22T21:00:00-08:00",
+   "note": "In December 2026, the Woodchopper’s Ball is offering monthly class series in LINDY HOP and BALBOA. All December 2026 monthly class series run on Tuesdays for 4 weeks: December 1, 8, 15, and 22. The Woodchopper’s Ball wil",
+   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-and-balboa-classes-8/2026-12-22/"
+  },
+  {
    "kind": "event",
    "source": "Medicine for Nightmares",
    "area": "Medicine for Nightmares, 3036 24th St",
@@ -995,21 +739,21 @@
    "url": "https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-4"
   },
   {
-   "id": "artists-television-a-18046-2026-12-22",
+   "id": "w-make-out-room-sad-bastard-club-sf-tenants-union-fundraiser-s-2026-12-22",
    "kind": "event",
-   "source": "Artists' Television Access",
-   "name": "CCSF Advanced Cinematography Film Finals",
-   "area": "Artists' Television Access, 992 Valencia St",
-   "lat": 37.7569,
-   "lng": -122.4212,
+   "source": "Make-Out Room",
+   "name": "Sad Bastard Club: SF Tenants Union Fundraiser Songwriter Round-Robin",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
+   "free": false,
    "start": "2026-12-22T19:30:00-08:00",
-   "end": "2026-12-22T19:30:00-08:00",
-   "note": "Student work created in CCSF’s Advanced Cinematography class. Work by: Al Atilano, Enkh-Amgasan Burentsogt, Edgardo Caballero, Juan Cavalleiro, Shelly Chow, Terence Chrisman, Rajan Dalal, Marvin Jimenez, Makeda Junge Abi",
-   "url": "https://www.atasite.org/event/ccsf-advanced-cinematography-film-finals/",
+   "end": "2026-12-22T21:30:00-08:00",
+   "note": "Host Tom Heyman leads a songwriter round-robin with Peter Case and Jesse DeNatale, benefiting the SF Tenants Union.",
+   "url": "https://www.makeoutroom.com/",
    "bookAhead": false
   },
   {
@@ -1023,21 +767,17 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-22T20:00:00-08:00",
    "end": "2026-12-22T22:00:00-08:00",
-   "note": "Theatre of Yugen's Noh-style retelling of A Christmas Carol, transposed to Japan's Edo-to-Meiji transition.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-22/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042078-2026-12-22"
-   }
+   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
+   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-22/"
   },
   {
-   "id": "w-bottom-of-the-hill-the-hooks-with-the-greasy-gills-and-the-u-2026-12-22",
+   "id": "w-bottom-of-the-hill-the-hooks-2026-12-22",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "The Hooks with The Greasy Gills and The Ultra Sounds",
+   "name": "The Hooks",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1047,7 +787,7 @@
    "free": false,
    "start": "2026-12-22T20:30:00-08:00",
    "end": null,
-   "note": "Irish-style punk and folk rock from The Hooks, with surf rock from The Greasy Gills and pop and post-punk from The Ultra Sounds.",
+   "note": "The Hooks play Irish-style punk and folk rock, with The Greasy Gills and The Ultra Sounds, in an all-ages show.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1062,15 +802,46 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-22T21:00:00-08:00",
    "end": "2026-12-22T23:59:00-08:00",
-   "note": "Nick Rossi's Swing Six plays hard-driving 1930s and 1940s small-band swing, followed by an after-hours jam at the Woodchopper's Ball.",
-   "url": "https://missionlocal.org/event/verdi-club-nick-rossi-swing-six-after-hours-jam-at-the-woodchoppers-ball-holiday-swing-party/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-891752-2026-12-22"
-   }
+   "note": "NICK ROSSI SWING SIX: Swing rhythm guitarist Nick Rossi, who can often be seen and heard playing throughout the Bay Area and beyond with other bands, brings his own all-star group to play hard-driving 1930’s-1940’s small",
+   "url": "https://missionlocal.org/event/verdi-club-nick-rossi-swing-six-after-hours-jam-at-the-woodchoppers-ball-holiday-swing-party/"
+  },
+  {
+   "id": "ml-10040173-2026-12-23",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Clases de Yoga",
+   "area": "The Women’s Building",
+   "lat": 37.7614397,
+   "lng": -122.4226557,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-23T08:00:00-08:00",
+   "end": "2026-12-23T17:00:00-08:00",
+   "note": "¡Regresan nuestras clases de Yoga! Acompáñanos todos los miércoles desde el 15 de julio, de 2:00 a 3:00 PM, en El Edificio de Mujeres, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar Comunitario para Ment",
+   "url": "https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026-12-23/"
+  },
+  {
+   "id": "w-make-out-room-winter-wonderland-love-for-lotusland-gala-bene-2026-12-23",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "WINTER WONDERLAND: Love for Lotusland Gala Benefit",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-23T18:30:00-08:00",
+   "end": "2026-12-23T21:30:00-08:00",
+   "note": "Fundraiser ball with performers Karina Denike, Meryl Press and others, DJ sets and a silent auction to fund a yoga center.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "ml-10042079-2026-12-23",
@@ -1083,15 +854,11 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-23T20:00:00-08:00",
    "end": "2026-12-23T22:00:00-08:00",
-   "note": "Theatre of Yugen's Noh-style retelling of A Christmas Carol, transposed to Japan's Edo-to-Meiji transition.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-23/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042079-2026-12-23"
-   }
+   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
+   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-23/"
   },
   {
    "id": "indy-8500-2026-12-23",
@@ -1108,7 +875,7 @@
    "start": "2026-12-23T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/ray-and-paul-2/",
    "tags": [
     "music"
@@ -1134,17 +901,13 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891799-2026-12-23"
-   }
+   ]
   },
   {
-   "id": "w-bottom-of-the-hill-swingin-utters-with-western-addiction-and-2026-12-23",
+   "id": "w-bottom-of-the-hill-swingin-utters-2026-12-23",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Swingin' Utters with Western Addiction and Seized Up",
+   "name": "Swingin' Utters",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1154,9 +917,27 @@
    "free": false,
    "start": "2026-12-23T20:30:00-08:00",
    "end": null,
-   "note": "Punk rock 'n' roll from Swingin' Utters, with old-school punk from Western Addiction and Seized Up; 21 and over.",
+   "note": "Swingin' Utters play punk rock 'n' roll, with Western Addiction and Seized Up, in a 21+ show.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
+  },
+  {
+   "id": "w-make-out-room-calitalo-disco-2026-12-23",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "CALITALO DISCO",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-23T22:00:00-08:00",
+   "end": "2026-12-23T02:00:00-08:00",
+   "note": "DJ Nino Msk & Friends play Afro, Italo, funky, nu, tropical disco and house on wax.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "kind": "event",
@@ -1203,6 +984,24 @@
    "price": "$22–25"
   },
   {
+   "id": "w-make-out-room-burn-down-the-disco-a-neo-pagan-dance-party-2026-12-25",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "BURN DOWN the DiSCO: A Neo-Pagan Dance Party",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-25T22:00:00-08:00",
+   "end": "2026-12-25T02:00:00-08:00",
+   "note": "DJ 2shy-shy and DJ melt w/U play all-vinyl wave, disco, funk and international tracks.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "sfpl-2026-12-26-performance-storytime-grown-ups",
    "kind": "event",
    "source": "sfpl",
@@ -1220,10 +1019,10 @@
    "url": "https://sfpl.org/events/2026/12/26/performance-storytime-grown-ups"
   },
   {
-   "id": "w-bottom-of-the-hill-bottom-of-the-hill-final-bash-night-1-2026-12-26",
+   "id": "w-bottom-of-the-hill-top-secret-robot-alliance-a-tribute-to-ne-2026-12-26",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Bottom of the Hill Final Bash, Night 1",
+   "name": "Top Secret Robot Alliance (a tribute to New Order)",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1233,9 +1032,27 @@
    "free": false,
    "start": "2026-12-26T16:30:00-08:00",
    "end": null,
-   "note": "Short sets from many Bay Area bands, including Top Secret Robot Alliance, Buzzed Lightbeer, Sutros and Ari Vais, celebrating the venue's original owners.",
+   "note": "Top Secret Robot Alliance headlines a farewell-week bash with many local bands, including garage, power pop, and punk acts.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
+  },
+  {
+   "id": "w-make-out-room-fisherman-s-tiki-band-tbd-2026-12-26",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "FISHERMAN'S TIKI BAND + TBD",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2026-12-26T18:30:00-08:00",
+   "end": "2026-12-26T21:30:00-08:00",
+   "note": "Fisherman's Tiki Band performs live with a second act still to be announced.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "bird-beckett-books-39189-2026-12-26",
@@ -1267,15 +1084,11 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-26T20:00:00-08:00",
    "end": "2026-12-26T22:00:00-08:00",
-   "note": "Theatre of Yugen's Noh-style retelling of A Christmas Carol, transposed to Japan's Edo-to-Meiji transition.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-26/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042080-2026-12-26"
-   }
+   "note": "Theatre of Yugen retells Dickens' A Christmas Carol in Noh style, setting Victorian England in Japan's Edo-to-Meiji transition.",
+   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-26/"
   },
   {
    "kind": "event",
@@ -1297,11 +1110,7 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891803-2026-12-26"
-   }
+   ]
   },
   {
    "kind": "event",
@@ -1324,6 +1133,24 @@
     "music"
    ],
    "price": "$34–37"
+  },
+  {
+   "id": "w-make-out-room-el-superritmo-2026-12-26",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "El SUPERRITMO!",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-26T22:00:00-08:00",
+   "end": "2026-12-26T02:00:00-08:00",
+   "note": "DJ El Kool Kyle and DJ Roger Más play cumbia, dancehall, hip-hop, reggaeton and salsa.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "bird-beckett-books-39951-2026-12-27",
@@ -1355,21 +1182,17 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2026-12-27T15:00:00-08:00",
    "end": "2026-12-27T17:00:00-08:00",
-   "note": "Theatre of Yugen's Noh-style matinee of A Christmas Carol, transposed to Japan's Edo-to-Meiji transition.",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-27/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042081-2026-12-27"
-   }
+   "note": "Theatre of Yugen's Noh-style retelling of Dickens' A Christmas Carol, relocating Victorian England to Meiji-era Japan, has a matinee performance.",
+   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-27/"
   },
   {
-   "id": "w-bottom-of-the-hill-bottom-of-the-hill-final-bash-night-2-2026-12-27",
+   "id": "w-bottom-of-the-hill-bottom-of-the-hill-farewell-bash-sunday-2026-12-27",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Bottom of the Hill Final Bash, Night 2",
+   "name": "Bottom of the Hill Farewell Bash (Sunday)",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1379,7 +1202,7 @@
    "free": false,
    "start": "2026-12-27T16:30:00-08:00",
    "end": null,
-   "note": "Short sets from many Bay Area bands, including Mark Eitzel, Devoted Fans, Sweetwater and Strange Cities, celebrating the venue's original owners.",
+   "note": "A farewell-week all-ages bill of Bay Area bands, including Mark Eitzel, Sweetwater, and Strange Cities, marking the venue's final owner chapter.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1443,6 +1266,24 @@
    "price": "$34–37"
   },
   {
+   "id": "w-make-out-room-dimensions-w-dj-2nite-2026-12-27",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DIMENSIONS w/ DJ 2NITE",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-27T22:00:00-08:00",
+   "end": "2026-12-27T02:00:00-08:00",
+   "note": "DJ 2NITE plays the Dimensions night, themed Heart beeps and Brain waves.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "sfpl-2026-12-28-film-repeat-performance",
    "kind": "event",
    "source": "sfpl",
@@ -1460,10 +1301,10 @@
    "url": "https://sfpl.org/events/2026/12/28/film-repeat-performance"
   },
   {
-   "id": "w-bottom-of-the-hill-man-or-astro-man-and-the-subsonics-2026-12-28",
+   "id": "w-bottom-of-the-hill-man-or-astro-man-2026-12-28",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Man or Astro-man? and The Subsonics",
+   "name": "Man or Astro-man?",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1473,7 +1314,7 @@
    "free": false,
    "start": "2026-12-28T21:00:00-08:00",
    "end": null,
-   "note": "Instrumental surf rock from Man or Astro-man? with garage punk and 60s rock from The Subsonics, closing out the venue's final run.",
+   "note": "Man or Astro-man? play instrumental surf and alternative rock, with The Subsonics spinning garage punk and surf.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1513,10 +1354,28 @@
    "url": "https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-5"
   },
   {
-   "id": "w-bottom-of-the-hill-man-or-astro-man-and-the-subsonics-2026-12-29",
+   "id": "w-make-out-room-dj-huffy-house-not-house-2026-12-29",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DJ HUFFY: House/Not House",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-29T21:00:00-08:00",
+   "end": "2026-12-29T02:00:00-08:00",
+   "note": "DJ Huffy spins a house and non-house music night.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
+   "id": "w-bottom-of-the-hill-man-or-astro-man-2026-12-29",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Man or Astro-man? and The Subsonics",
+   "name": "Man or Astro-man?",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1526,7 +1385,7 @@
    "free": false,
    "start": "2026-12-29T21:00:00-08:00",
    "end": null,
-   "note": "Instrumental surf rock from Man or Astro-man? with garage punk and 60s rock from The Subsonics, with Sid Presley spinning records.",
+   "note": "Man or Astro-man? play instrumental surf and alternative rock, with The Subsonics and DJ Sid Presley spinning 60s rock.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1573,17 +1432,13 @@
    "tags": [
     "music",
     "world"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891807-2026-12-30"
-   }
+   ]
   },
   {
-   "id": "w-bottom-of-the-hill-shannon-shaw-with-tino-drima-foodcourt-an-2026-12-30",
+   "id": "w-bottom-of-the-hill-shannon-shaw-2026-12-30",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "Shannon Shaw with Tino Drima, Foodcourt and Sasquatch Borracho",
+   "name": "Shannon Shaw",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1593,7 +1448,7 @@
    "free": false,
    "start": "2026-12-30T21:00:00-08:00",
    "end": null,
-   "note": "Soulful singer Shannon Shaw headlines, joined by garage punk from Tino Drima and DJ sets from Foodcourt and Sasquatch Borracho.",
+   "note": "Soulful local singer Shannon Shaw headlines, joined by Tino Drima and DJs Foodcourt and Sasquatch Borracho.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1612,11 +1467,29 @@
    "start": "2026-12-30T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (2nd Show Added by Popular Demand!). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (2nd Show Added by Popular Demand!). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "w-make-out-room-calitalo-disco-2026-12-30",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "CALITALO DISCO",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2026-12-30T22:00:00-08:00",
+   "end": "2026-12-30T02:00:00-08:00",
+   "note": "DJ Nino Msk & Friends play Afro, Italo, funky, nu, tropical disco and house on wax.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "sfpl-2026-12-31-film-20-feet-stardom",
@@ -1649,12 +1522,26 @@
    "free": false,
    "start": "2026-12-31T19:30:00-08:00",
    "end": "2026-12-31T23:59:00-08:00",
-   "note": "The Cosmo Alleycats play a New Year's Eve dinner dance with a meal by Chef Fernando Ochoa at the Verdi Club.",
-   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-885631-2026-12-31"
-   }
+   "note": "The Cosmo Alleycats play a New Year's Eve dinner dance at the Verdi Club, with dinner by Chef Fernando Ochoa.",
+   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/"
+  },
+  {
+   "id": "w-make-out-room-disco-plastique-new-year-s-eve-2026-2026-12-31",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DISCO Plastique! New Year's Eve 2026",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2026-12-31T20:00:00-08:00",
+   "end": "2026-12-31T02:00:00-08:00",
+   "note": "DJ 2shy-shy and DJ melt w/U spin disco, new wave, electro-cumbia, hip-hop and synth, with a balloon drop and midnight champagne toast.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "kind": "event",
@@ -1678,10 +1565,10 @@
    ]
   },
   {
-   "id": "w-bottom-of-the-hill-new-year-s-eve-with-shannon-shaw-will-spr-2026-12-31",
+   "id": "w-bottom-of-the-hill-shannon-shaw-new-year-s-eve-2026-12-31",
    "kind": "event",
    "source": "Bottom of the Hill",
-   "name": "New Year's Eve with Shannon Shaw, Will Sprott and DJs",
+   "name": "Shannon Shaw New Year's Eve",
    "area": "Bottom of the Hill, 1233 17th St",
    "lat": 37.765,
    "lng": -122.3961,
@@ -1691,7 +1578,7 @@
    "free": false,
    "start": "2026-12-31T21:00:00-08:00",
    "end": null,
-   "note": "Shannon Shaw headlines a New Year's Eve show with folk rock 'n' roll from Will Sprott and DJ sets from Sid Presley and Classic Bar Music.",
+   "note": "Shannon Shaw closes out the year, with Will Sprott playing folk rock and soul and DJs spinning dance and bar hits.",
    "url": "https://www.bottomofthehill.com/calendar.html",
    "bookAhead": true
   },
@@ -1715,11 +1602,7 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891813-2026-12-31"
-   }
+   ]
   },
   {
    "id": "indy-8563-2026-12-31",
@@ -1736,28 +1619,11 @@
    "start": "2026-12-31T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (New Year’s Eve! + Open Bar All Night). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (New Year’s Eve! + Open Bar All Night). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
    "tags": [
     "music"
    ]
-  },
-  {
-   "id": "sfpl-2027-01-02-workshop-national-aids-memorial-quilt-repair-and-panel-making-workshop",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "National AIDS Memorial Quilt Repair and Panel Making Workshop",
-   "area": "Main Library",
-   "lat": 37.779,
-   "lng": -122.4157,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-01-02T12:00:00-08:00",
-   "end": "2027-01-02T16:00:00-08:00",
-   "note": "Help preserve a powerful piece of history and create new ways to honor loved ones at this hands-on workshop with the National AIDS Memorial. No sewing experience needed — all are welcome.",
-   "url": "https://sfpl.org/events/2027/01/02/workshop-national-aids-memorial-quilt-repair-and-panel-making-workshop"
   },
   {
    "id": "sfpl-2027-01-02-activity-improv-theatre",
@@ -1775,6 +1641,29 @@
    "end": "2027-01-02T16:30:00-08:00",
    "note": "Improvisational theatre consists of games, exercises, and techniques to create spontaneous monologues and scenes. These monthly sessions are open to everyone, no prior experience necessary. Have fun with others and make stuff up based on your background and imagination.",
    "url": "https://sfpl.org/events/2027/01/02/activity-improv-theatre"
+  },
+  {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-greyhound-pos-2027-01-02",
+   "name": "Greyhound, POS",
+   "start": "2027-01-02T19:30:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Punk at Great American Music Hall. With with Civic Joy Fucks, Blood Compact, Godstomper. Doors at 7:00PM / Show at 7:30PM. $15.00.",
+   "url": "https://wl.seetickets.us/event/greyhound-pos/713054?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music",
+    "songs"
+   ],
+   "price": "$15"
   },
   {
    "id": "bird-beckett-books-39964-2027-01-02",
@@ -1832,7 +1721,7 @@
    "start": "2027-01-02T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/shaheri/",
    "tags": [
     "music"
@@ -1980,6 +1869,24 @@
    "url": "https://www.spur.org/events/2027-01-06/evidence-community-based-public-safety"
   },
   {
+   "id": "cwc-one-in-a-million-documentary-screening-and-discuss-2027-01-06",
+   "kind": "event",
+   "source": "Commonwealth Club",
+   "name": "One in a Million: Documentary Screening and Discussion",
+   "area": "Commonwealth Club, 110 The Embarcadero",
+   "lat": 37.7932,
+   "lng": -122.3925,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-06T17:30:00-08:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "A Commonwealth Club talk; tickets and details on the event page.",
+   "url": "https://www.commonwealthclub.org/events"
+  },
+  {
    "id": "sfpl-2027-01-06-performance-mutants-live",
    "kind": "event",
    "source": "sfpl",
@@ -2046,7 +1953,7 @@
    "start": "2027-01-06T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sab-star/",
    "tags": [
     "music"
@@ -2120,7 +2027,7 @@
    "start": "2027-01-07T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/stoop-sessions-live/",
    "tags": [
     "music"
@@ -2184,6 +2091,27 @@
    "url": null
   },
   {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-the-mom-dance-party-by-moms-feelin-thems-2027-01-08",
+   "name": "The Mom Dance Party ® by Moms Feelin' Themselves",
+   "start": "2027-01-08T19:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Dance at Great American Music Hall. Doors at 7:00PM / Show at 7:00PM.",
+   "url": "https://wl.seetickets.us/event/the-mom-dance-party-r-by-moms-feelin-themselves/708498?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music"
+   ]
+  },
+  {
    "id": "bird-beckett-books-38878-2027-01-08",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -2217,7 +2145,7 @@
    "start": "2027-01-08T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/com-truise-b2b-matthew-dear/",
    "tags": [
     "music"
@@ -2258,12 +2186,8 @@
    "free": null,
    "start": "2027-01-09T18:00:00-08:00",
    "end": "2027-01-09T21:00:00-08:00",
-   "note": "Bay Area artist and muralist Emily Fromm presents Subliminal Sublime, a solo show of bold, flat-color urban landscapes.",
-   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10041990-2027-01-09"
-   }
+   "note": "Bay Area muralist Emily Fromm opens a solo show of contemporary landscapes with bold lines and limited color palettes.",
+   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/"
   },
   {
    "id": "bird-beckett-books-38881-2027-01-09",
@@ -2285,6 +2209,51 @@
    "price": "$20"
   },
   {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-anna-von-hausswolff-2027-01-09",
+   "name": "Anna von Hausswolff",
+   "start": "2027-01-09T20:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Singer/Songwriter at Great American Music Hall. With with KatzPascale. Doors at 7:00PM / Show at 8:00PM. $25.00-$30.00.",
+   "url": "https://wl.seetickets.us/event/anna-von-hausswolff/683672?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music",
+    "songs"
+   ],
+   "price": "$25–30"
+  },
+  {
+   "kind": "event",
+   "source": "The Chapel",
+   "area": "The Chapel, 777 Valencia St",
+   "lat": 37.7604,
+   "lng": -122.4213,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-the-chapel-swirlies-2027-01-09",
+   "name": "Swirlies",
+   "start": "2027-01-09T20:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Alternative at The Chapel. With Seko, Visuals by Zack Rodell, DJ Andy Cabic. Doors at 7:00PM / Show at 8:00PM. All Ages.",
+   "url": "https://wl.seetickets.us/event/swirlies/706410?afflky=TheChapel",
+   "tags": [
+    "music",
+    "songs"
+   ]
+  },
+  {
    "id": "indy-8494-2027-01-09",
    "kind": "event",
    "source": "The Independent",
@@ -2299,7 +2268,7 @@
    "start": "2027-01-09T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/scott-pemberton-the-westones-boot-juice/",
    "tags": [
     "music"
@@ -2529,7 +2498,7 @@
    "start": "2027-01-13T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (1st Annual High Sierra Foundation Winter Concert). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (1st Annual High Sierra Foundation Winter Concert). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/an-evening-with-karl-densons-afrosonic/",
    "tags": [
     "music"
@@ -2640,6 +2609,23 @@
    "bookAhead": false
   },
   {
+   "id": "ml-895339-2027-01-14",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Angst Hase Pfeffer Nase, Jenny Graf, Bonus Beast, Imminent Burial",
+   "area": "Peacock Lounge",
+   "lat": 37.7721881,
+   "lng": -122.4313871,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-01-14T20:00:00-08:00",
+   "end": "2027-01-14T23:00:00-08:00",
+   "note": "Four bands, Angst Hase Pfeffer Nase, Jenny Graf, Bonus Beast and Imminent Burial, play an all-ages bill at Peacock Lounge.",
+   "url": "https://missionlocal.org/event/peacock-lounge-angst-hase-pfeffer-nase-jenny-graf-bonus-beast-imminent-burial/"
+  },
+  {
    "id": "indy-8632-2027-01-14",
    "kind": "event",
    "source": "The Independent",
@@ -2654,7 +2640,7 @@
    "start": "2027-01-14T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Sapphic Prom Extravaganza). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Sapphic Prom Extravaganza). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/mayday-mae/",
    "tags": [
     "music"
@@ -2694,7 +2680,7 @@
    "start": "2027-01-15T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sister-nancy-the-steady-rock-band/",
    "tags": [
     "music"
@@ -2806,6 +2792,24 @@
    "price": "$25"
   },
   {
+   "id": "rpah-18625-2027-01-16",
+   "kind": "event",
+   "source": "Red Poppy Art House",
+   "name": "Walking Water",
+   "area": "Red Poppy Art House, 2698 Folsom St",
+   "lat": 37.7544,
+   "lng": -122.4146,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-16T19:30:00-08:00",
+   "end": "2027-01-16T21:00:00-08:00",
+   "note": "An intimate performance at Red Poppy Art House, a small Mission arts space; advance tickets recommended.",
+   "url": "https://redpoppyarthouse.org/event/walking-water/",
+   "bookAhead": true
+  },
+  {
    "id": "indy-8501-2027-01-16",
    "kind": "event",
    "source": "The Independent",
@@ -2820,11 +2824,28 @@
    "start": "2027-01-16T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/tapers-choice/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "ml-895365-2027-01-17",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Groundwork Panel: Building Partnerships Between Museums, Curators, & Artists with Disabilities",
+   "area": "Creativity Explored",
+   "lat": 37.7646386,
+   "lng": -122.4251432,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-17T11:00:00-08:00",
+   "end": "2027-01-17T12:30:00-08:00",
+   "note": "Museum curators, artists and studio leaders discuss what makes partnerships with artists with disabilities successful at Creativity Explored.",
+   "url": "https://missionlocal.org/event/creativity-explored-groundwork-panel-building-partnerships-between-museums-curators-artists-with-disabilities/"
   },
   {
    "id": "sfpl-2027-01-17-book-club-great-books-discussions",
@@ -2894,7 +2915,7 @@
    "start": "2027-01-17T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Reverie Tour (Rave Spell Set)). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Reverie Tour (Rave Spell Set)). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sts9/",
    "tags": [
     "music"
@@ -2985,7 +3006,7 @@
    "start": "2027-01-19T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Dearest Diary Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Dearest Diary Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/rin/",
    "tags": [
     "music"
@@ -3075,7 +3096,7 @@
    "start": "2027-01-20T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (plum in the pit tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (plum in the pit tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/josh-conway/",
    "tags": [
     "music"
@@ -3184,11 +3205,28 @@
    "start": "2027-01-21T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Partially Seated - An Evening With). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Partially Seated - An Evening With). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/the-stinkfoot-orchestra/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "ml-895356-2027-01-22",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "In The Shadows of the West (opening reception)",
+   "area": "SOMArts Cultural Center",
+   "lat": 37.7710595,
+   "lng": -122.4065654,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-22T18:00:00-08:00",
+   "end": "2027-01-22T21:00:00-08:00",
+   "note": "Curator Charles H. Lee opens an exhibition at SOMArts exploring histories and cultural traditions that shape views of the American West.",
+   "url": "https://missionlocal.org/event/somarts-cultural-center-in-the-shadows-of-the-west-opening-reception/"
   },
   {
    "id": "bird-beckett-books-40165-2027-01-22",
@@ -3224,11 +3262,28 @@
    "start": "2027-01-22T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Two Nights!). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (Two Nights!). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/the-brothers-comatose/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "sfpl-2027-01-23-presentation-photograph-history-care-and-conservation",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Photograph History, Care and Conservation",
+   "area": "Merced Branch Library",
+   "lat": 37.727,
+   "lng": -122.4765,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-23T14:00:00-08:00",
+   "end": "2027-01-23T15:30:00-08:00",
+   "note": "Explore best practices for handling, storing, and framing photographs to help preserve these complex and sensitive historic materials. Learn about photographic techniques used across the decades and how different photographic processes affect the care and preservation of these historic treasures.",
+   "url": "https://sfpl.org/events/2027/01/23/presentation-photograph-history-care-and-conservation"
   },
   {
    "id": "rpah-18565-2027-01-23",
@@ -3281,7 +3336,7 @@
    "start": "2027-01-23T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Two Nights!). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (Two Nights!). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/the-brothers-comatose-2/",
    "tags": [
     "music"
@@ -3306,6 +3361,23 @@
    "bookAhead": false
   },
   {
+   "id": "sfpl-2027-01-24-performance-houwan-howan-yanchanghui",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Performance: 后顽 Howan 演唱会",
+   "area": "Main Library",
+   "lat": 37.779,
+   "lng": -122.4157,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-24T14:00:00-08:00",
+   "end": "2027-01-24T15:30:00-08:00",
+   "note": "后顽（Howan）的音乐以独立流行（Indie Pop）为主，融合放克（Funk）与电子音乐元素。他们的创作深深扎根于海外华人的生活经历，歌词常围绕太平洋两岸的漂泊感展开，描绘中国厦门与美国加州之间的文化连结、离家的冲动以及对故乡的思念。 乐队的音乐作品曾获得业界好评。2023年底发行的同名专辑《后顽》入选网易云音乐「硬地原创音乐榜」月度最佳专辑前三名，并由曾参与 Green Day 专辑混音制作的 Reto Peter 担任混音。代表作品包括《欧德海》《航海家》《沙坡尾》等。 後頑（Howan）是旧金山公立图书馆 Bay Beats…",
+   "url": "https://sfpl.org/events/2027/01/24/performance-houwan-howan-yanchanghui"
+  },
+  {
    "id": "cmc-friends-family-party-2027-2027-01-26",
    "kind": "event",
    "source": "Community Music Center",
@@ -3326,25 +3398,22 @@
    ]
   },
   {
-   "id": "indy-8502-2027-01-26",
+   "id": "cal-5a8293e5-fc02-46ef-b21d-00636d8dab5a",
    "kind": "event",
-   "source": "The Independent",
-   "name": "The Flatliners",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
+   "source": "SPUR",
+   "name": "SF Politics 101 with Joel Engardio [January Edition]",
+   "area": "SPUR Urban Center, 654 Mission Street",
+   "lat": 37.787196,
+   "lng": -122.4012427,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
-   "start": "2027-01-26T20:00:00-08:00",
-   "end": null,
+   "free": null,
    "bookAhead": true,
-   "note": "Live at The Independent (COLD WORLD GOES WEST). Doors 07:30 PM, show 08:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/the-flatliners/",
-   "tags": [
-    "music"
-   ]
+   "start": "2027-01-27T17:30:00-08:00",
+   "end": "2027-01-27T18:45:00-08:00",
+   "note": "SF Politics 101, presented by Joel Engardio, is an entertaining look at how local politics work and the history that shaped San Francisco — brought to life with visuals and narrative storytelling. It’s designed for both newcomers and longtime residents who wan",
+   "url": "https://www.spur.org/events/2027-01-27/sf-politics-101-joel-engardio-january-edition"
   },
   {
    "id": "indy-8519-2027-01-27",
@@ -3361,7 +3430,7 @@
    "start": "2027-01-27T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (People Pleaser Live). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (People Pleaser Live). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/mollie-elizabeth/",
    "tags": [
     "music"
@@ -3401,7 +3470,7 @@
    "start": "2027-01-28T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Rescheduled from 10/21/26). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Rescheduled from 10/21/26). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/city-of-the-sun-2/",
    "tags": [
     "music"
@@ -3459,7 +3528,7 @@
    "start": "2027-01-29T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/jim-e-brown/",
    "tags": [
     "music"
@@ -3517,7 +3586,7 @@
    "start": "2027-01-31T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED...). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED...). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/winona-fighter/",
    "tags": [
     "music"
@@ -3610,7 +3679,7 @@
    "start": "2027-02-04T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/lotus/",
    "tags": [
     "music"
@@ -3650,7 +3719,7 @@
    "start": "2027-02-05T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/odezenne/",
    "tags": [
     "music"
@@ -3711,7 +3780,7 @@
    "start": "2027-02-06T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Oblivion). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (Oblivion). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/romare-live-dj/",
    "tags": [
     "music"
@@ -3750,7 +3819,7 @@
    "start": "2027-02-08T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (The IV Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (The IV Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/babytron/",
    "tags": [
     "music"
@@ -3771,17 +3840,17 @@
    "start": "2027-02-09T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Third Night Added By Popular Demand!). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Third Night Added By Popular Demand!). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/two-gallants-3/",
    "tags": [
     "music"
    ]
   },
   {
-   "id": "indy-8557-2027-02-10",
+   "id": "indy-8559-2027-02-10",
    "kind": "event",
    "source": "The Independent",
-   "name": "Two Gallants: Two-Day Pass",
+   "name": "Two Gallants",
    "area": "The Independent, 628 Divisadero St",
    "lat": 37.7755,
    "lng": -122.4378,
@@ -3792,8 +3861,8 @@
    "start": "2027-02-10T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Two Nights! 2/10 and 2/11!). Doors 07:30 PM, show 08:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
+   "note": "Live at The Independent (Three Nights!). Doors 7:30 PM, show 8:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/two-gallants/",
    "tags": [
     "music"
    ]
@@ -3832,7 +3901,7 @@
    "start": "2027-02-11T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Three Nights!). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Three Nights!). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/two-gallants-2/",
    "tags": [
     "music"
@@ -3872,7 +3941,7 @@
    "start": "2027-02-12T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (In the Round!). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (In the Round!). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/ely-oaks/",
    "tags": [
     "music"
@@ -3912,7 +3981,7 @@
    "start": "2027-02-14T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Gib Mir Die Bratwurst Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Gib Mir Die Bratwurst Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/ikkimel/",
    "tags": [
     "music"
@@ -3933,7 +4002,7 @@
    "start": "2027-02-16T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Rescheduled From 10/20/26). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Rescheduled From 10/20/26). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sawyer-hill/",
    "tags": [
     "music"
@@ -3954,7 +4023,7 @@
    "start": "2027-02-17T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/codefendants-jakob-nowell-and-the-castle/",
    "tags": [
     "music"
@@ -3993,7 +4062,7 @@
    "start": "2027-02-18T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/empress-of/",
    "tags": [
     "music"
@@ -4033,7 +4102,7 @@
    "start": "2027-02-19T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/fink/",
    "tags": [
     "music"
@@ -4091,7 +4160,7 @@
    "start": "2027-02-21T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Bella Poarch Presents: Picnic at the Cemetary Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Bella Poarch Presents: Picnic at the Cemetary Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/bella-poarch/",
    "tags": [
     "music"
@@ -4112,7 +4181,7 @@
    "start": "2027-02-22T19:30:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (The Independent & Noise Pop Festival 2027 Present). Doors 08:00 PM, show 07:30 PM.",
+   "note": "Live at The Independent (The Independent & Noise Pop Festival 2027 Present). Doors 8:00 PM, show 7:30 PM.",
    "url": "https://www.theindependentsf.com/tm-event/lady-radiator/",
    "tags": [
     "music"
@@ -4133,7 +4202,7 @@
    "start": "2027-02-23T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (It Was Only A Dream Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (It Was Only A Dream Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/amira-elfeky/",
    "tags": [
     "music"
@@ -4154,7 +4223,7 @@
    "start": "2027-02-24T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Rescheduled from 9/29/26). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Rescheduled from 9/29/26). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/way-dynamic/",
    "tags": [
     "music"
@@ -4175,7 +4244,7 @@
    "start": "2027-02-25T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Into the Great Abyss Solo Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Into the Great Abyss Solo Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/asaf-avidan/",
    "tags": [
     "music"
@@ -4233,10 +4302,10 @@
    "exp": 0,
    "off": 0,
    "free": false,
-   "start": "2027-02-26T21:00:00-08:00",
+   "start": "2027-02-26T20:30:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:30 PM.",
    "url": "https://www.theindependentsf.com/tm-event/jack-kays/",
    "tags": [
     "music"
@@ -4276,7 +4345,7 @@
    "start": "2027-02-27T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/mc4d/",
    "tags": [
     "music"
@@ -4334,7 +4403,7 @@
    "start": "2027-03-01T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (DYNTBE? The Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (DYNTBE? The Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/valley/",
    "tags": [
     "music"
@@ -4355,7 +4424,7 @@
    "start": "2027-03-02T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Your World Is Big Enough Tour 2027). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Your World Is Big Enough Tour 2027). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/vincent-lima-2/",
    "tags": [
     "music"
@@ -4376,7 +4445,7 @@
    "start": "2027-03-03T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/tommy-lefroy/",
    "tags": [
     "music"
@@ -4456,7 +4525,7 @@
    "start": "2027-03-05T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent. Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/mild-universe/",
    "tags": [
     "music"
@@ -4477,7 +4546,7 @@
    "start": "2027-03-06T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (The True Violet Tour). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (The True Violet Tour). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/rayland-baxter/",
    "tags": [
     "music"
@@ -4516,7 +4585,7 @@
    "start": "2027-03-07T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Everything Has Changed: The Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Everything Has Changed: The Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/danielle-ponder/",
    "tags": [
     "music"
@@ -4555,7 +4624,7 @@
    "start": "2027-03-09T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (the fall tour - MOVED TO CASTRO THEATRE). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (the fall tour - MOVED TO CASTRO THEATRE). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/strongboi/",
    "tags": [
     "music"
@@ -4576,7 +4645,7 @@
    "start": "2027-03-10T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (New Aesthetic Tour). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (New Aesthetic Tour). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/beach-weather/",
    "tags": [
     "music"
@@ -4597,7 +4666,7 @@
    "start": "2027-03-11T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent. Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sml/",
    "tags": [
     "music"
@@ -4659,7 +4728,7 @@
    "start": "2027-03-12T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Personal Slot Machine Tour). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (Personal Slot Machine Tour). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/rio-romeo/",
    "tags": [
     "music"
@@ -4697,7 +4766,7 @@
    "free": true,
    "start": "2027-03-13T14:00:00-08:00",
    "end": "2027-03-13T16:00:00-08:00",
-   "note": "Featured readers and an open mic where community members share spoken word and performance, with doors opening at 2:00pm and open mic starting at 2:30pm.",
+   "note": "Featured readers and an open mic where community members share readings and performances, with doors at 2:00pm and open mic starting 2:30pm.",
    "url": "https://www.ruthstable.org/programs",
    "bookAhead": false
   },
@@ -4735,7 +4804,7 @@
    "start": "2027-03-13T21:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Suppre$$ions North America Tour). Doors 08:30 PM, show 09:00 PM.",
+   "note": "Live at The Independent (Suppre$$ions North America Tour). Doors 8:30 PM, show 9:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/ruby-waters/",
    "tags": [
     "music"
@@ -4774,7 +4843,7 @@
    "start": "2027-03-14T20:00:00-07:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (Celebrating Colemine Record's 25th Anniversary). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (Celebrating Colemine Record's 25th Anniversary). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/colemine-revue/",
    "tags": [
     "music"
@@ -4817,7 +4886,7 @@
    "start": "2027-03-15T20:00:00-07:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (the greatest tour of all time - 2nd Night Added!). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (the greatest tour of all time - 2nd Night Added!). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sophia-stel-2/",
    "tags": [
     "music"
@@ -4838,11 +4907,48 @@
    "start": "2027-03-16T20:00:00-07:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (sophia stel: the greatest tour of all time). Doors 07:30 PM, show 08:00 PM.",
+   "note": "Live at The Independent (sophia stel: the greatest tour of all time). Doors 7:30 PM, show 8:00 PM.",
    "url": "https://www.theindependentsf.com/tm-event/sophia-stel/",
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "bird-beckett-books-40005-2027-03-18",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Walker Talks…on topics tba",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-03-18T19:30:00-07:00",
+   "end": "2027-03-18T21:30:00-07:00",
+   "note": "An almost-monthly series of talks by Walker Brents III (9 or 10 talks a year for more than two decades) on various topics in poetry, mythology, folklore, philosophy, etc. Although primarily a live stream viewable on our ",
+   "url": "https://birdbeckett.com/event/walker-talkson-topics-tba/",
+   "bookAhead": false
+  },
+  {
+   "id": "bird-beckett-books-40009-2027-03-19",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Scott Foster Combo",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-19T19:30:00-07:00",
+   "end": "2027-03-19T21:30:00-07:00",
+   "note": "Guitarist Scott Foster performs with an ever evolving cast of collaborators on the 3rd Friday of every month. $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+   "url": "https://birdbeckett.com/event/scott-foster-combo/",
+   "bookAhead": false,
+   "price": "$20"
   }
  ]
 }
