@@ -7,1308 +7,23 @@ X-WR-CALNAME:Family events: one day only
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:lk-elf-the-musical-ages-8-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T150000Z
-DTEND:20261219T170000Z
-SUMMARY:Elf The Musical (ages 8+)
-LOCATION:Golden Gate Theatre\, Mid-Market
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://us.atgt
- ickets.com/events/elf-the-musical/golden-gate-theatre/?utm_campaign=local
- -kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://us.atgtickets.com/events/elf-the-musical/golden-gate-theatre/?
- utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo
- .com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-birding-the-hill-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T160000Z
-DTEND:20261219T170000Z
-SUMMARY:Birding the Hill
-LOCATION:Randall Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://randall
- museum.org/randall-museum-events/
-URL:https://randallmuseum.org/randall-museum-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-kids-storytime-at-noe-valley-books-ages-3-8-2026-12-19@sf_familyeve
- nts
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T170000Z
-DTEND:20261219T180000Z
-SUMMARY:Kids Storytime at Noe Valley Books (ages 3-8)
-LOCATION:Noe Valley Books\, Noe Valley
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://noevall
- eybooks.com/event/2026-12-19/kids-storytime?utm_campaign=local-kiddo-sf&u
- tm_medium=referral&utm_source=www.localkiddo.com
-URL:https://noevalleybooks.com/event/2026-12-19/kids-storytime?utm_campaig
- n=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-free-saturday-at-the-de-young-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T173000Z
-DTEND:20261220T011500Z
-SUMMARY:Free Saturday at the de Young
-LOCATION:de Young Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.fam
- sf.org/events/free-saturdays-de-young?utm_campaign=local-kiddo-sf&utm_med
- ium=referral&utm_source=www.localkiddo.com
-URL:https://www.famsf.org/events/free-saturdays-de-young?utm_campaign=loca
- l-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-storytime-with-mimi-friends-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-SUMMARY:Storytime with Mimi + Friends
-LOCATION:Outer Sunset
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.bla
- ckbirdsf.com/#events
-URL:https://www.blackbirdsf.com/#events
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-dads-with-strollers-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Dads with Strollers
-LOCATION:Francisco Park
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://francis
- copark.org/events/
-URL:https://franciscopark.org/events/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-holiday-toy-swap-storytime-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Holiday Toy Swap & Storytime
-LOCATION:Natural Resources\, 1051 Valencia St
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.nat
- uralresources-sf.com/products/holiday-toy-swap-community-playdate?start=2
- 026-12-01T00:00&select=2026-12-19T10:00&utm_campaign=local-kiddo-sf&utm_m
- edium=referral&utm_source=www.localkiddo.com
-URL:https://www.naturalresources-sf.com/products/holiday-toy-swap-communit
- y-playdate?start=2026-12-01T00:00&select=2026-12-19T10:00&utm_campaign=lo
- cal-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-mission-science-workshop-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261219T230000Z
-SUMMARY:Mission Science Workshop
-LOCATION:Excelsior
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.mis
- sionscienceworkshop.org/
-URL:https://www.missionscienceworkshop.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:msw-excelsior-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261219T230000Z
-SUMMARY:Mission Science Workshop free Saturday open house
-LOCATION:Mission Science Workshop Excelsior\, 4458 Mission St
-DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
- s\, fossils and rocks\, and meet the workshop's animals. Runs during the 
- school year\, so check the workshop's site around holidays.\nhttps://www.
- missionscienceworkshop.org/programs
-URL:https://www.missionscienceworkshop.org/programs
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-reading-room-recess-cart-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261220T000000Z
-SUMMARY:Reading Room + Recess Cart
-LOCATION:Salesforce Park
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.tjp
- a.org/salesforce-transit-center/activities?utm_campaign=local-kiddo-sf&ut
- m_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.tjpa.org/salesforce-transit-center/activities?utm_campaign
- =local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-9-2026-1
- 2-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T180000Z
-DTEND:20261220T020000Z
-SUMMARY:SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)
-LOCATION:Cow Palace
-DESCRIPTION:SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 
- 20) The Great Dickens Christmas Fair via Rich Yee The Great Dickens Chris
- tmas Fair is a one-of-a-kind trip to Victorian London\, where Christmas E
- ve never ends. More than 140\,000 square feet of the Cow Palace transform
- s into a maze of lampli\nhttps://sf.funcheap.com/sfs-42nd-annual-great-di
- ckens-christmas-fair-nov-21-dec-20-9/
-URL:https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-n
- ov-21-dec-20-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-19-early-learning-saturday-morning-playtimes@sf_familyeve
- nts
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T183000Z
-DTEND:20261219T203000Z
-SUMMARY:Saturday Morning Playtimes
-LOCATION:Glen Park Branch Library
-DESCRIPTION:Share toddler and preschool friendly toys and games with other
- s. For ages 0–5.\nhttps://sfpl.org/events/2026/12/19/early-learning-sat
- urday-morning-playtimes
-URL:https://sfpl.org/events/2026/12/19/early-learning-saturday-morning-pla
- ytimes
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-saturday-science-drop-in-science-workshop-for-fami-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T183000Z
-DTEND:20261219T193000Z
-SUMMARY:Saturday Science: Drop-in Science Workshop for Families
-LOCATION:Randall Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://randall
- museum.org/events/saturday-science-for-december-2026/var/ri-1.l-L1?utm_ca
- mpaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://randallmuseum.org/events/saturday-science-for-december-2026/va
- r/ri-1.l-L1?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=ww
- w.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:w-play-theatre-pigeon-holiday-show-the-pigeon-holiday-musical--2026-12
- -19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T183000Z
-DTEND:20261219T194000Z
-SUMMARY:The Pigeon Holiday Musical (Pigeon Gets a Big Time Holiday Extrava
- ganza)
-LOCATION:Ray of Light Theatre Barbary Stage\, 215 Jackson St
-DESCRIPTION:Recommended for ages 3+\; about 60 minutes plus a 10-minute in
- termission. Tickets required.\nhttps://www.playtheatreco.org/pigeon-gets-
- a-big-time-holiday-extravaganza
-URL:https://www.playtheatreco.org/pigeon-gets-a-big-time-holiday-extravaga
- nza
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-mark-foehringer-s-nutcracker-sweets-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Mark Foehringer's Nutcracker Sweets
-LOCATION:Fort Mason Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://mfdpsf.
- org/nutcracker-sweets/?utm_campaign=local-kiddo-sf&utm_medium=referral&ut
- m_source=www.localkiddo.com
-URL:https://mfdpsf.org/nutcracker-sweets/?utm_campaign=local-kiddo-sf&utm_
- medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-sing-you-a-merry-christmas-at-grace-cathedral-2026-12-19@sf_familye
- vents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T190000Z
-DTEND:20261219T200000Z
-SUMMARY:Sing You a Merry Christmas at Grace Cathedral
-LOCATION:Grace Cathedral\, Nob Hill
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://graceca
- thedral.org/series/sing-you-a-merry-christmas-2/?utm_campaign=local-kiddo
- -sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://gracecathedral.org/series/sing-you-a-merry-christmas-2/?utm_ca
- mpaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-storytime-at-nr-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Storytime at NR
-LOCATION:Natural Resources\, 1051 Valencia St
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.nat
- uralresources-sf.com/products/storytime-nr?start=2026-12-01T00:00&select=
- 2026-12-19T11:00&utm_campaign=local-kiddo-sf&utm_medium=referral&utm_sour
- ce=www.localkiddo.com
-URL:https://www.naturalresources-sf.com/products/storytime-nr?start=2026-1
- 2-01T00:00&select=2026-12-19T11:00&utm_campaign=local-kiddo-sf&utm_medium
- =referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-crafts-felt-ornaments-with-scrap-sf-2026-12-19@sf_familyeven
- ts
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T190000Z
-DTEND:20261219T220000Z
-SUMMARY:Winter Crafts: Felt Ornaments with SCRAP SF
-LOCATION:Union Square
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://visitun
- ionsquaresf.com/park-programs?utm_campaign=local-kiddo-sf&utm_medium=refe
- rral&utm_source=www.localkiddo.com
-URL:https://visitunionsquaresf.com/park-programs?utm_campaign=local-kiddo-
- sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:scn-10008535-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T193000Z
-DTEND:20261219T203000Z
-SUMMARY:Meet an Animal Ambassador @ Randall Museum
-LOCATION:Randall Museum
-DESCRIPTION:Meet a museum animal keeper and learn about the wildlife resid
- ents in the Wild in California exhibit.\nhttps://sfchildrennature.org/eve
- nt/meet-the-animal-keepers-randall-museum-2/2026-12-19/
-URL:https://sfchildrennature.org/event/meet-the-animal-keepers-randall-mus
- eum-2/2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:w-precita-eyes-mural-arts-saturday-morning-special-mural-walk--2026-12
- -19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T193000Z
-DTEND:20261219T210000Z
-SUMMARY:Saturday Morning Special Mural Walk (led by Carmela Gaspar)
-LOCATION:Precita Eyes Mural Arts Center\, 2981 24th St
-DESCRIPTION:About a 1.5-hour public mural tour with no age limit or price 
- stated\; book in advance through the website.\nhttps://www.precitaeyes.or
- g/
-URL:https://www.precitaeyes.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-holiday-shopping-meets-festive-fun-bay-street-emeryville-2026-12-19
- @sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T200000Z
-DTEND:20261220T010000Z
-SUMMARY:Holiday Shopping Meets Festive Fun at Bay Street Emeryville
-LOCATION:Bay Street Emeryville
-DESCRIPTION:Outdoor Emeryville shopping center with pet photos with Santa\
- , live music\, and a makers market.\nhttps://sf.funcheap.com/holiday-shop
- ping-meets-festive-fun-bay-street-emeryville/
-URL:https://sf.funcheap.com/holiday-shopping-meets-festive-fun-bay-street-
- emeryville/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-santa-at-winter-walk-in-union-square-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T200000Z
-DTEND:20261220T030000Z
-SUMMARY:Santa at Winter Walk in Union Square
-LOCATION:Union Square
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://visitun
- ionsquaresf.com/winter-walk?utm_campaign=local-kiddo-sf&utm_medium=referr
- al&utm_source=www.localkiddo.com
-URL:https://visitunionsquaresf.com/winter-walk?utm_campaign=local-kiddo-sf
- &utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-storytime-science-for-kids-glow-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T200000Z
-DTEND:20261219T210000Z
-SUMMARY:Storytime Science for Kids: Glow
-LOCATION:Exploratorium
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.exp
- loratorium.edu/visit/calendar/storytime-science-kids-glow-sat?utm_campaig
- n=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.exploratorium.edu/visit/calendar/storytime-science-kids-gl
- ow-sat?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loc
- alkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-rooftop-faire-at-the-fairmont-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T200000Z
-DTEND:20261220T010000Z
-SUMMARY:Winter Rooftop Faire at the Fairmont
-LOCATION:Fairmont San Francisco\, Nob Hill
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.fai
- rmont-san-francisco.com/explore/festive-holidays/?utm_campaign=local-kidd
- o-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.fairmont-san-francisco.com/explore/festive-holidays/?utm_c
- ampaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-wonderland-ice-skating-at-thrive-city-rsvp-2026-12-19@sf_fam
- ilyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Winter Wonderland Ice Skating at Thrive City (RSVP)
-LOCATION:Thrive City\, Mission Bay
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://chasece
- nter.com/events/winter-wonderland-ice-skating-20261219/?utm_campaign=loca
- l-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://chasecenter.com/events/winter-wonderland-ice-skating-20261219/
- ?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkidd
- o.com
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042266-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261220T030000Z
-SUMMARY:A Very Merry Valencia
-LOCATION:The Marsh
-DESCRIPTION:Afternoon holiday cafe and mainstage with a puppet show\, star
-  making\, and food vendors.\nhttps://missionlocal.org/event/the-marsh-a-v
- ery-merry-valencia/2026-12-19/
-URL:https://missionlocal.org/event/the-marsh-a-very-merry-valencia/2026-12
- -19/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-afternoon-art-drop-in-art-workshop-for-families-2026-12-19@sf_famil
- yevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261220T000000Z
-SUMMARY:Afternoon Art: Drop-in Art Workshop for Families
-LOCATION:Randall Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://randall
- museum.org/events/afternoon-art-for-december-2026/var/ri-1.l-L1?utm_campa
- ign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://randallmuseum.org/events/afternoon-art-for-december-2026/var/r
- i-1.l-L1?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.l
- ocalkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-circus-bella-bravura-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Circus Bella: Bravura
-LOCATION:The Crossing at East Cut
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.cir
- cusbella.org/bigtop?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_s
- ource=www.localkiddo.com
-URL:https://www.circusbella.org/bigtop?utm_campaign=local-kiddo-sf&utm_med
- ium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-display-bricks-presents-wild-west-lego-display-2026-12-19@sf_family
- events
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261220T000000Z
-SUMMARY:Display Bricks Presents: Wild West Lego Display
-LOCATION:Bay Area Family Church
-DESCRIPTION:Large indoor LEGO Wild West display in San Leandro\, a fun\, l
- ow-key outing for kids of all ages.\nhttps://sf.funcheap.com/display-bric
- ks-presents-wild-west-lego-display/
-URL:https://sf.funcheap.com/display-bricks-presents-wild-west-lego-display
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-dollie-me-holiday-tea-at-the-westin-st-francis-tic-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Dollie + Me Holiday Tea at The Westin St. Francis (tickets require
- d)
-LOCATION:The Westin St. Francis\, Union Square
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.eve
- ntbrite.com/e/dollie-me-holiday-tea-at-the-westin-st-francis-tickets-2001
- 028052772?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.
- localkiddo.com
-URL:https://www.eventbrite.com/e/dollie-me-holiday-tea-at-the-westin-st-fr
- ancis-tickets-2001028052772?utm_campaign=local-kiddo-sf&utm_medium=referr
- al&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-elf-the-musical-asl-signed-performance-ages-8-2026-12-19@sf_familye
- vents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Elf The Musical (ASL-signed performance) (ages 8+)
-LOCATION:Golden Gate Theatre\, Mid-Market
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://us.atgt
- ickets.com/events/elf-the-musical/golden-gate-theatre/?utm_campaign=local
- -kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://us.atgtickets.com/events/elf-the-musical/golden-gate-theatre/?
- utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo
- .com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-high-rollers-an-original-roller-skating-musical-yo-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261219T221500Z
-SUMMARY:High Rollers: An Original Roller-Skating Musical (Young Performers
-  Theatre\, ages 4-9)
-LOCATION:Magic Theatre\, Fort Mason Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.eve
- ntbrite.com/e/high-rollers-an-original-musical-tickets-1999182021242?utm_
- campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.eventbrite.com/e/high-rollers-an-original-musical-tickets-
- 1999182021242?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=
- www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-stapleton-school-of-the-performing-arts-the-nutcra-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Stapleton School of the Performing Arts' The Nutcracker
-LOCATION:Palace of Fine Arts Theatre
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sta
- pletonschool.org/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_sou
- rce=www.localkiddo.com
-URL:https://www.stapletonschool.org/?utm_campaign=local-kiddo-sf&utm_mediu
- m=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:w-precita-eyes-mural-arts-classic-mural-tour-led-by-patricia-r-2026-12
- -19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T213000Z
-DTEND:20261219T230000Z
-SUMMARY:Classic Mural Tour (led by Patricia Rose)
-LOCATION:Precita Eyes Mural Arts Center\, 2981 24th St
-DESCRIPTION:About a 1.5-hour public mural tour with no age limit or price 
- stated\; book in advance through the website.\nhttps://www.precitaeyes.or
- g/
-URL:https://www.precitaeyes.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-queer-and-trans-family-meetup-0-5-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T213000Z
-DTEND:20261219T224500Z
-SUMMARY:Queer and Trans Family Meetup (0-5)
-LOCATION:Outer Village\, Inner Sunset
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.his
- awyer.com/outer-village/schedules?utm_campaign=local-kiddo-sf&utm_medium=
- referral&utm_source=www.localkiddo.com
-URL:https://www.hisawyer.com/outer-village/schedules?utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-heritage-holiday-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261220T020000Z
-SUMMARY:Heritage Holiday
-LOCATION:History Park
-DESCRIPTION:Outdoor San José holiday event with Santa\, crafts\, treats\,
-  and cultural performances at History Park.\nhttps://sf.funcheap.com/heri
- tage-holiday/
-URL:https://sf.funcheap.com/heritage-holiday/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-19-performance-holiday-concert-san-francisco-forest-choir
- @sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261219T230000Z
-SUMMARY:Holiday Concert with the San Francisco Forest Choir
-LOCATION:Western Addition Branch Library
-DESCRIPTION:Listen to seasonal holiday songs from around the world and wis
- hes for peace in several languages with the San Francisco Forest Choir\, 
- a Japanese women's choir. The San Francisco Forest Choir was founded in 2
- 003 and is under the guidance of Artistic Director\, Ruriko Miura.\nhttps
- ://sfpl.org/events/2026/12/19/performance-holiday-concert-san-francisco-f
- orest-choir
-URL:https://sfpl.org/events/2026/12/19/performance-holiday-concert-san-fra
- ncisco-forest-choir
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-19-workshop-mini-shrink-film-ornaments@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261219T230000Z
-SUMMARY:Mini Shrink Film Ornaments
-LOCATION:Ortega Branch Library
-DESCRIPTION:Make and bake your own ornament for the winter holidays. For a
- ges 5–16. Youth under the age of 8 must be accompanied by an adult. Spa
- ce limited. Reservations required: (415) 355-5700 or sign-up at the refer
- ence desk.\nhttps://sfpl.org/events/2026/12/19/workshop-mini-shrink-film-
- ornaments
-URL:https://sfpl.org/events/2026/12/19/workshop-mini-shrink-film-ornaments
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-reindeer-games-at-the-children-s-creativity-museum-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Reindeer Games at the Children's Creativity Museum
-LOCATION:Children's Creativity Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://peoples
- circustheatre.org/reindeer-games?utm_campaign=local-kiddo-sf&utm_medium=r
- eferral&utm_source=www.localkiddo.com
-URL:https://peoplescircustheatre.org/reindeer-games?utm_campaign=local-kid
- do-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-smuin-s-the-christmas-ballet-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Smuin's The Christmas Ballet
-LOCATION:Blue Shield of California Theater at YBCA
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://ybca.or
- g/event/smuins-the-christmas-ballet-2026/?utm_campaign=local-kiddo-sf&utm
- _medium=referral&utm_source=www.localkiddo.com
-URL:https://ybca.org/event/smuins-the-christmas-ballet-2026/?utm_campaign=
- local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-squid-dissection-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Squid Dissection
-LOCATION:Aquarium of the Bay\, PIER 39
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.aqu
- ariumofthebay.org/daily-programs/?utm_campaign=local-kiddo-sf&utm_medium=
- referral&utm_source=www.localkiddo.com
-URL:https://www.aquariumofthebay.org/daily-programs/?utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-19-activity-turkish-story-hour@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261219T233000Z
-SUMMARY:Turkish Story Hour
-LOCATION:Potrero Branch Library
-DESCRIPTION:Enjoy lively read alouds of children’s picture books in Turk
- ish followed by interactive activities including singing\, movement games
-  and crafts that reinforce key words and themes from the stories. Present
- ed bilingually in Turkish and English by Ayça Yalçın.\nhttps://sfpl.or
- g/events/2026/12/19/activity-turkish-story-hour
-URL:https://sfpl.org/events/2026/12/19/activity-turkish-story-hour
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-elf-live-in-concert-with-sf-symphony-dec-18-20-2-2026-12-19@sf_fami
- lyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T220000Z
-DTEND:20261220T010000Z
-SUMMARY:“Elf” Live in Concert with SF Symphony (Dec. 18-20)
-LOCATION:Davies Symphony Hall
-DESCRIPTION:Family concert with the SF Symphony playing the score of the m
- ovie Elf live\, about three hours.\nhttps://sf.funcheap.com/elf-live-in-c
- oncert-with-sf-symphony-dec-18-20-2/
-URL:https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20
- -2/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-dance-along-nutcracker-a-dance-along-toy-story-2026-12-19@sf_family
- events
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T230000Z
-DTEND:20261220T010000Z
-SUMMARY:Dance-Along Nutcracker: A Dance-Along Toy Story
-LOCATION:Yerba Buena Center for the Arts
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://ybca.or
- g/event/dance-along-nutcracker-2026-a-dance-along-toy-story/?utm_campaign
- =local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://ybca.org/event/dance-along-nutcracker-2026-a-dance-along-toy-s
- tory/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loca
- lkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-park-ranger-campfire-talks-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261219T230000Z
-DTEND:20261219T233000Z
-SUMMARY:Park Ranger Campfire Talks
-LOCATION:Presidio Tunnel Tops
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://presidi
- o.gov/explore/events/park-ranger-campfire-talks-2/2026-12-19?utm_campaign
- =local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://presidio.gov/explore/events/park-ranger-campfire-talks-2/2026-
- 12-19?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loca
- lkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-radiance-wonder-young-women-s-choral-projects-of-s-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Radiance & Wonder: Young Women's Choral Projects of San Francisco
-LOCATION:Herbst Theatre\, Civic Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.cit
- yboxoffice.com/eventperformances.asp?evt=3365&utm_campaign=local-kiddo-sf
- &utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.cityboxoffice.com/eventperformances.asp?evt=3365&utm_campa
- ign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-wonderland-celebration-at-the-bayview-hunte-2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T000000Z
-DTEND:20261220T030000Z
-SUMMARY:Winter Wonderland Celebration at the Bayview Hunters Point YMCA
-LOCATION:Bayview Hunters Point YMCA
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.ymc
- asf.org/event/winter-wonderland-celebration/?utm_campaign=local-kiddo-sf&
- utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.ymcasf.org/event/winter-wonderland-celebration/?utm_campai
- gn=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-movie-night-ages-3-2026-12-19@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T010000Z
-DTEND:20261220T040000Z
-SUMMARY:Movie Night (ages 3+)
-LOCATION:Outer Village\, Inner Sunset
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.his
- awyer.com/outer-village/schedules?schedule_id=camps&utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.hisawyer.com/outer-village/schedules?schedule_id=camps&utm
- _campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.co
- m
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-santa-claus-the-merrie-olde-christmas-carolers-at--2026-12-19@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:Santa Claus & The Merrie Olde Christmas Carolers at ZooLights
-LOCATION:SF Zoo
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sfz
- oo.org/event/santa-claus-the-merrie-olde-christmas-carolers-at-zoolights-
- 2/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localki
- ddo.com
-URL:https://www.sfzoo.org/event/santa-claus-the-merrie-olde-christmas-caro
- lers-at-zoolights-2/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_
- source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-member-breakfast-with-santa-at-the-san-francisco-z-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
-SUMMARY:Member Breakfast with Santa at the San Francisco Zoo (members only
- )
-LOCATION:SF Zoo
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sfz
- oo.org/event/member-breakfast-with-santa/?utm_campaign=local-kiddo-sf&utm
- _medium=referral&utm_source=www.localkiddo.com
-URL:https://www.sfzoo.org/event/member-breakfast-with-santa/?utm_campaign=
- local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-sf-ballet-family-dance-along-nutcracker-ages-3-7-2026-12-20@sf_fami
- lyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T173000Z
-DTEND:20261220T183000Z
-SUMMARY:SF Ballet Family Dance-Along Nutcracker (ages 3-7)
-LOCATION:SF Ballet Building\, Civic Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sfb
- allet.org/community/audience-programs/dance-alongs/?utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.sfballet.org/community/audience-programs/dance-alongs/?utm
- _campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.co
- m
-END:VEVENT
-BEGIN:VEVENT
-UID:sfmoma-family-studio-let-s-build-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T180000Z
-DTEND:20261220T210000Z
-SUMMARY:Family Studio: Let's Build!
-LOCATION:SFMOMA\, 151 Third St
-DESCRIPTION:Family Sundays at SFMOMA. Check the event page for admission a
- nd RSVP details.\nhttps://www.sfmoma.org/events/
-URL:https://www.sfmoma.org/events/
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-1-2026-1
- 2-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T180000Z
-DTEND:20261221T020000Z
-SUMMARY:SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)
-LOCATION:Cow Palace
-DESCRIPTION:SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 
- 20) The Great Dickens Christmas Fair via Rich Yee The Great Dickens Chris
- tmas Fair is a one-of-a-kind trip to Victorian London\, where Christmas E
- ve never ends. More than 140\,000 square feet of the Cow Palace transform
- s into a maze of lampli\nhttps://sf.funcheap.com/sfs-42nd-annual-great-di
- ckens-christmas-fair-nov-21-dec-20-10/
-URL:https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-n
- ov-21-dec-20-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-sundays-at-the-asian-art-museum-drop-in-art-activi-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T180000Z
-DTEND:20261221T000000Z
-SUMMARY:Sundays at the Asian Art Museum: Drop-in Art Activities
-LOCATION:Asian Art Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://calenda
- r.asianart.org/event/sundays-at-the-asian-art-museum-december-20/?utm_cam
- paign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-de
- cember-20/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www
- .localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-sundays-at-the-asian-art-museum-mahjong-at-the-mus-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T183000Z
-DTEND:20261221T000000Z
-SUMMARY:Sundays at the Asian Art Museum: Mahjong at the Museum (lesson + o
- pen play)
-LOCATION:Asian Art Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://calenda
- r.asianart.org/event/sundays-at-the-asian-art-museum-december-20/?utm_cam
- paign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-de
- cember-20/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www
- .localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:w-play-theatre-pigeon-holiday-show-the-pigeon-holiday-musical--2026-12
- -20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T183000Z
-DTEND:20261220T194000Z
-SUMMARY:The Pigeon Holiday Musical (Pigeon Gets a Big Time Holiday Extrava
- ganza)
-LOCATION:Ray of Light Theatre Barbary Stage\, 215 Jackson St
-DESCRIPTION:Recommended for ages 3+\; about 60 minutes plus a 10-minute in
- termission. Tickets required.\nhttps://www.playtheatreco.org/pigeon-gets-
- a-big-time-holiday-extravaganza
-URL:https://www.playtheatreco.org/pigeon-gets-a-big-time-holiday-extravaga
- nza
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-dance-along-nutcracker-a-dance-along-toy-story-2026-12-20@sf_family
- events
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Dance-Along Nutcracker: A Dance-Along Toy Story
-LOCATION:Yerba Buena Center for the Arts
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://ybca.or
- g/event/dance-along-nutcracker-2026-a-dance-along-toy-story/?utm_campaign
- =local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://ybca.org/event/dance-along-nutcracker-2026-a-dance-along-toy-s
- tory/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loca
- lkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-ha-chong-hyun-retrospective-tour-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Ha Chong-Hyun: Retrospective Tour
-LOCATION:Asian Art Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://calenda
- r.asianart.org/event/sundays-at-the-asian-art-museum-december-20/?utm_cam
- paign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-de
- cember-20/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www
- .localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-mark-foehringer-s-nutcracker-sweets-final-weekend-2026-12-20@sf_fam
- ilyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Mark Foehringer's Nutcracker Sweets (Final Weekend)
-LOCATION:Fort Mason Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://mfdpsf.
- org/nutcracker-sweets/?utm_campaign=local-kiddo-sf&utm_medium=referral&ut
- m_source=www.localkiddo.com
-URL:https://mfdpsf.org/nutcracker-sweets/?utm_campaign=local-kiddo-sf&utm_
- medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-reindeer-games-at-the-children-s-creativity-museum-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Reindeer Games at the Children's Creativity Museum
-LOCATION:Children's Creativity Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://peoples
- circustheatre.org/reindeer-games?utm_campaign=local-kiddo-sf&utm_medium=r
- eferral&utm_source=www.localkiddo.com
-URL:https://peoplescircustheatre.org/reindeer-games?utm_campaign=local-kid
- do-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-sucka-flea-haight-holiday-market-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T190000Z
-DTEND:20261221T010000Z
-SUMMARY:Sucka Flea Lower Haight Holiday Market
-LOCATION:Peacock Lounge
-DESCRIPTION:christian ciscleSucka Flea Lower Haight Holiday Market This Su
- nday\, Dec 20th\, inside the Peacock Lounge\, 11am -5pm Featuring Local A
- rtists\, Vendors\, Vintage\, Music and more Event is Free\, All Ages\nhtt
- ps://sf.funcheap.com/sucka-flea-haight-holiday-market/
-URL:https://sf.funcheap.com/sucka-flea-haight-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-rivian-community-holiday-market-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T200000Z
-DTEND:20261220T230000Z
-SUMMARY:Rivian Community: Holiday Market
-LOCATION:Hayes Valley
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://events.
- rivian.com/riviancommunityholidaymarketsf
-URL:https://events.rivian.com/riviancommunityholidaymarketsf
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-santa-at-winter-walk-in-union-square-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T200000Z
-DTEND:20261221T030000Z
-SUMMARY:Santa at Winter Walk in Union Square
-LOCATION:Union Square
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://visitun
- ionsquaresf.com/winter-walk?utm_campaign=local-kiddo-sf&utm_medium=referr
- al&utm_source=www.localkiddo.com
-URL:https://visitunionsquaresf.com/winter-walk?utm_campaign=local-kiddo-sf
- &utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-storytime-science-for-kids-glow-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T200000Z
-DTEND:20261220T210000Z
-SUMMARY:Storytime Science for Kids: Glow
-LOCATION:Exploratorium
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.exp
- loratorium.edu/visit/calendar/storytime-science-kids-glow-sun?utm_campaig
- n=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.exploratorium.edu/visit/calendar/storytime-science-kids-gl
- ow-sun?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loc
- alkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-rooftop-faire-at-the-fairmont-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T200000Z
-DTEND:20261221T010000Z
-SUMMARY:Winter Rooftop Faire at the Fairmont
-LOCATION:Fairmont San Francisco\, Nob Hill
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.fai
- rmont-san-francisco.com/explore/festive-holidays/?utm_campaign=local-kidd
- o-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.fairmont-san-francisco.com/explore/festive-holidays/?utm_c
- ampaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-wonderland-ice-skating-at-thrive-city-rsvp-2026-12-20@sf_fam
- ilyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Winter Wonderland Ice Skating at Thrive City (RSVP)
-LOCATION:Thrive City\, Mission Bay
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://chasece
- nter.com/events/winter-wonderland-ice-skating-20261220/?utm_campaign=loca
- l-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://chasecenter.com/events/winter-wonderland-ice-skating-20261220/
- ?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkidd
- o.com
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042267-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261221T030000Z
-SUMMARY:A Very Merry Valencia
-LOCATION:The Marsh
-DESCRIPTION:Afternoon holiday cafe and mainstage with a puppet show\, star
-  making\, and food vendors.\nhttps://missionlocal.org/event/the-marsh-a-v
- ery-merry-valencia/2026-12-20/
-URL:https://missionlocal.org/event/the-marsh-a-very-merry-valencia/2026-12
- -20/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-circus-bella-bravura-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Circus Bella: Bravura
-LOCATION:The Crossing at East Cut
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.cir
- cusbella.org/bigtop?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_s
- ource=www.localkiddo.com
-URL:https://www.circusbella.org/bigtop?utm_campaign=local-kiddo-sf&utm_med
- ium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-dollie-me-holiday-tea-at-the-westin-st-francis-tic-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Dollie + Me Holiday Tea at The Westin St. Francis (tickets require
- d)
-LOCATION:The Westin St. Francis\, Union Square
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.eve
- ntbrite.com/e/dollie-me-holiday-tea-at-the-westin-st-francis-tickets-2001
- 028052772?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.
- localkiddo.com
-URL:https://www.eventbrite.com/e/dollie-me-holiday-tea-at-the-westin-st-fr
- ancis-tickets-2001028052772?utm_campaign=local-kiddo-sf&utm_medium=referr
- al&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-elf-the-musical-final-performance-ages-8-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Elf The Musical (Final Performance) (ages 8+)
-LOCATION:Golden Gate Theatre\, Mid-Market
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://us.atgt
- ickets.com/events/elf-the-musical/golden-gate-theatre/?utm_campaign=local
- -kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://us.atgtickets.com/events/elf-the-musical/golden-gate-theatre/?
- utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo
- .com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-stapleton-school-of-the-performing-arts-the-nutcra-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Stapleton School of the Performing Arts' The Nutcracker
-LOCATION:Palace of Fine Arts Theatre
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sta
- pletonschool.org/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_sou
- rce=www.localkiddo.com
-URL:https://www.stapletonschool.org/?utm_campaign=local-kiddo-sf&utm_mediu
- m=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-tea-talk-tasting-tea-in-motion-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Tea Talk & Tasting: Tea in Motion
-LOCATION:Asian Art Museum
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://calenda
- r.asianart.org/event/sundays-at-the-asian-art-museum-december-20/?utm_cam
- paign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://calendar.asianart.org/event/sundays-at-the-asian-art-museum-de
- cember-20/?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www
- .localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-big-feed-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Big Feed
-LOCATION:Aquarium of the Bay\, PIER 39
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.aqu
- ariumofthebay.org/daily-programs/?utm_campaign=local-kiddo-sf&utm_medium=
- referral&utm_source=www.localkiddo.com
-URL:https://www.aquariumofthebay.org/daily-programs/?utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-20-social-family-game-time@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261220T233000Z
-SUMMARY:Family Game Time
-LOCATION:West Portal Branch Library
-DESCRIPTION:Relax and play with family\, friends and neighbors using a var
- iety of games to choose from\, including old favorites and new discoverie
- s. For children and their caregivers.\nhttps://sfpl.org/events/2026/12/20
- /social-family-game-time
-URL:https://sfpl.org/events/2026/12/20/social-family-game-time
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-high-rollers-an-original-roller-skating-musical-yo-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261220T231500Z
-SUMMARY:High Rollers: An Original Roller-Skating Musical (Young Performers
-  Theatre\, ages 4-9)
-LOCATION:Magic Theatre\, Fort Mason Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.eve
- ntbrite.com/e/high-rollers-an-original-musical-tickets-1999182021242?utm_
- campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.eventbrite.com/e/high-rollers-an-original-musical-tickets-
- 1999182021242?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=
- www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-20-activity-lego-free-play@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Lego Free Play
-LOCATION:Glen Park Branch Library
-DESCRIPTION:Build skyscrapers\, forts\, castles or whatever your imaginati
- on desires with LEGOs. For children ages 5 and older.\nhttps://sfpl.org/e
- vents/2026/12/20/activity-lego-free-play
-URL:https://sfpl.org/events/2026/12/20/activity-lego-free-play
-END:VEVENT
-BEGIN:VEVENT
-UID:hjk-rockin-holiday-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261221T010000Z
-SUMMARY:Rockin' Holiday with Alphabet Rockers
-LOCATION:Henry J. Kaiser Center for the Arts\, Oakland
-DESCRIPTION:A family holiday celebration with the Grammy-nominated kids' h
- ip-hop group.\nhttps://www.510families.com/ticket-alert-four-incredible-f
- amily-events-come-to-oakland/
-URL:https://www.510families.com/ticket-alert-four-incredible-family-events
- -come-to-oakland/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-smuin-s-the-christmas-ballet-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Smuin's The Christmas Ballet
-LOCATION:Blue Shield of California Theater at YBCA
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://ybca.or
- g/event/smuins-the-christmas-ballet-2026/?utm_campaign=local-kiddo-sf&utm
- _medium=referral&utm_source=www.localkiddo.com
-URL:https://ybca.org/event/smuins-the-christmas-ballet-2026/?utm_campaign=
- local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-elf-live-in-concert-with-sf-symphony-dec-18-20-3-2026-12-20@sf_fami
- lyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T220000Z
-DTEND:20261221T010000Z
-SUMMARY:“Elf” Live in Concert with SF Symphony (Dec. 18-20)
-LOCATION:Davies Symphony Hall
-DESCRIPTION:Family concert with the SF Symphony playing the score of the m
- ovie Elf live\, about three hours.\nhttps://sf.funcheap.com/elf-live-in-c
- oncert-with-sf-symphony-dec-18-20-3/
-URL:https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20
- -3/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-sf-ballet-sensory-friendly-dance-along-nutcracker--2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T221500Z
-DTEND:20261220T231500Z
-SUMMARY:SF Ballet Sensory Friendly Dance-Along Nutcracker (ages 13-22+)
-LOCATION:SF Ballet Building\, Civic Center
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://www.sfb
- allet.org/community/audience-programs/dance-alongs/?utm_campaign=local-ki
- ddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://www.sfballet.org/community/audience-programs/dance-alongs/?utm
- _campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.co
- m
-END:VEVENT
-BEGIN:VEVENT
-UID:ml-10042077-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:A Noh Christmas Carol
-LOCATION:Theatre of Yugen at NOHspace
-DESCRIPTION:A traditional Japanese Noh theater retelling of A Christmas Ca
- rol\, slow-paced and best for patient older toddlers.\nhttps://missionloc
- al.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-2
- 0/
-URL:https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-chri
- stmas-carol/2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-park-ranger-campfire-talks-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T230000Z
-DTEND:20261220T233000Z
-SUMMARY:Park Ranger Campfire Talks
-LOCATION:Presidio Tunnel Tops
-DESCRIPTION:Picked by Local Kiddo SF's weekly newsletter.\nhttps://presidi
- o.gov/explore/events/park-ranger-campfire-talks-2/2026-12-20?utm_campaign
- =local-kiddo-sf&utm_medium=referral&utm_source=www.localkiddo.com
-URL:https://presidio.gov/explore/events/park-ranger-campfire-talks-2/2026-
- 12-20?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.loca
- lkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-winter-crafts-wintery-macrame-wall-hanging-2026-12-20@sf_familyeven
- ts
-DTSTAMP:20261219T181522Z
-DTSTART:20261220T230000Z
-DTEND:20261221T020000Z
-SUMMARY:Winter Crafts: Wintery Macrame Wall Hanging
-LOCATION:Union Square
-DESCRIPTION:A drop-in winter craft session where kids make a macrame wall 
- hanging\, with plenty of hands-on activity for the whole family.\nhttps:/
- /www.eventbrite.com/e/union-square-winter-craft-program-tickets-135413750
- 4729?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source=www.local
- kiddo.com
-URL:https://www.eventbrite.com/e/union-square-winter-craft-program-tickets
- -1354137504729?utm_campaign=local-kiddo-sf&utm_medium=referral&utm_source
- =www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:lk-gloria-a-holiday-celebration-with-the-san-francisc-2026-12-20@sf_fa
- milyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Gloria! A Holiday Celebration with the San Francisco Boys Chorus
-LOCATION:Calvary Presbyterian Church\, Pacific Heights
-DESCRIPTION:A holiday choral concert by the SF Boys Chorus at a Pacific He
- ights church\, suited to families with patient toddlers.\nhttps://www.eve
- ntbrite.com/e/gloria-a-holiday-celebration-with-the-san-francisco-boys-ch
- orus-tickets-2001888188461?utm_campaign=local-kiddo-sf&utm_medium=referra
- l&utm_source=www.localkiddo.com
-URL:https://www.eventbrite.com/e/gloria-a-holiday-celebration-with-the-san
- -francisco-boys-chorus-tickets-2001888188461?utm_campaign=local-kiddo-sf&
- utm_medium=referral&utm_source=www.localkiddo.com
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-los-panaderos-fandango-sonic-runway-2026-12-20@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261221T020000Z
-DTEND:20261221T040000Z
-SUMMARY:Los Panaderos – Fandango at the Sonic Runway
-LOCATION:San Jose City Hall
-DESCRIPTION:Credit Los PanaderosNos vemos on Sun\, Dec 20\, 6-8pm at San J
- osé City Hall!!! ✨ Get ready for a night full of music\, dance\, and c
- ommunity! Meet us OUTSIDE\, under the Sonic Runway lights\, for an evenin
- g celebrating comunidad through Mexican music and dance! Enjoy live perfo
- rmances by Grupo Folklórico \nhttps://sf.funcheap.com/los-panaderos-fand
- ango-sonic-runway/
-URL:https://sf.funcheap.com/los-panaderos-fandango-sonic-runway/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-21-social-monday-fun-day-family-dance-party@sf_familyeven
- ts
-DTSTAMP:20261219T181522Z
-DTSTART:20261221T180000Z
-DTEND:20261221T190000Z
-SUMMARY:Monday Fun Day Family Dance Party
-LOCATION:Glen Park Branch Library
-DESCRIPTION:Shake your sillies out to a family-friendly pop playlist with
-  your family and friends. For children ages 5 and younger.\nhttps://sfpl
- .org/events/2026/12/21/social-monday-fun-day-family-dance-party
-URL:https://sfpl.org/events/2026/12/21/social-monday-fun-day-family-dance-
- party
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-21-activity-monday-morning-play@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261221T180000Z
-DTEND:20261221T200000Z
-SUMMARY:Monday Morning Play
-LOCATION:North Beach Branch Library
-DESCRIPTION:Make new friends and play with toys\, listen to music and meet
-  your neighbors. For children ages 0–6 and their caregivers. Toys will 
- be provided on the dates marked. On all other Monday Morning Play days\, 
- feel free to bring your favorite toys to play with and enjoy.\nhttps://sf
- pl.org/events/2026/12/21/activity-monday-morning-play
-URL:https://sfpl.org/events/2026/12/21/activity-monday-morning-play
-END:VEVENT
-BEGIN:VEVENT
-UID:scn-10005134-2026-12-22@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261222T173000Z
-DTEND:20261222T200000Z
-SUMMARY:Swing into Stories @ Redwood Grove Playground
-LOCATION:Redwood Grove Playground
-DESCRIPTION:The library's YouthMobile visits the playground for stories an
- d reading fun at the park.\nhttps://sfchildrennature.org/event/swing-into
- -stories-redwood-grove-playground-2-2/2026-12-22/
-URL:https://sfchildrennature.org/event/swing-into-stories-redwood-grove-pl
- ayground-2-2/2026-12-22/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-22-activity-nutcracker-storytime@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261222T181500Z
-DTEND:20261222T191500Z
-SUMMARY:Nutcracker Storytime
-LOCATION:Merced Branch Library
-DESCRIPTION:Celebrate the Nutcracker Ballet as we listen\, dance and engag
- e with the stories of dancing candy canes\, waltzing flowers and sugar pl
- um fairies. For children ages 5 and younger and their caregivers. Storyti
- me for Families Books\, songs\, rhymes and fun for children of all ages.\
- nhttps://sfpl.org/events/2026/12/22/activity-nutcracker-storytime
-URL:https://sfpl.org/events/2026/12/22/activity-nutcracker-storytime
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-22-storytime-swing-stories@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261222T183000Z
-DTEND:20261222T190000Z
-SUMMARY:Storytime: Swing Into Stories
-LOCATION:Park Branch Library
-DESCRIPTION:Free library program for young children and their grown-ups.\n
- https://sfpl.org/events/2026/12/22/storytime-swing-stories
-URL:https://sfpl.org/events/2026/12/22/storytime-swing-stories
-END:VEVENT
-BEGIN:VEVENT
-UID:fc-last-supermoonof-2026-over-san-francisco-2026-12-23@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261224T004500Z
-DTEND:20261224T075900Z
-SUMMARY:Last “Supermoon”of 2026 Over San Francisco
-LOCATION:San Francisco Bay Area
-DESCRIPTION:“Supermoon” Night Over San Francisco 2026 David Yu via Fli
- ckr Thanks to an optical illusion in the sky\, the moon will appear bigge
- r and brighter than normal in the San Francisco Bay Area in the night\, d
- uring what astronomers call a “supermoon.” Because the sun is about 5
- 0\,000 miles closer to the ear\nhttps://sf.funcheap.com/last-supermoonof-
- 2026-over-san-francisco/
-URL:https://sf.funcheap.com/last-supermoonof-2026-over-san-francisco/
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-23-storytime-pajama-storytime@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20261224T030000Z
-DTEND:20261224T033000Z
-SUMMARY:Storytime: Pajama Storytime
-LOCATION:Glen Park Branch Library
-DESCRIPTION:Snuggle up and enjoy stories\, songs\, rhymes\, movement and l
- ots of fun. Pajamas and stuffed animals optional but highly encouraged. F
- or children and their families. Storytime for Families Books\, songs\, rh
- ymes and fun for children of all ages.\nhttps://sfpl.org/events/2026/12/2
- 3/storytime-pajama-storytime
-URL:https://sfpl.org/events/2026/12/23/storytime-pajama-storytime
-END:VEVENT
-BEGIN:VEVENT
-UID:sfpl-2026-12-24-early-learning-big-san-francisco-play-date@sf_familyev
- ents
-DTSTAMP:20261219T181522Z
+UID:fc-san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2026-12-
+ 24@sf_familyevents
+DTSTAMP:20261224T195418Z
 DTSTART:20261224T180000Z
-DTEND:20261224T190000Z
-SUMMARY:Big San Francisco Play Date
-LOCATION:Presidio Branch Library
-DESCRIPTION:Play\, learn and explore with engineering-themed activities in
- cluding: Design and Build Houses\, Design and Build Things That Go\, and 
- building blocks. For ages 5 and younger with their caregivers.\nhttps://s
- fpl.org/events/2026/12/24/early-learning-big-san-francisco-play-date
-URL:https://sfpl.org/events/2026/12/24/early-learning-big-san-francisco-pl
- ay-date
+DTEND:20261225T040000Z
+SUMMARY:San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-J
+ an. 2)
+LOCATION:The Westin St. Francis
+DESCRIPTION:A nearly 12-foot-tall holiday sugar castle with illuminated ro
+ oms in a downtown hotel lobby\, fun to view with a stroller.\nhttps://sf.
+ funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/
+URL:https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-
+ nov-25-jan-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-24-early-literacy-family@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20261224T183000Z
 DTEND:20261224T193000Z
 SUMMARY:Early Literacy: for Family
@@ -1322,7 +37,7 @@ URL:https://sfpl.org/events/2026/12/24/early-literacy-family
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-24-early-learning-family-playtime@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20261224T190000Z
 DTEND:20261224T193000Z
 SUMMARY:Family Playtime
@@ -1335,9 +50,23 @@ DESCRIPTION:For children ages 5 and younger and their caregivers. Play to
 URL:https://sfpl.org/events/2026/12/24/early-learning-family-playtime
 END:VEVENT
 BEGIN:VEVENT
+UID:fc-san-francisco-christmas-eve-premier-dinner-cruise-2026-12-24@sf_fam
+ ilyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261224T233000Z
+DTEND:20261225T020000Z
+SUMMARY:San Francisco Christmas Eve Premier Dinner Cruise
+LOCATION:Pier 3
+DESCRIPTION:A Christmas Eve dinner cruise on the bay with a chef-prepared 
+ meal and deck views\, best for families who enjoy the water and food.\nht
+ tps://sf.funcheap.com/san-francisco-christmas-eve-premier-dinner-cruise/
+URL:https://sf.funcheap.com/san-francisco-christmas-eve-premier-dinner-cru
+ ise/
+END:VEVENT
+BEGIN:VEVENT
 UID:sfpl-2026-12-26-early-learning-saturday-morning-playtimes@sf_familyeve
  nts
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20261226T183000Z
 DTEND:20261226T203000Z
 SUMMARY:Saturday Morning Playtimes
@@ -1350,20 +79,21 @@ URL:https://sfpl.org/events/2026/12/26/early-learning-saturday-morning-pla
 END:VEVENT
 BEGIN:VEVENT
 UID:scn-10008536-2026-12-26@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20261226T193000Z
 DTEND:20261226T203000Z
 SUMMARY:Meet an Animal Ambassador @ Randall Museum
 LOCATION:Randall Museum
-DESCRIPTION:Meet a museum animal keeper and learn about the wildlife resid
- ents in the Wild in California exhibit.\nhttps://sfchildrennature.org/eve
- nt/meet-the-animal-keepers-randall-museum-2/2026-12-26/
+DESCRIPTION:Meet a museum animal keeper in the Randall Museum's new Wild i
+ n California exhibit for an open discussion about its wildlife residents.
+ \nhttps://sfchildrennature.org/event/meet-the-animal-keepers-randall-muse
+ um-2/2026-12-26/
 URL:https://sfchildrennature.org/event/meet-the-animal-keepers-randall-mus
  eum-2/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfpl-2026-12-26-social-family-dance-party@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20261227T000000Z
 DTEND:20261227T010000Z
 SUMMARY:Family Dance Party
@@ -1375,8 +105,181 @@ DESCRIPTION:Dance to funky family-friendly jams and be silly with your lit
 URL:https://sfpl.org/events/2026/12/26/social-family-dance-party
 END:VEVENT
 BEGIN:VEVENT
+UID:sfpl-2026-12-27-social-self-guided-play-and-learning-activities@sf_fam
+ ilyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261227T211500Z
+DTEND:20261227T221500Z
+SUMMARY:Self-Guided Play and Learning Activities
+LOCATION:Excelsior Branch Library
+DESCRIPTION:Meet and play with others while exploring and building early l
+ earning skills. For young children and their caregivers. Play to Learn En
+ gage in fun and accessible activities that promote growth and exploration
+ .\nhttps://sfpl.org/events/2026/12/27/social-self-guided-play-and-learnin
+ g-activities
+URL:https://sfpl.org/events/2026/12/27/social-self-guided-play-and-learnin
+ g-activities
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-27-film-peter-and-wolf@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261227T220000Z
+DTEND:20261227T230000Z
+SUMMARY:Peter and the Wolf
+LOCATION:Glen Park Branch Library
+DESCRIPTION:Peter and the Wolf has charmed audiences of every age since Pr
+ okofiev composed his score in 1936. In The Royal Ballet’s production\, 
+ a brave young boy does battle with a big bad wolf\, assisted by a mini-ca
+ rnival of animal friends\, each with their own musical motif.\nhttps://sf
+ pl.org/events/2026/12/27/film-peter-and-wolf
+URL:https://sfpl.org/events/2026/12/27/film-peter-and-wolf
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-10042081-2026-12-27@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:A Noh Christmas Carol
+LOCATION:Theatre of Yugen at NOHspace
+DESCRIPTION:A Noh-style retelling of A Christmas Carol in a small Mission 
+ theater\, best suited to preschoolers and older toddlers who can sit thro
+ ugh a two-hour show.\nhttps://missionlocal.org/event/theatre-of-yugen-at-
+ nohspace-a-noh-christmas-carol/2026-12-27/
+URL:https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-chri
+ stmas-carol/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-29-early-learning-kwanzaa-celebration-families@sf_familye
+ vents
+DTSTAMP:20261224T195418Z
+DTSTART:20261229T193000Z
+DTEND:20261229T200000Z
+SUMMARY:Kwanzaa Celebration For Families
+LOCATION:West Portal Branch Library
+DESCRIPTION:Celebrating Kwanzaa with stories and songs. Storytime for Todd
+ lers Books\, songs\, movement and more. For toddlers 16 months through ag
+ e 2 and their caregivers. Learn more about storytimes with SFPL\, includi
+ ng current offerings\, at sfpl.org/storytime .\nhttps://sfpl.org/events/2
+ 026/12/29/early-learning-kwanzaa-celebration-families
+URL:https://sfpl.org/events/2026/12/29/early-learning-kwanzaa-celebration-
+ families
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-29-celebration-kwanzaa@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261229T233000Z
+DTEND:20261230T010000Z
+SUMMARY:Kwanzaa
+LOCATION:Bayview Branch Library
+DESCRIPTION:Celebrate Kwanzaa with the Community! Join Toni Hines for a sp
+ ecial program honoring the spirit of Kwanzaa. Come together to learn\, sh
+ are and celebrate through tradition\, creativity and connection.\nhttps:/
+ /sfpl.org/events/2026/12/29/celebration-kwanzaa
+URL:https://sfpl.org/events/2026/12/29/celebration-kwanzaa
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-29-storytime-pajama-storytime@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261230T023000Z
+DTEND:20261230T030000Z
+SUMMARY:Storytime: Pajama Storytime
+LOCATION:Noe Valley Branch Library
+DESCRIPTION:Cuddle up and enjoy stories\, songs\, rhymes\, movement and lo
+ ts of fun. Pajamas and stuffed animals optional but highly encouraged. Sp
+ ace limited. For children and their caregivers. Storytime for Families Bo
+ oks\, songs\, rhymes and fun for children of all ages.\nhttps://sfpl.org/
+ events/2026/12/29/storytime-pajama-storytime
+URL:https://sfpl.org/events/2026/12/29/storytime-pajama-storytime
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-30-social-family-dance-party@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261230T230000Z
+DTEND:20261231T000000Z
+SUMMARY:Family Dance Party
+LOCATION:Excelsior Branch Library
+DESCRIPTION:Shake your sillies out and dance to a high energy contemporary
+  pop playlist. Drop in anytime during the session for as much dancing as 
+ you like. Dance & Music Enjoy performances\, talks and workshops that cel
+ ebrate movement and the musical arts.\nhttps://sfpl.org/events/2026/12/30
+ /social-family-dance-party
+URL:https://sfpl.org/events/2026/12/30/social-family-dance-party
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-30-activity-toddler-dance-class@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261231T000000Z
+DTEND:20261231T010000Z
+SUMMARY:Toddler Dance Class
+LOCATION:Bernal Heights Branch Library
+DESCRIPTION:Practice walking like a dancer\, dancing with music and moving
+  arms in coordination with legs as the Education Manager from Smuin Cente
+ r for Dance reads a short picture book about dance before engaging in a d
+ ance lesson. For children ages 5 and younger.\nhttps://sfpl.org/events/20
+ 26/12/30/activity-toddler-dance-class
+URL:https://sfpl.org/events/2026/12/30/activity-toddler-dance-class
+END:VEVENT
+BEGIN:VEVENT
+UID:fc-sf-chamber-orchestra-rising-stars-years-celebration-sf-2026-12-30@s
+ f_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261231T033000Z
+DTEND:20261231T053000Z
+SUMMARY:SF Chamber Orchestra: Rising Stars\, A New Year’s Celebration (S
+ F)
+LOCATION:Herbst Theatre
+DESCRIPTION:A New Year's chamber orchestra concert at the Herbst Theatre f
+ eaturing Mozart's Jupiter Symphony and a piano soloist.\nhttps://sf.funch
+ eap.com/sf-chamber-orchestra-rising-stars-years-celebration-sf/
+URL:https://sf.funcheap.com/sf-chamber-orchestra-rising-stars-years-celebr
+ ation-sf/
+END:VEVENT
+BEGIN:VEVENT
+UID:sfpl-2026-12-31-celebration-new-years-balloon-drop@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20261231T193000Z
+DTEND:20261231T203000Z
+SUMMARY:New Year's Balloon Drop
+LOCATION:Portola Branch Library
+DESCRIPTION:Celebrate the end of 2026 and ring in the New Year a little ea
+ rly with us at the Portola Library! There will be light refreshments\, pa
+ rty favors\, crafts and a balloon drop and countdown at exactly 12:00 p.m
+ .\nhttps://sfpl.org/events/2026/12/31/celebration-new-years-balloon-drop
+URL:https://sfpl.org/events/2026/12/31/celebration-new-years-balloon-drop
+END:VEVENT
+BEGIN:VEVENT
+UID:fc-midnight-early-9pm-years-eve-park-station-alameda-2026-12-31@sf_fam
+ ilyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Midnight at Nine: Early 9pm New Year’s Eve at Park Station (Alam
+ eda)
+LOCATION:Park Station
+DESCRIPTION:An all-ages early New Year's Eve party with live music\, danci
+ ng\, and food\, starting at 6 pm and ending at 9 pm.\nhttps://sf.funcheap
+ .com/midnight-early-9pm-years-eve-park-station-alameda/
+URL:https://sf.funcheap.com/midnight-early-9pm-years-eve-park-station-alam
+ eda/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc-ring-2026-free-nye-orchestra-concert-sf-chamber-berkeley-2026-12-31
+ @sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270101T033000Z
+DTEND:20270101T053000Z
+SUMMARY:Ring in 2027: Free NYE Orchestra Concert w/ SF Chamber (Berkeley)
+LOCATION:First Congregational Church (Berkeley)
+DESCRIPTION:A free New Year's Eve orchestra concert in a Berkeley church\,
+  featuring Mozart's Jupiter Symphony\, with a gentle early evening start.
+ \nhttps://sf.funcheap.com/ring-2026-free-nye-orchestra-concert-sf-chamber
+ -berkeley/
+URL:https://sf.funcheap.com/ring-2026-free-nye-orchestra-concert-sf-chambe
+ r-berkeley/
+END:VEVENT
+BEGIN:VEVENT
 UID:msw-bayview-2027-01-02@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270102T180000Z
 DTEND:20270102T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1390,7 +293,7 @@ URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
 UID:sfmoma-co-lab-activation-tape-mural-2027-01-03@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Co-Lab Activation: Tape Mural
@@ -1401,21 +304,8 @@ DESCRIPTION:Family Program at SFMOMA. Check the event page for admission a
 URL:https://www.sfmoma.org/event/co-lab-activation-tape-mural/
 END:VEVENT
 BEGIN:VEVENT
-UID:w-museum-of-the-african-diaspora-downtown-first-thursdays-free-2027-01
- -07@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20270108T000000Z
-DTEND:20270108T040000Z
-SUMMARY:Downtown First Thursdays: Free Access to Our Current Exhibitions
-LOCATION:MoAD\, 685 Mission St
-DESCRIPTION:Free evening access to current exhibitions\; no age limits are
-  stated\, so check with the museum for family suitability.\nhttps://www.m
- oadsf.org/events
-URL:https://www.moadsf.org/events
-END:VEVENT
-BEGIN:VEVENT
 UID:msw-mission-2027-01-09@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270109T180000Z
 DTEND:20270109T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1430,18 +320,32 @@ END:VEVENT
 BEGIN:VEVENT
 UID:w-museum-of-the-african-diaspora-thrive-moad-free-community-da-2027-01
  -09@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270109T190000Z
 DTEND:20270110T010000Z
-SUMMARY:Thrive @ MoAD Free Community Day\, Sponsored by Kaiser Permanente
+SUMMARY:Thrive @ MoAD Free Community Day
 LOCATION:MoAD\, 685 Mission St
-DESCRIPTION:Free community day with no admission cost\; no age limits are 
- stated.\nhttps://www.moadsf.org/events
+DESCRIPTION:Free community day with free admission\, sponsored by Kaiser P
+ ermanente. No age limits are stated.\nhttps://www.moadsf.org/events
 URL:https://www.moadsf.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:gdlr-3099-2027-01-09@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270109T200000Z
+DTEND:20270110T000000Z
+SUMMARY:Artist Talk – The Artist Oeuvre Series: Part 3
+LOCATION:Galería de la Raza Studio 24
+DESCRIPTION:A short afternoon artist conversation about two exhibited work
+ s in a Mission gallery\; quiet and best suited to calm\, older-leaning fa
+ milies.\nhttps://galeriadelaraza.org/calendar/artist-talk-the-artist-oeuv
+ re-series-part-3/
+URL:https://galeriadelaraza.org/calendar/artist-talk-the-artist-oeuvre-ser
+ ies-part-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:sfmoma-family-studio-let-s-build-2027-01-10@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270110T190000Z
 DTEND:20270110T220000Z
 SUMMARY:Family Studio: Let's Build!
@@ -1452,7 +356,7 @@ URL:https://www.sfmoma.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:msw-excelsior-2027-01-16@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270116T180000Z
 DTEND:20270116T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1465,7 +369,7 @@ URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
 UID:sfmoma-kite-making-with-mariel-paat-2027-01-17@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270117T190000Z
 DTEND:20270117T220000Z
 SUMMARY:Kite Making with Mariel Paat
@@ -1478,46 +382,50 @@ END:VEVENT
 BEGIN:VEVENT
 UID:w-museum-of-the-african-diaspora-dr-martin-luther-king-jr-free-2027-01
  -18@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270118T190000Z
 DTEND:20270119T010000Z
 SUMMARY:Dr. Martin Luther King\, Jr. Free Community Day
 LOCATION:MoAD\, 685 Mission St
-DESCRIPTION:Free admission with art\, performance\, and family activities\
- , making it a good fit for young children.\nhttps://www.moadsf.org/events
+DESCRIPTION:Free admission day with art\, performance\, and family activit
+ ies. Good for kids\; no age limits are stated.\nhttps://www.moadsf.org/ev
+ ents
 URL:https://www.moadsf.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:w-hawk-creek-farm-backyard-beekeeping-workshop-with-j-d-bees-2027-01-1
- 8@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20270119T000000Z
-DTEND:20270119T013000Z
-SUMMARY:Backyard Beekeeping Workshop with J&D Bees
-LOCATION:Hawk Creek Farm\, 203 Cotter St (Mission Terrace)
-DESCRIPTION:All ages welcome\; children under 9 must be accompanied by an 
- adult participant. Course fee includes supplies\, but the price isn't lis
- ted. Rain reschedules.\nhttps://www.hawkcreekfarm.org/farm-experiences.ht
- ml
-URL:https://www.hawkcreekfarm.org/farm-experiences.html
+UID:ml-896187-2027-01-19@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270120T020000Z
+DTEND:20270120T050000Z
+SUMMARY:Stephanie Zhang & Andrew Thomas Huang: A Bestiary of Vanishings (o
+ pening reception)
+LOCATION:Gray Area Grand Theater
+DESCRIPTION:A walk-through art installation with living slime mold sculptu
+ res and interactive projections based on ancient Chinese stories\, good f
+ or curious little ones.\nhttps://missionlocal.org/event/gray-area-grand-t
+ heater-stephanie-zhang-andrew-thomas-huang-a-bestiary-of-vanishings-openi
+ ng-reception/
+URL:https://missionlocal.org/event/gray-area-grand-theater-stephanie-zhang
+ -andrew-thomas-huang-a-bestiary-of-vanishings-opening-reception/
 END:VEVENT
 BEGIN:VEVENT
-UID:w-hawk-creek-farm-high-tea-with-chef-pujan-at-hawk-creek-farm-2027-01-
- 24@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20270124T190000Z
-DTEND:20270124T220000Z
-SUMMARY:High Tea with Chef Pujan at Hawk Creek Farm
-LOCATION:Hawk Creek Farm\, 203 Cotter St (Mission Terrace)
-DESCRIPTION:All ages welcome. $50 per person\, child or adult. Includes hi
- gh tea\, live harp\, farm tour\, and a chance to harvest herbs and vegeta
- bles.\nhttps://www.hawkcreekfarm.org/farm-experiences.html
-URL:https://www.hawkcreekfarm.org/farm-experiences.html
+UID:ml-895356-2027-01-22@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270123T020000Z
+DTEND:20270123T050000Z
+SUMMARY:In The Shadows of the West (opening reception)
+LOCATION:SOMArts Cultural Center
+DESCRIPTION:An opening reception for an art exhibition on the American Wes
+ t\, with indoor viewing that can work for families at an early evening st
+ art.\nhttps://missionlocal.org/event/somarts-cultural-center-in-the-shado
+ ws-of-the-west-opening-reception/
+URL:https://missionlocal.org/event/somarts-cultural-center-in-the-shadows-
+ of-the-west-opening-reception/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfmoma-between-two-worlds-photography-s-unfixed-future-a--2027-01-30@s
  f_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270131T020000Z
 DTEND:20270131T040000Z
 SUMMARY:Between Two Worlds: Photography's Unfixed Future — A Half-Day Sa
@@ -1530,21 +438,33 @@ URL:https://www.sfmoma.org/event/between-two-worlds-photographys-unfixed-f
  uture-a-half-day-salon/
 END:VEVENT
 BEGIN:VEVENT
-UID:w-museum-of-the-african-diaspora-downtown-first-thursdays-free-2027-02
- -04@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20270205T000000Z
-DTEND:20270205T043000Z
-SUMMARY:Downtown First Thursdays: Free Access to Our Current Exhibitions
-LOCATION:MoAD\, 685 Mission St
-DESCRIPTION:Free evening access to current exhibitions\; no age limits are
-  stated\, so check with the museum for family suitability.\nhttps://www.m
- oadsf.org/events
-URL:https://www.moadsf.org/events
+UID:sfmoma-family-studio-dots-on-dots-2027-01-31@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270131T190000Z
+DTEND:20270131T220000Z
+SUMMARY:Family Studio: Dots on Dots
+LOCATION:SFMOMA\, 151 Third St
+DESCRIPTION:Family Sundays at SFMOMA. Check the event page for admission a
+ nd RSVP details.\nhttps://www.sfmoma.org/event/family-studio-dots-on-dots
+ /
+URL:https://www.sfmoma.org/event/family-studio-dots-on-dots/
+END:VEVENT
+BEGIN:VEVENT
+UID:ml-10042329-2027-02-06@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:FREE Urban Composting Workshops 2027
+LOCATION:Garden for the Environment
+DESCRIPTION:A free hands-on morning workshop where families can learn to m
+ ake compost in a garden setting.\nhttps://missionlocal.org/event/garden-f
+ or-the-environment-free-urban-composting-workshops-2027/2027-02-06/
+URL:https://missionlocal.org/event/garden-for-the-environment-free-urban-c
+ omposting-workshops-2027/2027-02-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:msw-bayview-2027-02-06@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270206T180000Z
 DTEND:20270206T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1558,7 +478,7 @@ URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
 UID:mapp-2027-02-06@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270207T020000Z
 DTEND:20270207T060000Z
 SUMMARY:MAPP: Mission Arts & Performance Project
@@ -1571,7 +491,7 @@ URL:https://www.redpoppyarthouse.org/tag/mission-arts-performance-project/
 END:VEVENT
 BEGIN:VEVENT
 UID:sfmoma-krazy-kites-with-scrap-2027-02-07@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270207T190000Z
 DTEND:20270207T220000Z
 SUMMARY:Krazy Kites with SCRAP
@@ -1583,7 +503,7 @@ URL:https://www.sfmoma.org/event/krazy-kites-with-scrap-2-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:msw-mission-2027-02-13@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270213T180000Z
 DTEND:20270213T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1596,20 +516,8 @@ DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
 URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
-UID:w-museum-of-the-african-diaspora-thrive-moad-free-community-da-2027-02
- -13@sf_familyevents
-DTSTAMP:20261219T181522Z
-DTSTART:20270213T190000Z
-DTEND:20270214T010000Z
-SUMMARY:Thrive @ MoAD Free Community Day\, Sponsored by Kaiser Permanente
-LOCATION:MoAD\, 685 Mission St
-DESCRIPTION:Free community day with no admission cost\; no age limits are 
- stated.\nhttps://www.moadsf.org/events
-URL:https://www.moadsf.org/events
-END:VEVENT
-BEGIN:VEVENT
 UID:msw-excelsior-2027-02-20@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270220T180000Z
 DTEND:20270220T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1621,8 +529,21 @@ DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
 URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-10042330-2027-03-06@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270306T180000Z
+DTEND:20270306T200000Z
+SUMMARY:FREE Urban Composting Workshops 2027
+LOCATION:Garden for the Environment
+DESCRIPTION:A free hands-on morning workshop where families can learn to m
+ ake compost in a garden setting.\nhttps://missionlocal.org/event/garden-f
+ or-the-environment-free-urban-composting-workshops-2027/2027-03-06/
+URL:https://missionlocal.org/event/garden-for-the-environment-free-urban-c
+ omposting-workshops-2027/2027-03-06/
+END:VEVENT
+BEGIN:VEVENT
 UID:msw-bayview-2027-03-06@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270306T180000Z
 DTEND:20270306T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
@@ -1635,13 +556,40 @@ DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
 URL:https://www.missionscienceworkshop.org/programs
 END:VEVENT
 BEGIN:VEVENT
+UID:ml-10042323-2027-03-13@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+SUMMARY:Grow Your Own Food Workshops 2027
+LOCATION:Garden for the Environment
+DESCRIPTION:A morning workshop in a garden on growing fruits and vegetable
+ s year-round in San Francisco's mild climate\, with outdoor time for kids
+ .\nhttps://missionlocal.org/event/garden-for-the-environment-grow-your-ow
+ n-food-workshops-2027/2027-03-13/
+URL:https://missionlocal.org/event/garden-for-the-environment-grow-your-ow
+ n-food-workshops-2027/2027-03-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:msw-mission-2027-03-13@sf_familyevents
-DTSTAMP:20261219T181522Z
+DTSTAMP:20261224T195418Z
 DTSTART:20270313T180000Z
 DTEND:20270313T230000Z
 SUMMARY:Mission Science Workshop free Saturday open house
 LOCATION:Mission Science Workshop\, 3750 18th St (Church St between 17th a
  nd 18th)
+DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
+ s\, fossils and rocks\, and meet the workshop's animals. Runs during the 
+ school year\, so check the workshop's site around holidays.\nhttps://www.
+ missionscienceworkshop.org/programs
+URL:https://www.missionscienceworkshop.org/programs
+END:VEVENT
+BEGIN:VEVENT
+UID:msw-excelsior-2027-03-20@sf_familyevents
+DTSTAMP:20261224T195418Z
+DTSTART:20270320T170000Z
+DTEND:20270320T220000Z
+SUMMARY:Mission Science Workshop free Saturday open house
+LOCATION:Mission Science Workshop Excelsior\, 4458 Mission St
 DESCRIPTION:Free drop-in hands-on science: build and tinker\, explore bone
  s\, fossils and rocks\, and meet the workshop's animals. Runs during the 
  school year\, so check the workshop's site around holidays.\nhttps://www.
