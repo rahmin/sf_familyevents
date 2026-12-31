@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T10:48-08:00",
- "coverage": "Dec 26–Mar 26",
+ "generated": "2026-12-31T12:59-08:00",
+ "coverage": "Dec 31–Mar 31",
  "sources": [
   "SF Public Library (adult programs)",
   "Calendar feeds (Luma, SPUR and others)",
@@ -20,533 +20,6 @@
   "manual"
  ],
  "events": [
-  {
-   "id": "sfpl-2026-12-26-performance-storytime-grown-ups",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "Performance: Storytime for Grown-ups",
-   "area": "Western Addition Branch Library",
-   "lat": 37.7834,
-   "lng": -122.4373,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-26T16:00:00-08:00",
-   "end": "2026-12-26T17:30:00-08:00",
-   "note": "Enjoy a read-aloud mash-up of short stories, poetry, picture books for grown-ups, provided by a SFPL librarian.",
-   "url": "https://sfpl.org/events/2026/12/26/performance-storytime-grown-ups"
-  },
-  {
-   "id": "w-bottom-of-the-hill-bottom-of-the-hill-farewell-bash-night-1-2026-12-26",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Bottom of the Hill Farewell Bash, Night 1",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-26T16:30:00-08:00",
-   "end": null,
-   "note": "Short sets from Bay Area bands including Top Secret Robot Alliance, Buzzed, Electric Machine Gun Tits, Sutros, and Varona, celebrating the venue's 35 years.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "w-make-out-room-fisherman-s-tiki-band-tbd-2026-12-26",
-   "kind": "event",
-   "source": "Make-Out Room",
-   "name": "FISHERMAN'S TIKI BAND + TBD",
-   "area": "Make-Out Room, 3225 22nd St",
-   "lat": 37.7553,
-   "lng": -122.4194,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-26T18:30:00-08:00",
-   "end": "2026-12-26T21:30:00-08:00",
-   "note": "Fisherman's Tiki Band performs live, with a second act still to be announced.",
-   "url": "https://www.makeoutroom.com/",
-   "bookAhead": false
-  },
-  {
-   "id": "bird-beckett-books-39189-2026-12-26",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Duncan James Memorial Quintet, featuring guitarist Ned Boynton",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-26T19:30:00-08:00",
-   "end": "2026-12-26T21:30:00-08:00",
-   "note": "Ned Boynton, guitar; Gavin Halloran, tenor saxophone; Larry Chinn, piano; Carla Kaufman, bass; Bob Blankenship, drums Duncan James, a wonderful jazz guitarist on the San Francisco scene for decades, passed away earlier t",
-   "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/",
-   "bookAhead": false,
-   "price": "$20–30"
-  },
-  {
-   "id": "ml-10042080-2026-12-26",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-26T20:00:00-08:00",
-   "end": "2026-12-26T22:00:00-08:00",
-   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-26/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042080-2026-12-26"
-   }
-  },
-  {
-   "kind": "event",
-   "source": "The Chapel",
-   "area": "The Chapel, 777 Valencia St",
-   "lat": 37.7604,
-   "lng": -122.4213,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-the-chapel-chuck-prophet-2026-12-26",
-   "name": "Chuck Prophet",
-   "start": "2026-12-26T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Alternative at The Chapel. With Kelly McFarling. Doors at 7:00PM / Show at 8:00PM. All Ages.",
-   "url": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
-   "tags": [
-    "music",
-    "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891803-2026-12-26"
-   }
-  },
-  {
-   "kind": "event",
-   "source": "Great American Music Hall",
-   "area": "Great American Music Hall, 859 O'Farrell St",
-   "lat": 37.7848,
-   "lng": -122.4189,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-great-american-music-jerry-s-middle-finger-2026-12-26",
-   "name": "Jerry's Middle Finger",
-   "start": "2026-12-26T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Jam Band at Great American Music Hall. Doors at 7:00PM / Show at 8:00PM. $34.00-$37.00.",
-   "url": "https://wl.seetickets.us/event/jerrys-middle-finger/701372?afflky=GreatAmericanMusicHall",
-   "tags": [
-    "music"
-   ],
-   "price": "$34–37"
-  },
-  {
-   "id": "w-make-out-room-el-superritmo-2026-12-26",
-   "kind": "event",
-   "source": "Make-Out Room",
-   "name": "El SUPERRITMO!",
-   "area": "Make-Out Room, 3225 22nd St",
-   "lat": 37.7553,
-   "lng": -122.4194,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-26T22:00:00-08:00",
-   "end": "2026-12-26T02:00:00-08:00",
-   "note": "DJ El Kool Kyle and DJ Roger Más spin cumbia, dancehall, hip-hop, reggaeton and salsa.",
-   "url": "https://www.makeoutroom.com/",
-   "bookAhead": false
-  },
-  {
-   "id": "bird-beckett-books-39951-2026-12-27",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Morning Ragas: Bansuri player Akshay Naresh, with vocalist Jaya Vidyasagar and tabla accompaniment",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-27T09:00:00-08:00",
-   "end": "2026-12-27T11:00:00-08:00",
-   "note": "Raga Music on a Sunday morning with the rare, transformative beauty of a live time specific Morning Raga. In the Indian classical tradition, ragas are intimate expressions aligned with specific times of day—a concept kno",
-   "url": "https://birdbeckett.com/event/morning-ragas-bansuri-player-akshay-naresh-with-tabla-accompaniment/",
-   "bookAhead": false,
-   "price": "$20"
-  },
-  {
-   "id": "ml-10042081-2026-12-27",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "A Noh Christmas Carol",
-   "area": "Theatre of Yugen at NOHspace",
-   "lat": 37.7630854,
-   "lng": -122.411777,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-27T15:00:00-08:00",
-   "end": "2026-12-27T17:00:00-08:00",
-   "note": "The Holiday Spirit Returns to NOHSpace This December! Victorian England is transported to Japan, set against the backdrop of its transition from the Edo to Meiji period, a time of significant societal change. Drawing on ",
-   "url": "https://missionlocal.org/event/theatre-of-yugen-at-nohspace-a-noh-christmas-carol/2026-12-27/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042081-2026-12-27"
-   }
-  },
-  {
-   "id": "w-bottom-of-the-hill-bottom-of-the-hill-farewell-bash-night-2-2026-12-27",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Bottom of the Hill Farewell Bash, Night 2",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-27T16:30:00-08:00",
-   "end": null,
-   "note": "Short sets from Bay Area bands including Secret Emchy Society, Sweetwater, Strange Cities, Mark Eitzel, and Devoted Fans, marking the venue's final chapter as owners.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "bird-beckett-books-39319-2026-12-27",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Jam Session, hosted by the Vince Lateano Trio",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-27T17:00:00-08:00",
-   "end": "2026-12-27T19:00:00-08:00",
-   "note": "The Vince Lateano Trio hosts an open jam session on the last Sunday of every month, welcoming local jazz giants, stalwarts, new comers and those just passing through. You’ll hear some regulars and some giants passing thr",
-   "url": "https://birdbeckett.com/event/jam-session_2026-12-20/",
-   "bookAhead": false
-  },
-  {
-   "id": "bird-beckett-books-39321-2026-12-27",
-   "kind": "event",
-   "source": "Bird & Beckett Books",
-   "name": "Annette A Aguilar Beans on the Left",
-   "area": "Bird & Beckett Books, 653 Chenery St",
-   "lat": 37.7344,
-   "lng": -122.433,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-27T19:30:00-08:00",
-   "end": "2026-12-27T21:30:00-08:00",
-   "note": "Annette A Aguilar , NYC Latin/Brazilian drummer with San Francisco roots, returns with an exciting quintet plus guest vocalist/percussionist Katiana Vila ( https://www.katianavila.com/ ) Murray Low is on piano, Anthony B",
-   "url": "https://birdbeckett.com/event/beans-on-the-left_2026-12-27/",
-   "bookAhead": false,
-   "price": "$25–35"
-  },
-  {
-   "kind": "event",
-   "source": "Great American Music Hall",
-   "area": "Great American Music Hall, 859 O'Farrell St",
-   "lat": 37.7848,
-   "lng": -122.4189,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-great-american-music-jerry-s-middle-finger-2026-12-27",
-   "name": "Jerry's Middle Finger",
-   "start": "2026-12-27T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Jam Band at Great American Music Hall. Doors at 7:00PM / Show at 8:00PM. $34.00-$37.00.",
-   "url": "https://wl.seetickets.us/event/Jerrys-Middle-Finger/701374?afflky=GreatAmericanMusicHall",
-   "tags": [
-    "music"
-   ],
-   "price": "$34–37"
-  },
-  {
-   "id": "w-make-out-room-dimensions-w-dj-2nite-2026-12-27",
-   "kind": "event",
-   "source": "Make-Out Room",
-   "name": "DIMENSIONS w/ DJ 2NITE",
-   "area": "Make-Out Room, 3225 22nd St",
-   "lat": 37.7553,
-   "lng": -122.4194,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-27T22:00:00-08:00",
-   "end": "2026-12-27T02:00:00-08:00",
-   "note": "DJ 2NITE plays a night of music under the theme 'Heart beeps and Brain waves.'",
-   "url": "https://www.makeoutroom.com/",
-   "bookAhead": false
-  },
-  {
-   "id": "sfpl-2026-12-28-film-repeat-performance",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "Film: Repeat Performance",
-   "area": "Golden Gate Valley Branch Library",
-   "lat": 37.798,
-   "lng": -122.4258,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-28T15:00:00-08:00",
-   "end": "2026-12-28T16:45:00-08:00",
-   "note": "After shooting her husband in self-defense on New Year's Eve, an actress finds herself able to relive the previous 12 months, but can she change her destiny? An unusual blend of science fiction and film noir, Repeat Performance stars Joan Leslie and Richard Basehart. NR, 93 minutes, 1947.",
-   "url": "https://sfpl.org/events/2026/12/28/film-repeat-performance"
-  },
-  {
-   "id": "w-bottom-of-the-hill-man-or-astro-man-and-the-subsonics-at-bot-2026-12-28",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Man or Astro-man? and The Subsonics at Bottom of the Hill",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-28T21:00:00-08:00",
-   "end": null,
-   "note": "Instrumental surf and alternative rock from Man or Astro-man? with garage punk and fuzz from The Subsonics, part of the venue's farewell week.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "sfpl-2026-12-29-film-high-life-screening-and-discussion",
-   "kind": "event",
-   "source": "sfpl",
-   "name": "Film: High Life, Screening and Discussion",
-   "area": "North Beach Branch Library",
-   "lat": 37.803,
-   "lng": -122.414,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-29T17:00:00-08:00",
-   "end": "2026-12-29T19:30:00-08:00",
-   "note": "Watch the weekly cinema screening of High Life , followed by a discussion with local photographer and film enthusiast, Tommy Milutin. Monte and his infant daughter are the lone survivors of a doomed deep‑space mission, left to unravel what happened to their vanished crew.",
-   "url": "https://sfpl.org/events/2026/12/29/film-high-life-screening-and-discussion"
-  },
-  {
-   "kind": "event",
-   "source": "Medicine for Nightmares",
-   "area": "Medicine for Nightmares, 3036 24th St",
-   "lat": 37.7527,
-   "lng": -122.4123,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": false,
-   "id": "vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2026-12-29",
-   "name": "Kinam y Sabiduría Tolteca",
-   "start": "2026-12-29T19:00:00.191000-08:00",
-   "end": "2026-12-29T21:00:00.191000-08:00",
-   "free": null,
-   "note": "KINAM es una práctica de entrenamiento psicofísico basada en la filosofía Tolteca/Anawaka (Mesoamerica antes de la colonización) y en sus antiguas posturas de equilibrio y de poder, creada a partir de diversas técnicas de movimiento funcion",
-   "url": "https://www.medicinefornightmares.com/events/kinam-y-sabidura-tolteca-5"
-  },
-  {
-   "id": "w-make-out-room-dj-huffy-house-not-house-2026-12-29",
-   "kind": "event",
-   "source": "Make-Out Room",
-   "name": "DJ HUFFY: HOUSE/NOT HOUSE",
-   "area": "Make-Out Room, 3225 22nd St",
-   "lat": 37.7553,
-   "lng": -122.4194,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-29T21:00:00-08:00",
-   "end": "2026-12-29T02:00:00-08:00",
-   "note": "DJ Huffy spins a house and non-house set.",
-   "url": "https://www.makeoutroom.com/",
-   "bookAhead": false
-  },
-  {
-   "id": "w-bottom-of-the-hill-man-or-astro-man-and-the-subsonics-at-bot-2026-12-29",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Man or Astro-man? and The Subsonics at Bottom of the Hill",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-29T21:00:00-08:00",
-   "end": null,
-   "note": "Instrumental surf and alternative rock from Man or Astro-man? with garage punk from The Subsonics and DJ Sid Presley spinning 50s and 60s tunes.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "ml-10040174-2026-12-30",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Clases de Yoga",
-   "area": "The Women’s Building",
-   "lat": 37.7614397,
-   "lng": -122.4226557,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2026-12-30T08:00:00-08:00",
-   "end": "2026-12-30T17:00:00-08:00",
-   "note": "¡Regresan nuestras clases de Yoga! Acompáñanos todos los miércoles desde el 15 de julio, de 2:00 a 3:00 PM, en El Edificio de Mujeres, segundo piso. Facilita Majo García. Parte de SanArte: Bienestar Comunitario para Ment",
-   "url": "https://missionlocal.org/event/the-womens-building-clases-de-yoga/2026-12-30/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10040174-2026-12-30"
-   }
-  },
-  {
-   "kind": "event",
-   "source": "Great American Music Hall",
-   "area": "Great American Music Hall, 859 O'Farrell St",
-   "lat": 37.7848,
-   "lng": -122.4189,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-great-american-music-joey-qui-ones-2026-12-30",
-   "name": "Joey Quiñones",
-   "start": "2026-12-30T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Latin at Great American Music Hall. Doors at 7:00PM / Show at 8:00PM. $34.50-$55.00.",
-   "url": "https://wl.seetickets.us/event/joey-quinones/714517?afflky=GreatAmericanMusicHall",
-   "tags": [
-    "music",
-    "world"
-   ],
-   "price": "$34–55"
-  },
-  {
-   "kind": "event",
-   "source": "The Chapel",
-   "area": "The Chapel, 777 Valencia St",
-   "lat": 37.7604,
-   "lng": -122.4213,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "bookAhead": true,
-   "id": "vp-the-chapel-scientist-2026-12-30",
-   "name": "Scientist",
-   "start": "2026-12-30T20:00:00-08:00",
-   "end": null,
-   "free": false,
-   "note": "Reggae at The Chapel. Doors at 7:00PM / Show at 8:00PM. All Ages.",
-   "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
-   "tags": [
-    "music",
-    "world"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891807-2026-12-30"
-   }
-  },
-  {
-   "id": "w-bottom-of-the-hill-shannon-shaw-with-tino-drima-at-bottom-of-2026-12-30",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Shannon Shaw with Tino Drima at Bottom of the Hill",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-30T21:00:00-08:00",
-   "end": null,
-   "note": "Soulful local singer Shannon Shaw headlines, joined by garage punk artist Tino Drima and DJs Foodcourt and Sasquatch Borracho.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
-   "id": "indy-8665-2026-12-30",
-   "kind": "event",
-   "source": "The Independent",
-   "name": "Thievery Corporation",
-   "area": "The Independent, 628 Divisadero St",
-   "lat": 37.7755,
-   "lng": -122.4378,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-30T21:00:00-08:00",
-   "end": null,
-   "bookAhead": true,
-   "note": "Live at The Independent (2nd Show Added by Popular Demand!). Doors 8:30 PM, show 9:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
-   "tags": [
-    "music"
-   ]
-  },
-  {
-   "id": "w-make-out-room-calitalo-disco-2026-12-30",
-   "kind": "event",
-   "source": "Make-Out Room",
-   "name": "CALITALO DISCO",
-   "area": "Make-Out Room, 3225 22nd St",
-   "lat": 37.7553,
-   "lng": -122.4194,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2026-12-30T22:00:00-08:00",
-   "end": "2026-12-30T02:00:00-08:00",
-   "note": "DJ Nino Msk & Friends play afro, italo, funky, nu, tropical disco and house on wax.",
-   "url": "https://www.makeoutroom.com/",
-   "bookAhead": false
-  },
   {
    "id": "sfpl-2026-12-31-film-20-feet-stardom",
    "kind": "event",
@@ -578,18 +51,14 @@
    "free": null,
    "start": "2026-12-31T19:30:00-08:00",
    "end": "2026-12-31T23:59:00-08:00",
-   "note": "Ring in the New Year with the sensational sounds of Cosmo Alleycats and a delectable dinner by Chef Fernando Ochoa! New Year’s Eve Dinner Dance Party w/ The Cosmo Alleycats Ring in the New Year in classic San Francisco s",
-   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-885631-2026-12-31"
-   }
+   "note": "The Cosmo Alleycats play a live New Year's Eve dance party with a dinner by Chef Fernando Ochoa.",
+   "url": "https://missionlocal.org/event/verdi-club-new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/"
   },
   {
    "id": "w-make-out-room-disco-plastique-new-year-s-eve-2026-2026-12-31",
    "kind": "event",
    "source": "Make-Out Room",
-   "name": "DISCO Plastique! NEW YEAR'S EVE 2026",
+   "name": "DISCO Plastique! New Year's Eve 2026",
    "area": "Make-Out Room, 3225 22nd St",
    "lat": 37.7553,
    "lng": -122.4194,
@@ -599,31 +68,27 @@
    "free": false,
    "start": "2026-12-31T20:00:00-08:00",
    "end": "2026-12-31T02:00:00-08:00",
-   "note": "DJ 2shy-shy and DJ melt w/U play disco, new wave, electro-cumbia and more, with a midnight balloon drop and champagne toast.",
+   "note": "DJ 2shy-shy and DJ melt w/U spin disco, new wave, electro-cumbia, hip-hop and reggaeton, with party favors, a balloon drop and a midnight champagne toast.",
    "url": "https://www.makeoutroom.com/",
    "bookAhead": false
   },
   {
-   "id": "ml-892078-2026-12-31",
+   "id": "w-bottom-of-the-hill-bottom-of-the-hill-new-year-s-eve-goodbye-2026-12-31",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "BOOF x Dreamhouse: New Year’s Eve ft. Lushious Massacr",
-   "area": "Public Works",
-   "lat": 37.7689012,
-   "lng": -122.4193734,
+   "source": "Bottom of the Hill",
+   "name": "Bottom of the Hill New Year's Eve Goodbye Show",
+   "area": "Bottom of the Hill, 1233 17th St",
+   "lat": 37.765,
+   "lng": -122.3961,
    "indoor": true,
    "exp": 0,
    "off": 0,
    "free": false,
    "start": "2026-12-31T21:00:00-08:00",
-   "end": "2026-12-31T23:59:00-08:00",
-   "note": "Thursday, December 31st, 9:00pm – 3am Main Room / 21+ / Limited Capacity Want free entry? Check out the PW Union where members get event access, drinks, skip the line, and more starting at just $12/month or $10 with an a",
-   "url": "https://missionlocal.org/event/public-works-boof-x-dreamhouse-new-years-eve-ft-lushious-massacr/",
-   "price": "$10–12",
-   "also": {
-    "page": "index.html",
-    "id": "ml-892078-2026-12-31"
-   }
+   "end": null,
+   "note": "Shannon Shaw headlines a New Order tribute, with Will Sprott and DJs Sid Presley and Classic Bar Music, closing the venue's final year as owners.",
+   "url": "https://www.bottomofthehill.com/calendar.html",
+   "bookAhead": true
   },
   {
    "kind": "event",
@@ -647,24 +112,6 @@
    ]
   },
   {
-   "id": "w-bottom-of-the-hill-shannon-shaw-with-will-sprott-at-bottom-o-2026-12-31",
-   "kind": "event",
-   "source": "Bottom of the Hill",
-   "name": "Shannon Shaw with Will Sprott at Bottom of the Hill",
-   "area": "Bottom of the Hill, 1233 17th St",
-   "lat": 37.765,
-   "lng": -122.3961,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": false,
-   "start": "2026-12-31T21:00:00-08:00",
-   "end": null,
-   "note": "New Year's Eve show with Shannon Shaw, folk rock and soul artist Will Sprott, and DJs spinning dance and classic bar hits.",
-   "url": "https://www.bottomofthehill.com/calendar.html",
-   "bookAhead": true
-  },
-  {
    "kind": "event",
    "source": "The Chapel",
    "area": "The Chapel, 777 Valencia St",
@@ -679,16 +126,12 @@
    "start": "2026-12-31T21:00:00-08:00",
    "end": null,
    "free": false,
-   "note": "Alternative at The Chapel. With Tchotchke, Candle, DJ Matt Stout. Doors at 8:00PM / Show at 9:00PM. All Ages.",
+   "note": "Alternative at The Chapel. With Tchotchke, Candle, DJ Matt Stout, Visuals by Zack Rodell, DJ Paul Costuros. Doors at 8:00PM / Show at 9:00PM. All Ages.",
    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-891813-2026-12-31"
-   }
+   ]
   },
   {
    "id": "indy-8563-2026-12-31",
@@ -712,6 +155,42 @@
    ]
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-bruce-2027-01-01",
+   "name": "Other Dimensions in Sound presents Bruce Ackley, Nikita & Donald Robinson’s Abstract",
+   "start": "2027-01-01T19:00:00.125000-08:00",
+   "end": "2027-01-01T21:00:00.125000-08:00",
+   "free": null,
+   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
+   "url": "https://www.medicinefornightmares.com/events/mgrlyl8sb6skt4aklrs334xshxxpay"
+  },
+  {
+   "id": "w-make-out-room-pillow-talk-w-dj-yerstrooly-2027-01-01",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "PILLOW TALK w/ DJ YERSTROOLY",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-01-01T22:00:00-08:00",
+   "end": "2027-01-01T02:00:00-08:00",
+   "note": "DJ Yerstroowly plays midnight boogie, deep funk, soul-jazz, rare hip-hop and international records.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "sfpl-2027-01-02-activity-improv-theatre",
    "kind": "event",
    "source": "sfpl",
@@ -727,6 +206,42 @@
    "end": "2027-01-02T16:30:00-08:00",
    "note": "Improvisational theatre consists of games, exercises, and techniques to create spontaneous monologues and scenes. These monthly sessions are open to everyone, no prior experience necessary. Have fun with others and make stuff up based on your background and imagination.",
    "url": "https://sfpl.org/events/2027/01/02/activity-improv-theatre"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-opening-for-precious-mundane-solo-art-sh-2027-01-02",
+   "name": "Opening for \"Precious Mundane\" solo art show Ali Dadgar",
+   "start": "2027-01-02T17:00:00.125000-08:00",
+   "end": "2027-01-02T20:00:00.125000-08:00",
+   "free": null,
+   "note": "Join us tonight for the opening of Iranian artists Ali Dadgar solo show “Precious Mundane” At the heart of this exhibition is an investigation into the relationship between material vulnerability and human experience. The absorbent canvas r",
+   "url": "https://www.medicinefornightmares.com/events/opening-for-precious-mundane-solo-art-show-ali-dadger"
+  },
+  {
+   "id": "w-make-out-room-acme-rocket-quintet-stoo-odom-roger-kunkel-2027-01-02",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "ACME ROCKET QUINTET + STOO ODOM & ROGER KUNKEL",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-01-02T18:30:00-08:00",
+   "end": "2027-01-02T21:30:00-08:00",
+   "note": "Live music from the Acme Rocket Quintet, with Stoo Odom and Roger Kunkel performing.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "kind": "event",
@@ -765,7 +280,7 @@
    "free": false,
    "start": "2027-01-02T19:30:00-08:00",
    "end": "2027-01-02T21:30:00-08:00",
-   "note": "Noel Jewkes, reeds & flute, compositions & arrangements, leads a septet that honed this material in a three-day sold out run of shows at the Masquers Theater in Point Richmond this past October. To the nearly two dozen n",
+   "note": "Noel Jewkes, reeds & flute, compositions & arrangements, leads a septet that honed this material in a three-day, sold-out run of shows at the Masquers Theater in Point Richmond this past October. To the nearly two dozen ",
    "url": "https://birdbeckett.com/event/2027-01-02_noel-jewkes/",
    "bookAhead": false,
    "price": "$35"
@@ -790,11 +305,7 @@
    "tags": [
     "music",
     "jazz"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-897143-2027-01-02"
-   }
+   ]
   },
   {
    "id": "indy-8578-2027-01-02",
@@ -818,6 +329,24 @@
    ]
   },
   {
+   "id": "w-make-out-room-el-superritmo-2027-01-02",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "El SUPERRITMO!",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-01-02T22:00:00-08:00",
+   "end": "2027-01-02T02:00:00-08:00",
+   "note": "DJ El Kool Kyle and DJ Roger Más play cumbia, dancehall, hip-hop, reggaeton and salsa.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "sfpl-2027-01-03-presentation-entering-dao-through-music-flow-zuowang",
    "kind": "event",
    "source": "sfpl",
@@ -835,25 +364,22 @@
    "url": "https://sfpl.org/events/2027/01/03/presentation-entering-dao-through-music-flow-zuowang"
   },
   {
-   "id": "ml-895353-2027-01-03",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "Street Dance Symposium",
-   "area": "Dance Mission Theater",
-   "lat": 37.7524015,
-   "lng": -122.4188994,
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
    "indoor": true,
    "exp": 0,
    "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-no-kings-no-queens-chess-club-2027-01-03",
+   "name": "No Kings No Queens Chess Club",
+   "start": "2027-01-03T16:00:00.501000-08:00",
+   "end": "2027-01-03T19:00:00.501000-08:00",
    "free": null,
-   "start": "2027-01-03T15:00:00-08:00",
-   "end": "2027-01-03T18:00:00-08:00",
-   "note": "Dance Mission Theater’s Liberation Academy presents A Street Dance Symposium with Rennie Harris & Kara Mack Sunday, Jan 3, 3-6pm at Dance Mission Theater, SF Free for Street Dance teachers – Register now https://events.h",
-   "url": "https://missionlocal.org/event/dance-mission-theater-street-dance-symposium/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-895353-2027-01-03"
-   }
+   "note": "No Kings, No Queens Chess Club is the super-chill community chess club that gathers the 1st Sunday of every month in the galeria. Hosted by Danny Cao, all ages and skill levels are encouraged to come.",
+   "url": "https://www.medicinefornightmares.com/events/fh35empu4kl2vlhi01zd8bje3uxect"
   },
   {
    "id": "bird-beckett-books-38865-2027-01-03",
@@ -874,27 +400,6 @@
    "bookAhead": false
   },
   {
-   "id": "ml-10040894-2027-01-03",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "1st Sundays in SF are for Salsa | Salsa Lesson & Party",
-   "area": "Verdi Club",
-   "lat": 37.7634058,
-   "lng": -122.4079386,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": null,
-   "start": "2027-01-03T19:00:00-08:00",
-   "end": "2027-01-03T23:30:00-08:00",
-   "note": "🔥 FIRST SUNDAYS ARE FOR SALSA in SAN FRANCISCO! 🔥 Join us Sunday, October 4 at the Verdi Club for SF Salsa Social, a night dedicated to 100% Salsa & Mambo in San Francisco. Come dance, meet new people, catch up with frie",
-   "url": "https://missionlocal.org/event/verdi-club-1st-sundays-in-sf-are-for-salsa-salsa-lesson-party/2027-01-03/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10040894-2027-01-03"
-   }
-  },
-  {
    "id": "bird-beckett-books-39789-2027-01-03",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -910,6 +415,24 @@
    "end": "2027-01-03T22:00:00-08:00",
    "note": "From January 3rd to May 10th, the Bird & Beckett Cultural Legacy Project presents the Saxophones Colossus masterclass series, offering six free masterclasses with six saxophone giants. Whether you’re a saxophonist, instr",
    "url": "https://birdbeckett.com/event/saxophone-master-class-craig-handy-1-3-27/",
+   "bookAhead": false
+  },
+  {
+   "id": "w-make-out-room-dimensions-w-dj-2nite-2027-01-03",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DIMENSIONS w/ DJ 2NITE",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-03T22:00:00-08:00",
+   "end": "2027-01-03T02:00:00-08:00",
+   "note": "DJ 2NITE spins a night billed as heart beeps, brain waves and good vibes.",
+   "url": "https://www.makeoutroom.com/",
    "bookAhead": false
   },
   {
@@ -965,25 +488,40 @@
    "url": "https://www.spur.org/events/2027-01-05/build-or-die-conversation-ned-resnikoff"
   },
   {
-   "id": "ml-10042314-2027-01-05",
+   "id": "w-make-out-room-dj-lotta-notta-2027-01-05",
    "kind": "event",
-   "source": "Mission Local",
-   "name": "Tuesday Night Lindy Hop, Balboa and Solo Jazz Classes",
-   "area": "Verdi Club",
-   "lat": 37.7634058,
-   "lng": -122.4079386,
+   "source": "Make-Out Room",
+   "name": "DJ LOTTA NOTTA",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
    "indoor": true,
    "exp": 0,
    "off": 0,
+   "free": true,
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T21:00:00-08:00",
+   "note": "DJ Lotta Nota performs original electronic dream-pop as part of the first-Tuesday series.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2027-01-05",
+   "name": "Kinam y Sabiduría Tolteca",
+   "start": "2027-01-05T19:00:00.351000-08:00",
+   "end": "2027-01-05T20:00:00.351000-08:00",
    "free": null,
-   "start": "2027-01-05T19:00:00-08:00",
-   "end": "2027-01-05T22:00:00-08:00",
-   "note": "In January 2027, the Woodchopper’s Ball is offering monthly class series in LINDY HOP, BALBOA, and SOLO JAZZ. All January 2027 monthly class series run on Tuesdays for 4 weeks: January 5, 12, 19, and 26. Check the class ",
-   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-balboa-and-solo-jazz-classes/2027-01-05/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042314-2027-01-05"
-   }
+   "note": "KINAM es una práctica de entrenamiento psicofísico basada en la filosofía Tolteca/Anawaka (Mesoamerica antes de la colonización) y en sus antiguas posturas de equilibrio y de poder, creada a partir de diversas técnicas de movimiento funcion",
+   "url": "https://www.medicinefornightmares.com/events/7bt67sa7cjtafzwbhdnrzdrr4ysbz3"
   },
   {
    "id": "ml-897114-2027-01-05",
@@ -999,12 +537,8 @@
    "free": null,
    "start": "2027-01-05T19:30:00-08:00",
    "end": "2027-01-05T21:30:00-08:00",
-   "note": "ARTZenter Institute is a grant program in partnership with the SF Contemporary Music Players, encouraging the creation of new music that explores the power and grace of the traditional orchestral ensemble. The fund was c",
-   "url": "https://missionlocal.org/event/brava-theater-artzenter-institute-emerging-composer-concert/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-897114-2027-01-05"
-   }
+   "note": "Works by emerging composers, performed by SF Contemporary Music Players through the ARTZenter Institute grant program.",
+   "url": "https://missionlocal.org/event/brava-theater-artzenter-institute-emerging-composer-concert/"
   },
   {
    "id": "ml-895995-2027-01-05",
@@ -1020,12 +554,26 @@
    "free": null,
    "start": "2027-01-05T21:00:00-08:00",
    "end": "2027-01-05T23:30:00-08:00",
-   "note": "CLINT BAKER’S GOLDEN GATE SWING BAND: Clint Baker, jazz musician extraordinaire and walking encyclopedia of jazz music and history, returns to the Woodchopper’s Ball, this time with his incredibly fun Golden Gate Swing B",
-   "url": "https://missionlocal.org/event/verdi-club-clint-bakers-golden-gate-swing-band-at-the-woodchoppers-ball-3/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-895995-2027-01-05"
-   }
+   "note": "Jazz musician Clint Baker leads his Golden Gate Swing Band at the Woodchopper's Ball.",
+   "url": "https://missionlocal.org/event/verdi-club-clint-bakers-golden-gate-swing-band-at-the-woodchoppers-ball-3/"
+  },
+  {
+   "id": "w-make-out-room-techno-tuesday-w-dj-glassjack-2027-01-05",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "TECHNO TUESDAY w/ DJ GLASSJACK",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-05T22:00:00-08:00",
+   "end": "2027-01-05T02:00:00-08:00",
+   "note": "DJ Glassjack plays house, tech house and melodic techno.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "cwc-opportunities-and-challenges-sf-fed-s-mary-daly-on-2027-01-06",
@@ -1077,7 +625,7 @@
    "free": true,
    "start": "2027-01-06T13:00:00-08:00",
    "end": "2027-01-06T14:00:00-08:00",
-   "note": "Explores the stories, songs, and rituals of Sephardic women and their role in preserving and reviving their culture.",
+   "note": "A talk exploring the stories, songs, and rituals of Sephardic women and their role in preserving their culture.",
    "url": "https://www.jccsf.org/event/sephardic-women-guardians-of-culture-and-tradition/"
   },
   {
@@ -1110,8 +658,8 @@
    "exp": 0,
    "off": 0,
    "free": true,
-   "start": "2027-01-06T18:15:00-08:00",
-   "end": "2027-01-06T19:30:00-08:00",
+   "start": "2027-01-06T17:30:00-08:00",
+   "end": "2027-01-06T18:45:00-08:00",
    "note": "Celebrate the opening of The Wild, The Beautiful, and The Damned exhibition, a retrospective featuring photographer Larry Schorr’s show portraiture from the 1970s Bay Area music scene.",
    "url": "https://sfpl.org/events/2027/01/06/social-wild-beautiful-and-damned-opening-reception"
   },
@@ -1132,6 +680,24 @@
    "note": "Lucille Lang Day is the author of The Cosmos and Me: New and Selected Poems (Trio House. 2026), a finalist for the 2026 Golden Poppy Award in Poetry. She has also edited three poetry anthologies and has published eleven ",
    "url": "https://birdbeckett.com/event/poets-lucille-lang-day-lisa-rosenberg/",
    "bookAhead": false
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-cicatrices-a-space-to-share-the-stories--2027-01-06",
+   "name": "CICATRICES A space to share the stories behind the scars.",
+   "start": "2027-01-06T19:00:00.026000-08:00",
+   "end": "2027-01-06T21:00:00.026000-08:00",
+   "free": null,
+   "note": "CICATRICES is a gathering for conversation, connection and storytelling around women's health and lived experience. Our bodies carry stories.",
+   "url": "https://www.medicinefornightmares.com/events/cicatrices-a-space-to-share-the-stories-behind-the-scars"
   },
   {
    "id": "indy-8592-2027-01-06",
@@ -1190,10 +756,28 @@
    "url": "https://sfpl.org/events/2027/01/07/film-ali-and-cavett-tale-tapes"
   },
   {
+   "id": "w-make-out-room-dj-foodcourt-2027-01-07",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "DJ FOODCOURT",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-07T19:00:00-08:00",
+   "end": "2027-01-07T22:00:00-08:00",
+   "note": "DJ Foodcourt plays rock and rhythm tunes for hanging out and rocking out.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
+  },
+  {
    "id": "bird-beckett-books-38875-2027-01-07",
    "kind": "event",
    "source": "Bird & Beckett Books",
-   "name": "POETS! Featured Readers + Open Mic",
+   "name": "POETS! Featured Readers Dan Katz and David Booth + Open Mic",
    "area": "Bird & Beckett Books, 653 Chenery St",
    "lat": 37.7344,
    "lng": -122.433,
@@ -1206,6 +790,24 @@
    "note": "POETS! Every 1st Thursday, featured readers followed by a community open mic, hosted by Michael Koch & Jerry Ferraz",
    "url": "https://birdbeckett.com/event/poets-open-mic_2027-01-07/",
    "bookAhead": false
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-kitchen-table-featuring-adrienne-chung-a-2027-01-07",
+   "name": "Kitchen Table featuring Adrienne Chung, Azucena Rasilla, & Genny Lim",
+   "start": "2027-01-07T19:00:00.627000-08:00",
+   "end": "2027-01-07T21:00:00.627000-08:00",
+   "free": null,
+   "note": "About us: We call it Kitchen Table, a series centered around poetry and literature, food and drink, and culture and politics. The core of the series is intimate poetry, performance, and conversation with the feel of a salon, with three writ",
+   "url": "https://www.medicinefornightmares.com/events/kitchen-table-reading-series"
   },
   {
    "id": "indy-8422-2027-01-07",
@@ -1248,11 +850,25 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-897152-2027-01-07"
-   }
+   ]
+  },
+  {
+   "id": "w-make-out-room-que-chimbe-dj-earth-angel-and-friends-2027-01-07",
+   "kind": "event",
+   "source": "Make-Out Room",
+   "name": "QUE CHIMBE ~ DJ EARTH ANGEL and friends",
+   "area": "Make-Out Room, 3225 22nd St",
+   "lat": 37.7553,
+   "lng": -122.4194,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-07T22:00:00-08:00",
+   "end": "2027-01-07T02:00:00-08:00",
+   "note": "DJ Earth Angel and friends play perreo, reggaeton, dembow, cumbia, salsa, latin house and rock en español.",
+   "url": "https://www.makeoutroom.com/",
+   "bookAhead": false
   },
   {
    "id": "sfpl-2027-01-08-film-american-fiction",
@@ -1311,6 +927,24 @@
    ]
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-funko-2027-01-08",
+   "name": "Other Dimensions in Sound presents Funkonya",
+   "start": "2027-01-08T19:00:00.207000-08:00",
+   "end": "2027-01-08T21:00:00.207000-08:00",
+   "free": null,
+   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
+   "url": "https://www.medicinefornightmares.com/events/1yfxjsrimub6dr6xa1i49tmpahqzzp"
+  },
+  {
    "id": "bird-beckett-books-38878-2027-01-08",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -1324,7 +958,7 @@
    "free": false,
    "start": "2027-01-08T19:30:00-08:00",
    "end": "2027-01-08T21:30:00-08:00",
-   "note": "Pianist/vocalist Eric Shifrin performs with a variety of friends on the 2nd Friday every other month (i.e. Jan, March, May, July, September, November). $20 cover charge; byob Students $10 For a reservation, call the book",
+   "note": "Eric Shifrin brings a trio for your pleasure. $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
    "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-01-08/",
    "bookAhead": false,
    "price": "$20"
@@ -1369,32 +1003,7 @@
    "url": "https://wl.seetickets.us/event/western-standard-time-ska-orchestra-ft-karina-denike-nofx/705024?afflky=TheChapel",
    "tags": [
     "music"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-897155-2027-01-08"
-   }
-  },
-  {
-   "id": "ml-10042322-2027-01-09",
-   "kind": "event",
-   "source": "Mission Local",
-   "name": "Grow Your Own Food Workshops 2027",
-   "area": "Garden for the Environment",
-   "lat": 37.7587104,
-   "lng": -122.4638137,
-   "indoor": false,
-   "exp": 0.5,
-   "off": 0,
-   "free": null,
-   "start": "2027-01-09T10:00:00-08:00",
-   "end": "2027-01-09T12:00:00-08:00",
-   "note": "In this in-person workshop, learn to take full advantage of the unique gardening climate in San Francisco, where you can grow your own fruits and vegetables year-round! Join us throughout the seasons for our Grow Your Ow",
-   "url": "https://missionlocal.org/event/garden-for-the-environment-grow-your-own-food-workshops-2027/2027-01-09/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10042322-2027-01-09"
-   }
+   ]
   },
   {
    "id": "ml-897122-2027-01-09",
@@ -1410,11 +1019,11 @@
    "free": null,
    "start": "2027-01-09T12:00:00-08:00",
    "end": "2027-01-09T16:00:00-08:00",
-   "note": "Artists Edy Cahueque and Mabel Valdiviezo discuss their works Un Dia a la Vez and A Sense of Belonging in an afternoon conversation.",
+   "note": "Join us for an afternoon of conversation with Edy Cahueque and Mabel Valdiviezo, the artists behind Un Dia a la Vez & A Sense of Belonging/ Un Sentido de Pertenencia, respectively. This conversation takes us through the ",
    "url": "https://missionlocal.org/event/galeria-de-la-raza-artist-talk-the-artist-oeuvre-series-part-3/",
    "also": {
     "page": "index.html",
-    "id": "ml-897122-2027-01-09"
+    "id": "gdlr-3099-2027-01-09"
    }
   },
   {
@@ -1431,12 +1040,8 @@
    "free": null,
    "start": "2027-01-09T18:00:00-08:00",
    "end": "2027-01-09T20:00:00-08:00",
-   "note": "A group exhibition, produced with the Center for Gender & Refugee Studies, on migration, refuge, and what makes people belong.",
-   "url": "https://missionlocal.org/event/southern-exposure-i-am-american-migration-refuge-and-the-making-of-belonging/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-896209-2027-01-09"
-   }
+   "note": "In collaboration with The Center for Gender & Refugee Studies, I am American: Migration, Refuge, and the Making of Belonging is an exhibition bringing together artists whose practices examine migration as an ongoing cond",
+   "url": "https://missionlocal.org/event/southern-exposure-i-am-american-migration-refuge-and-the-making-of-belonging/"
   },
   {
    "id": "ml-10041990-2027-01-09",
@@ -1452,12 +1057,25 @@
    "free": null,
    "start": "2027-01-09T18:00:00-08:00",
    "end": "2027-01-09T21:00:00-08:00",
-   "note": "Bay Area muralist Emily Fromm opens a solo show of contemporary landscapes with bold lines and flat colors about urban life.",
-   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-10041990-2027-01-09"
-   }
+   "note": "Emily Fromm artist statement: Emily Fromm is a Bay Area artist and muralist known for creating contemporary landscapes characterized by bold, clean lines and flat, limited color palettes which tell the stories of our urb",
+   "url": "https://missionlocal.org/event/moth-belly-gallery-subliminal-sublime-emily-fromm-solo-exhibit/2027-01-09/"
+  },
+  {
+   "id": "ml-897164-2027-01-09",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Pass the Torch",
+   "area": "Dance Mission Theater",
+   "lat": 37.7524015,
+   "lng": -122.4188994,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-09T19:00:00-08:00",
+   "end": "2027-01-09T23:00:00-08:00",
+   "note": "Tickets: https://posh.vip/e/pass-the-torch-the-bay-area-edition PASS THE TORCH: Performance Edition Presented by Drew Classics Music Festival Pass The Torch is back — and this time it’s about more than music. It’s about ",
+   "url": "https://missionlocal.org/event/dance-mission-theater-pass-the-torch/"
   },
   {
    "id": "bird-beckett-books-38881-2027-01-09",
@@ -1521,11 +1139,7 @@
    "tags": [
     "music",
     "songs"
-   ],
-   "also": {
-    "page": "index.html",
-    "id": "ml-897158-2027-01-09"
-   }
+   ]
   },
   {
    "id": "ml-896214-2027-01-09",
@@ -1538,15 +1152,11 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": false,
+   "free": null,
    "start": "2027-01-09T21:00:00-08:00",
    "end": "2027-01-09T23:59:00-08:00",
-   "note": "DJ Lee Burridge headlines a late-night 21+ club set at Public Works, presented with Hacienda, Safra, and Deep Blue.",
-   "url": "https://missionlocal.org/event/public-works-lee-burridge-presented-by-pw-hacienda-safra-deep-blue/",
-   "also": {
-    "page": "index.html",
-    "id": "ml-896214-2027-01-09"
-   }
+   "note": "Saturday, January 9th, 9pm – 3am Full Space / 21+ / Limited Capacity Lee Burridge Presented By Public Works, Hacienda, Safra & Deep Blue Lee Burridge, the man , the myth, the legend , returns to Public Works for an unfor",
+   "url": "https://missionlocal.org/event/public-works-lee-burridge-presented-by-pw-hacienda-safra-deep-blue/"
   },
   {
    "id": "indy-8494-2027-01-09",
@@ -1600,9 +1210,27 @@
    "free": null,
    "start": "2027-01-10T17:00:00-08:00",
    "end": "2027-01-10T19:00:00-08:00",
-   "note": "",
+   "note": "Lynne Maes, rhythm guitar & vocals; Hank Maninger, lead guitar & vocals; Tim Wagar, bass guitar; Paul Revelli drums You’re in for two sets in honky tonk heaven. Mainstays of the Bay Area Americana scene, and the Bird & B",
    "url": "https://birdbeckett.com/event/nashville-honeymoon_2027-01-10/",
    "bookAhead": false
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-lotus-hue-poems-and-guided-journaling-pr-2027-01-10",
+   "name": "Lotus Hue: Poems and Guided Journaling Prompts for Self-Discovery and Embracing Inner Rebellion",
+   "start": "2027-01-10T19:00:00.563000-08:00",
+   "end": "2027-01-10T21:00:00.563000-08:00",
+   "free": null,
+   "note": "At Medicine for Nightmares.",
+   "url": "https://www.medicinefornightmares.com/events/lotus-hue-poems-and-guided-journaling-prompts-for-self-discovery-and-embracing-inner-rebellion"
   },
   {
    "kind": "event",
@@ -1623,10 +1251,27 @@
    "url": "https://wl.seetickets.us/event/nora-brown-with-stephanie-coleman/706553?afflky=TheChapel",
    "tags": [
     "music"
-   ],
+   ]
+  },
+  {
+   "id": "ml-891757-2027-01-11",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Global Innovation in Women’s Health Pitch Showcase 2027",
+   "area": "The Women’s Building",
+   "lat": 37.7614397,
+   "lng": -122.4226557,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-11T13:00:00-08:00",
+   "end": "2027-01-11T20:00:00-08:00",
+   "note": "The event is a dynamic pitch showcase aimed at discovering and supporting groundbreaking solutions that address critical issues in women’s health. By bringing together innovators, researchers, and entrepreneurs from arou",
+   "url": "https://missionlocal.org/event/the-womens-building-global-innovation-in-womens-health-pitch-showcase-2027/",
    "also": {
     "page": "index.html",
-    "id": "ml-897161-2027-01-10"
+    "id": "ml-891757-2027-01-11"
    }
   },
   {
@@ -1678,7 +1323,7 @@
    "free": null,
    "start": "2027-01-11T19:00:00-08:00",
    "end": "2027-01-11T21:30:00-08:00",
-   "note": "A staged work built around a Yiddish lullaby, following a granddaughter's search for a mother and child separated by war.",
+   "note": "A performance of a haunting Yiddish lullaby story about a mother and child divided by war, and a granddaughter's search for its meaning.",
    "url": "https://www.jccsf.org/event/the-lonely-child/"
   },
   {
@@ -1695,7 +1340,7 @@
    "free": true,
    "start": "2027-01-12T13:00:00-08:00",
    "end": "2027-01-12T14:30:00-08:00",
-   "note": "A lecture explaining the end-of-life care options available to Californians and how to die on one's own terms.",
+   "note": "A lecture explaining end-of-life healthcare options and what dying on your own terms means in California.",
    "url": "https://www.jccsf.org/event/understanding-the-range-of-end-of-life-choices-in-california/"
   },
   {
@@ -1768,22 +1413,64 @@
    "url": "https://sfpl.org/events/2027/01/12/performance-page-page"
   },
   {
-   "id": "w-ruth-s-table-on-the-page-2027-01-13",
+   "id": "ml-10042315-2027-01-12",
    "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
+   "source": "Mission Local",
+   "name": "Tuesday Night Lindy Hop, Balboa and Solo Jazz Classes",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": true,
-   "start": "2027-01-13T17:30:00-08:00",
-   "end": "2027-01-13T19:00:00-08:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
+   "free": null,
+   "start": "2027-01-12T19:00:00-08:00",
+   "end": "2027-01-12T22:00:00-08:00",
+   "note": "In January 2027, the Woodchopper’s Ball is offering monthly class series in LINDY HOP, BALBOA, and SOLO JAZZ. All January 2027 monthly class series run on Tuesdays for 4 weeks: January 5, 12, 19, and 26. Check the class ",
+   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-balboa-and-solo-jazz-classes/2027-01-12/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042315-2027-01-12"
+   }
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2027-01-12",
+   "name": "Kinam y Sabiduría Tolteca",
+   "start": "2027-01-12T19:00:00.091000-08:00",
+   "end": "2027-01-12T21:00:00.091000-08:00",
+   "free": null,
+   "note": "KINAM es una práctica de entrenamiento psicofísico basada en la filosofía Tolteca/Anawaka (Mesoamerica antes de la colonización) y en sus antiguas posturas de equilibrio y de poder, creada a partir de diversas técnicas de movimiento funcion",
+   "url": "https://www.medicinefornightmares.com/events/mur5rbgi4887k7afs7k04blyx0f1q5"
+  },
+  {
+   "id": "ml-897315-2027-01-13",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Cambridge x London Life Sciences Showcase",
+   "area": "111 Minna Gallery",
+   "lat": 37.7874657,
+   "lng": -122.3993218,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-13T11:15:00-08:00",
+   "end": "2027-01-13T15:30:00-08:00",
+   "note": "Showcasing Cambridge & London life science, biotech, and techbio ventures, offering investors early insights into emerging innovations. Two cities. One nexus. No equal. We are delighted to announce the second edition of ",
+   "url": "https://missionlocal.org/event/111-minna-gallery-cambridge-x-london-life-sciences-showcase/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-897315-2027-01-13"
+   }
   },
   {
    "id": "sfpl-2027-01-13-performance-san-francisco-symphonys-community-chamber",
@@ -1836,6 +1523,24 @@
    "end": "2027-01-13T19:30:00-08:00",
    "note": "The Korean Independence Movement in San Francisco and Its Legacy (2025) provides a concise overview of Korean political landscape at the turn of the twentieth century, with a focus on early Korean immigrants in the San Francisco Bay Area.",
    "url": "https://sfpl.org/events/2027/01/13/author-sung-sohn"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-drop-in-block-printing-workshop-with-fer-2027-01-13",
+   "name": "Drop In Block Printing Workshop with Fernando Marti",
+   "start": "2027-01-13T18:00:00.702000-08:00",
+   "end": "2027-01-13T21:00:00.702000-08:00",
+   "free": null,
+   "note": "Block printing workshop for community activists. We'll have tools, paper, tinta, and small blocks, and start off with a conversation about printmaking as cultural and political expression.",
+   "url": "https://www.medicinefornightmares.com/events/7ygq6g22k8jsblrnsiysamvmxjmss1"
   },
   {
    "id": "bird-beckett-books-39787-2027-01-13",
@@ -1959,7 +1664,7 @@
    "free": null,
    "start": "2027-01-14T18:00:00-08:00",
    "end": "2027-01-14T20:00:00-08:00",
-   "note": "Opening reception for Going Someplace, Kate Thompson's first solo show of intricate narrative scenes of everyday life.",
+   "note": "Creativity Explored is excited to present Going Someplace, the first solo exhibition of work by artist Kate Thompson. Kate Thompson conveys elaborate narratives and creates intriguing scenes of daily life through her dis",
    "url": "https://missionlocal.org/event/creativity-explored-kate-thompson-going-someplace-opening-reception/",
    "also": {
     "page": "index.html",
@@ -2015,7 +1720,7 @@
    "free": null,
    "start": "2027-01-14T19:30:00-08:00",
    "end": "2027-01-14T21:00:00-08:00",
-   "note": "Malka Spigel and Colin Newman, of Minimal Compact and Wire, perform their long-running project Immersion.",
+   "note": "Immersion are Malka Spigel and Colin Newman, best known for their work with Minimal Compact and Wire. The project emerged in the early 1990s and has always prided itself on a diversity in approach and an ability to be bo",
    "url": "https://missionlocal.org/event/gray-area-grand-theater-rml-presents-immersion-malka-spigel-and-colin-newman/",
    "also": {
     "page": "index.html",
@@ -2036,8 +1741,9 @@
    "free": false,
    "start": "2027-01-14T20:00:00-08:00",
    "end": "2027-01-14T23:00:00-08:00",
-   "note": "All-ages rock bill at Peacock Lounge with Angst Hase Pfeffer Nase, Jenny Graf, Bonus Beast, and Imminent Burial.",
+   "note": "All-ages, $5-$15 notaflof Angst Hase Pfeffer Nase A moustache sufficiently twirled and held in place with tears can serve, the way cats’ whiskers do, as antennae directing vibrations to the philtrum where they resonate u",
    "url": "https://missionlocal.org/event/peacock-lounge-angst-hase-pfeffer-nase-jenny-graf-bonus-beast-imminent-burial/",
+   "price": "$5–15",
    "also": {
     "page": "index.html",
     "id": "ml-895339-2027-01-14"
@@ -2101,12 +1807,30 @@
    "free": null,
    "start": "2027-01-15T18:30:00-08:00",
    "end": "2027-01-15T21:00:00-08:00",
-   "note": "An electronic music program featuring new work by James Scott Chowning and pieces by computer music pioneer John Chowning, with soprano Maureen Chowning.",
+   "note": "An evening of electronic music featuring the debut performance of SIITE, the solo electronic project of James Scott Chowning, alongside works by pioneering computer music composer John M. Chowning, with soprano Maureen C",
    "url": "https://missionlocal.org/event/gray-area-grand-theater-john-m-maureen-and-james-scott-chowning-an-evening-of-electronic-music/",
    "also": {
     "page": "index.html",
     "id": "ml-896184-2027-01-15"
    }
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-envir-2027-01-15",
+   "name": "Other Dimensions in Sound presents Environmental Studies.",
+   "start": "2027-01-15T19:00:00.010000-08:00",
+   "end": "2027-01-15T21:00:00.010000-08:00",
+   "free": null,
+   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
+   "url": "https://www.medicinefornightmares.com/events/x7a6h2khr8j8f6l7fay2a054xu0ooc"
   },
   {
    "id": "bird-beckett-books-38883-2027-01-15",
@@ -2141,7 +1865,7 @@
    "free": false,
    "start": "2027-01-15T20:00:00-08:00",
    "end": "2027-01-15T23:00:00-08:00",
-   "note": "Michiko Ogawa and Madalyn Merkey perform a concert together, with doors at 7:30pm and tickets at $15.",
+   "note": "Michiko Ogawa and Madalyn Merkey perform in this concert; the listing gives no further description. Tickets are $15.",
    "url": "https://www.thelab.org/",
    "bookAhead": false,
    "price": "$15"
@@ -2166,6 +1890,28 @@
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "ml-897324-2027-01-15",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Artifakts x parkbreezy x Late Night Radio presented by PW & Bicycle Day",
+   "area": "Public Works",
+   "lat": 37.7689012,
+   "lng": -122.4193734,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-01-15T21:00:00-08:00",
+   "end": "2027-01-15T23:59:00-08:00",
+   "note": "Friday, January 15th, 9:00pm – 3am Full Space / 21+ / Limited Capacity Want free entry? Check out the PW Union where members get event access, drinks, skip the line, and more starting at just $12/month or $10 with an ann",
+   "url": "https://missionlocal.org/event/public-works-artifakts-x-parkbreezy-x-late-night-radio-presented-by-pw-bicycle-day/",
+   "price": "$10–12",
+   "also": {
+    "page": "index.html",
+    "id": "ml-897324-2027-01-15"
+   }
   },
   {
    "id": "indy-8448-2027-01-15",
@@ -2244,6 +1990,24 @@
    "end": "2027-01-16T13:00:00-08:00",
    "note": "We'll be pausing Jodorowsky’s surrealist film, The Holy Mountain , to draw striking frames. Prepare to draw odd images and surprising colors. Basic materials (pencils, paper, erasers) will be provided. You may bring your own materials, but please no fume-creating paint or paint pens.",
    "url": "https://sfpl.org/events/2027/01/16/activity-drawing-film-holy-mountain"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-sf-bay-area-tatreez-circle-2027-01-16",
+   "name": "SF BAY AREA TATREEZ CIRCLE",
+   "start": "2027-01-16T13:00:00.811000-08:00",
+   "end": "2027-01-16T15:00:00.811000-08:00",
+   "free": null,
+   "note": "Join us for an afternoon of tatreez, Palestinian embroidery, as we come together in community to stitch. A tatreez circle is a gathering of tatreez artists who stitch together while sharing stories and learning from each other.",
+   "url": "https://www.medicinefornightmares.com/events/uyiqxrmizmnlmi3m8eu19nufac2irz"
   },
   {
    "id": "sfpl-2027-01-16-author-portia-elan-conversation-julia-vee",
@@ -2349,10 +2113,10 @@
    "bookAhead": true,
    "id": "vp-the-chapel-book-of-love-40th-anniversary-tour-2027-01-16",
    "name": "Book of Love: 40th Anniversary Tour",
-   "start": "2027-01-16T20:00:00-08:00",
+   "start": "2027-01-16T20:30:00-08:00",
    "end": null,
    "free": false,
-   "note": "New Wave at The Chapel. With DJ Omar Perez (Popscene). Doors at 7:00PM / Show at 8:00PM. All Ages.",
+   "note": "New Wave at The Chapel. With DJ Omar Perez (Popscene). Doors at 7:30PM / Show at 8:30PM. All Ages.",
    "url": "https://wl.seetickets.us/event/book-of-love-40th-anniversary-tour/691276?afflky=TheChapel",
    "tags": [
     "music"
@@ -2415,7 +2179,7 @@
    "free": null,
    "start": "2027-01-17T11:00:00-08:00",
    "end": "2027-01-17T12:30:00-08:00",
-   "note": "Panelists discuss how museums, curators, and studios can build successful partnerships with artists with developmental disabilities.",
+   "note": "Join us in the Creativity Explored studio for a discussion exploring what makes partnerships successful between museums, curators, artists with developmental disabilities, and their studios. Panelists will reflect on pas",
    "url": "https://missionlocal.org/event/creativity-explored-groundwork-panel-building-partnerships-between-museums-curators-artists-with-disabilities/",
    "also": {
     "page": "index.html",
@@ -2532,7 +2296,7 @@
    "free": null,
    "start": "2027-01-18T19:00:00-08:00",
    "end": "2027-01-18T21:00:00-08:00",
-   "note": "Word for Word and Z Space stage Nancy Shelby's play Wide Open to the Night, about a family shaken by loss, under the stars.",
+   "note": "Word for Word and Z Space present Wide Open to the Night by Nancy Shelby Directed by Joel Muillennix Monday, January 18, 7pm Z Below The front door is wide open to the night, the stars and constellations. Luke is gone. V",
    "url": "https://missionlocal.org/event/z-space-word-for-word-and-z-space-present-wide-open-to-the-night/",
    "also": {
     "page": "index.html",
@@ -2623,12 +2387,51 @@
    "free": null,
    "start": "2027-01-19T18:00:00-08:00",
    "end": "2027-01-19T21:00:00-08:00",
-   "note": "Opening reception for an immersive bioart show with living slime mold sculptures retelling ancient Chinese lore by Stephanie Zhang and Andrew Thomas Huang.",
+   "note": "Living slime mold sculptures and a three-channel interactive experience retell ancient Chinese lore in this immersive bioart installation by Andrew Thomas Huang and Stephanie Zhang. Gray Area presents A Bestiary of Vanis",
    "url": "https://missionlocal.org/event/gray-area-grand-theater-stephanie-zhang-andrew-thomas-huang-a-bestiary-of-vanishings-opening-reception/",
    "also": {
     "page": "index.html",
     "id": "ml-896187-2027-01-19"
    }
+  },
+  {
+   "id": "ml-10042316-2027-01-19",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Tuesday Night Lindy Hop, Balboa and Solo Jazz Classes",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-19T19:00:00-08:00",
+   "end": "2027-01-19T22:00:00-08:00",
+   "note": "In January 2027, the Woodchopper’s Ball is offering monthly class series in LINDY HOP, BALBOA, and SOLO JAZZ. All January 2027 monthly class series run on Tuesdays for 4 weeks: January 5, 12, 19, and 26. Check the class ",
+   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-balboa-and-solo-jazz-classes/2027-01-19/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042316-2027-01-19"
+   }
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-kinam-y-sabidur-a-tolteca-2027-01-19",
+   "name": "Kinam y Sabiduría Tolteca",
+   "start": "2027-01-19T19:00:00.324000-08:00",
+   "end": "2027-01-19T21:00:00.324000-08:00",
+   "free": null,
+   "note": "KINAM es una práctica de entrenamiento psicofísico basada en la filosofía Tolteca/Anawaka (Mesoamerica antes de la colonización) y en sus antiguas posturas de equilibrio y de poder, creada a partir de diversas técnicas de movimiento funcion",
+   "url": "https://www.medicinefornightmares.com/events/6nf3g2a8ed99x6knw2br92z8xp988r"
   },
   {
    "id": "jccsf-111321-2027-01-19",
@@ -2644,7 +2447,7 @@
    "free": true,
    "start": "2027-01-19T19:30:00-08:00",
    "end": "2027-01-19T21:00:00-08:00",
-   "note": "Poet and critic Alicia Ostriker reads from and discusses her new collection on poetry, midrash, and tradition.",
+   "note": "Poet and critic Alicia Ostriker discusses her new collection on poetry, midrash, and the power of tradition.",
    "url": "https://www.jccsf.org/event/alicia-ostriker-turn-it-turn-it/"
   },
   {
@@ -2669,6 +2472,29 @@
    ]
   },
   {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-true-widow-2027-01-19",
+   "name": "True Widow",
+   "start": "2027-01-19T20:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Alternative at Great American Music Hall. Doors at 7:00PM / Show at 8:00PM. $23.50-$29.50.",
+   "url": "https://wl.seetickets.us/event/true-widow/707017?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music",
+    "songs"
+   ],
+   "price": "$24–30"
+  },
+  {
    "id": "jccsf-111171-2027-01-20",
    "kind": "event",
    "source": "JCCSF Arts & Ideas",
@@ -2682,7 +2508,7 @@
    "free": true,
    "start": "2027-01-20T13:00:00-08:00",
    "end": "2027-01-20T14:30:00-08:00",
-   "note": "A film screening and discussion of French Jewish directors' noir crime dramas and their documentation of Nazi occupation.",
+   "note": "A screening and discussion of film noir crime dramas by French Jewish directors who documented the Nazi occupation.",
    "url": "https://www.jccsf.org/event/french-jewish-directors-film-noir-the-nazi-occupation/"
   },
   {
@@ -2755,6 +2581,24 @@
    "bookAhead": false
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-zapatista-communiqu-reading-circles-part-2027-01-20",
+   "name": "Zapatista Communiqué Reading Circles: Part 2",
+   "start": "2027-01-20T19:00:00.354000-08:00",
+   "end": "2027-01-20T21:00:00.354000-08:00",
+   "free": null,
+   "note": "Enero Zapatista Bay Area is hosting an event at our galeria as part of their month-long series of events in the month of January that commemorates the January 1st 1994 Zapatista uprising in the struggle for Indigenous autonomous life, land,",
+   "url": "https://www.medicinefornightmares.com/events/zapatista-communiqu-reading-circles-part-2"
+  },
+  {
    "id": "indy-8637-2027-01-20",
    "kind": "event",
    "source": "The Independent",
@@ -2791,6 +2635,27 @@
    "end": "2027-01-21T17:45:00-08:00",
    "note": "Alumni from Houston's storied Kashmere High School Stage Band return home after thirty-five years, to play a tribute concert for their beloved band leader, who turned the struggling jazz band into a 1970's world-class funk powerhouse.",
    "url": "https://sfpl.org/events/2027/01/21/film-thunder-soul"
+  },
+  {
+   "id": "ml-897319-2027-01-21",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Friends & Family | Opening Night",
+   "area": "111 Minna Gallery",
+   "lat": 37.7874657,
+   "lng": -122.3993218,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-21T17:00:00-08:00",
+   "end": "2027-01-21T23:30:00-08:00",
+   "note": "",
+   "url": "https://missionlocal.org/event/111-minna-gallery-friends-family-opening-night/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-897319-2027-01-21"
+   }
   },
   {
    "id": "cal-23746e4d-9f3c-4d87-a974-19ffe0ea418e",
@@ -2846,6 +2711,46 @@
    "url": "https://www.commonwealthclub.org/events/2027-01-21/where-you-find-me-film-screening-and-qa"
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-speaking-axolotl-2027-01-21",
+   "name": "Speaking Axolotl",
+   "start": "2027-01-21T19:00:00.583000-08:00",
+   "end": "2027-01-21T21:00:00.583000-08:00",
+   "free": null,
+   "note": "TONIGHT come hear decolonized verses, spanglish poesia, Latine spokenword, Pocho poemas and neighborhood chisme at Speaking Axolotl, the Bay Area’s long running monthly Latine Reading series. 10 slot open mic goes up a las 6:50PM.",
+   "url": "https://www.medicinefornightmares.com/events/kb95t7dadw9wp9gaf9xrz79ax7gecg"
+  },
+  {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-jenny-yang-good-egg-2027-01-21",
+   "name": "Jenny Yang: GOOD EGG",
+   "start": "2027-01-21T19:30:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Stand-Up at Great American Music Hall. Doors at 6:30PM / Show at 7:30PM. $35.00.",
+   "url": "https://wl.seetickets.us/event/jenny-yang-good-egg/712018?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music"
+   ],
+   "price": "$35"
+  },
+  {
    "id": "bird-beckett-books-38890-2027-01-21",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -2898,12 +2803,52 @@
    "free": null,
    "start": "2027-01-22T18:00:00-08:00",
    "end": "2027-01-22T21:00:00-08:00",
-   "note": "Opening reception for In the Shadows of the West, a curated exhibition on the histories and traditions behind the American West.",
+   "note": "Celebrate the opening of In the Shadows of the West, an exhibition exploring the stories, histories, and cultural traditions that shape our understanding of the American West. Curated by Charles H. Lee, In the Shadows of",
    "url": "https://missionlocal.org/event/somarts-cultural-center-in-the-shadows-of-the-west-opening-reception/",
    "also": {
     "page": "index.html",
     "id": "ml-895356-2027-01-22"
    }
+  },
+  {
+   "kind": "event",
+   "source": "Great American Music Hall",
+   "area": "Great American Music Hall, 859 O'Farrell St",
+   "lat": 37.7848,
+   "lng": -122.4189,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-great-american-music-early-show-ask-a-fuckboy-2027-01-22",
+   "name": "EARLY SHOW - Ask A Fuckboy",
+   "start": "2027-01-22T19:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Performing Arts General at Great American Music Hall. Doors at 6:00PM / Show at 7:00PM. $35.00.",
+   "url": "https://wl.seetickets.us/event/early-show-ask-a-fuckboy/710921?afflky=GreatAmericanMusicHall",
+   "tags": [
+    "music"
+   ],
+   "price": "$35"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-boyce-2027-01-22",
+   "name": "Other Dimensions in Sound presents Boyce/Huegel/James/O’Mahoney",
+   "start": "2027-01-22T19:00:00.888000-08:00",
+   "end": "2027-01-22T21:00:00.888000-08:00",
+   "free": null,
+   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
+   "url": "https://www.medicinefornightmares.com/events/sc8zaw4hezxknx97gfega6m98h8t6a"
   },
   {
    "id": "bird-beckett-books-40165-2027-01-22",
@@ -2923,6 +2868,28 @@
    "url": "https://birdbeckett.com/event/red-rabbit-trio/",
    "bookAhead": false,
    "price": "$20"
+  },
+  {
+   "kind": "event",
+   "source": "The Chapel",
+   "area": "The Chapel, 777 Valencia St",
+   "lat": 37.7604,
+   "lng": -122.4213,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-the-chapel-fruition-2027-01-22",
+   "name": "Fruition",
+   "start": "2027-01-22T21:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Americana at The Chapel. With Rainbow Girls. Doors at 8:00PM / Show at 9:00PM. All Ages.",
+   "url": "https://wl.seetickets.us/event/fruition/703540?afflky=TheChapel",
+   "tags": [
+    "music",
+    "songs"
+   ]
   },
   {
    "id": "indy-8533-2027-01-22",
@@ -2963,6 +2930,24 @@
    "url": "https://sfpl.org/events/2027/01/23/presentation-photograph-history-care-and-conservation"
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-molcajete-poets-reading-and-open-mic-2027-01-23",
+   "name": "Molcajete Poets reading and open mic",
+   "start": "2027-01-23T19:00:00.190000-08:00",
+   "end": "2027-01-23T21:00:00.190000-08:00",
+   "free": null,
+   "note": "The Molcajete Poets Collective invites you to our next open mic! Molcajete Poets is a poetry collective rooted in community, creativity, and care.",
+   "url": "https://www.medicinefornightmares.com/events/o4tl1pbg5aav52wuu7ur3i5z10jjth"
+  },
+  {
    "id": "rpah-18565-2027-01-23",
    "kind": "event",
    "source": "Red Poppy Art House",
@@ -2995,12 +2980,34 @@
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": null,
+   "free": false,
    "start": "2027-01-23T19:30:00-08:00",
    "end": "2027-01-23T21:30:00-08:00",
    "note": "Benny Amón is a prominent and passionate classic jazz and New Orleans drummer and bandleader. Benny lived full time in New Orleans from 2011-2021. In New Orleans, Benny performed regularly at Preservation Hall, Snug Harb",
    "url": "https://birdbeckett.com/event/benny-amon_2027-01-23/",
-   "bookAhead": false
+   "bookAhead": false,
+   "price": "$25"
+  },
+  {
+   "kind": "event",
+   "source": "The Chapel",
+   "area": "The Chapel, 777 Valencia St",
+   "lat": 37.7604,
+   "lng": -122.4213,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": true,
+   "id": "vp-the-chapel-pete-floyd-2027-01-23",
+   "name": "Pete Floyd",
+   "start": "2027-01-23T21:00:00-08:00",
+   "end": null,
+   "free": false,
+   "note": "Tribute Act at The Chapel. With Premier 8-Piece Pink Floyd Tribute. Doors at 8:00PM / Show at 9:00PM. All Ages.",
+   "url": "https://wl.seetickets.us/event/pete-floyd/698706?afflky=TheChapel",
+   "tags": [
+    "music"
+   ]
   },
   {
    "id": "indy-8535-2027-01-23",
@@ -3149,8 +3156,29 @@
    "free": true,
    "start": "2027-01-26T19:00:00-08:00",
    "end": "2027-01-26T20:30:00-08:00",
-   "note": "Holocaust survivor Marion Ein Lewin and writer Nadine Epstein discuss her family's journey from Bergen-Belsen to America.",
+   "note": "Holocaust survivor Marion Ein Lewin, one of few surviving twins, recounts her journey from Bergen-Belsen to America with Nadine Epstein.",
    "url": "https://www.jccsf.org/event/marion-ein-lewin-nadine-epstein-inseparable-a-story-of-survival/"
+  },
+  {
+   "id": "ml-10042317-2027-01-26",
+   "kind": "event",
+   "source": "Mission Local",
+   "name": "Tuesday Night Lindy Hop, Balboa and Solo Jazz Classes",
+   "area": "Verdi Club",
+   "lat": 37.7634058,
+   "lng": -122.4079386,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-01-26T19:00:00-08:00",
+   "end": "2027-01-26T22:00:00-08:00",
+   "note": "In January 2027, the Woodchopper’s Ball is offering monthly class series in LINDY HOP, BALBOA, and SOLO JAZZ. All January 2027 monthly class series run on Tuesdays for 4 weeks: January 5, 12, 19, and 26. Check the class ",
+   "url": "https://missionlocal.org/event/verdi-club-tuesday-night-lindy-hop-balboa-and-solo-jazz-classes/2027-01-26/",
+   "also": {
+    "page": "index.html",
+    "id": "ml-10042317-2027-01-26"
+   }
   },
   {
    "id": "sfpl-2027-01-27-film-pasang-shadow-everest-discussion-director-nancy-svendsen",
@@ -3170,24 +3198,6 @@
    "url": "https://sfpl.org/events/2027/01/27/film-pasang-shadow-everest-discussion-director-nancy-svendsen"
   },
   {
-   "id": "w-ruth-s-table-on-the-page-2027-01-27",
-   "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-01-27T17:30:00-08:00",
-   "end": "2027-01-27T19:00:00-08:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
-  },
-  {
    "id": "cal-5a8293e5-fc02-46ef-b21d-00636d8dab5a",
    "kind": "event",
    "source": "SPUR",
@@ -3204,6 +3214,24 @@
    "end": "2027-01-27T18:45:00-08:00",
    "note": "SF Politics 101, presented by Joel Engardio, is an entertaining look at how local politics work and the history that shaped San Francisco — brought to life with visuals and narrative storytelling. It’s designed for both newcomers and longtime residents who wan",
    "url": "https://www.spur.org/events/2027-01-27/sf-politics-101-joel-engardio-january-edition"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-bay-raagis-in-the-city-2027-01-27",
+   "name": "Bay Raagis in the City",
+   "start": "2027-01-27T19:00:00.523000-08:00",
+   "end": "2027-01-27T21:00:00.523000-08:00",
+   "free": null,
+   "note": "At Medicine for Nightmares.",
+   "url": "https://www.medicinefornightmares.com/events/bay-raagis-in-the-city"
   },
   {
    "id": "indy-8519-2027-01-27",
@@ -3259,6 +3287,24 @@
    "end": "2027-01-28T19:30:00-08:00",
    "note": "With gorgeous and vibrant Pixar animation and emotionally intense jazz, Joe's passion for music taps into the mortality and meaning of life on Earth. The film's got soul. Director: Docter, Pete Star voices: Jamie Foxx, Tina Fey, Graham Norton PG, 100 mins., 2021. Closed captions (CC) in English.",
    "url": "https://sfpl.org/events/2027/01/28/film-soul"
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-on-darkness-and-dance-floors-with-author-2027-01-28",
+   "name": "On darkness and dance floors with author Julie Calderon and filmaker H.P. Mendoza",
+   "start": "2027-01-28T19:00:00.594000-08:00",
+   "end": "2027-01-28T21:00:00.594000-08:00",
+   "free": null,
+   "note": "Tonight join a conversation between debut author Julie Calderón and award-winning filmmaker H.P. Mendoza as they discuss her novella Song of Songs and the 1990s underground house music scene that inspired its setting and characters.",
+   "url": "https://www.medicinefornightmares.com/events/on-darkness-and-dance-floors-with-author-julie-calderon"
   },
   {
    "id": "bird-beckett-books-39930-2027-01-28",
@@ -3319,6 +3365,24 @@
    "bookAhead": false
   },
   {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-other-dimensions-in-sound-presents-the-h-2027-01-29",
+   "name": "Other Dimensions in Sound presents the Harold Carr Group.",
+   "start": "2027-01-29T19:00:00.316000-08:00",
+   "end": "2027-01-29T21:00:00.316000-08:00",
+   "free": null,
+   "note": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce. Each week David will be inviting different musical guests to join him in our galeria for a night of musical m",
+   "url": "https://www.medicinefornightmares.com/events/txrkm7r9kg96pscwby53m29sxx7yjd"
+  },
+  {
    "id": "bird-beckett-books-39646-2027-01-29",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -3359,6 +3423,23 @@
    ]
   },
   {
+   "id": "sfpl-2027-01-30-performance-ensemble-humanite",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Performance: Ensemble Humanité",
+   "area": "Main Library",
+   "lat": 37.779,
+   "lng": -122.4157,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-30T13:00:00-08:00",
+   "end": "2027-01-30T14:00:00-08:00",
+   "note": "Enjoy an hour of music from classical duo Ensemble Humanité, a collaboration between Ayaka Isono, a blind pianist, and Maki Ishii, a sighted violinist. Ayaka Isono will briefly discuss the use of Braille musical notation.",
+   "url": "https://sfpl.org/events/2027/01/30/performance-ensemble-humanite"
+  },
+  {
    "id": "bird-beckett-books-38892-2027-01-30",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -3396,6 +3477,40 @@
    "bookAhead": false
   },
   {
+   "id": "sfpl-2027-01-31-performance-black-wine-witchs-journey-through-wine-countries-storytelling",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Performance: A Black Wine Witch's Journey through Wine Countries & Storytelling",
+   "area": "Western Addition Branch Library",
+   "lat": 37.7834,
+   "lng": -122.4373,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-31T14:00:00-08:00",
+   "end": "2027-01-31T15:00:00-08:00",
+   "note": "Explore the personal journey of winemaker Justin Trabue of Ward Four Wines through storytelling and wine tasting. Learn how Justin started a fully grant-funded winery and discover how she pairs her wines with movies, television and music. Space limited.",
+   "url": "https://sfpl.org/events/2027/01/31/performance-black-wine-witchs-journey-through-wine-countries-storytelling"
+  },
+  {
+   "id": "sfpl-2027-01-31-performance-cuba-groove-music-stories-and-rhythm-maikel-garcia",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Performance: Cuba in the Groove — Music, Stories and Rhythm with Maikel Garcia",
+   "area": "Main Library",
+   "lat": 37.779,
+   "lng": -122.4157,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-01-31T14:00:00-08:00",
+   "end": "2027-01-31T15:00:00-08:00",
+   "note": "Experience live music and stories with Cuban composer and saxophonist Maikel Garcia as he shares his life journey from Cuba to California. Rooted in Afro-Cuban rhythm, his sound blends Latin, funk and Afro-Cuban influences.",
+   "url": "https://sfpl.org/events/2027/01/31/performance-cuba-groove-music-stories-and-rhythm-maikel-garcia"
+  },
+  {
    "id": "bird-beckett-books-39468-2027-01-31",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -3412,6 +3527,24 @@
    "note": "The Vince Lateano Trio hosts an open jam session on the last Sunday of every month, welcoming local jazz giants, stalwarts, new comers, and those just passing through. Ben Stolorow, piano; Peter Barshay, bass; Vince Late",
    "url": "https://birdbeckett.com/event/jam-session_2027-01-31/",
    "bookAhead": false
+  },
+  {
+   "kind": "event",
+   "source": "Medicine for Nightmares",
+   "area": "Medicine for Nightmares, 3036 24th St",
+   "lat": 37.7527,
+   "lng": -122.4123,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "bookAhead": false,
+   "id": "vp-medicine-for-nightma-ali-dadgar-art-talk-2027-01-31",
+   "name": "Ali Dadgar Art Talk",
+   "start": "2027-01-31T17:00:00.936000-08:00",
+   "end": "2027-01-31T19:00:00.936000-08:00",
+   "free": null,
+   "note": "Join us this afternoon for a talk with Iranian artists Ali Dadgar, whose solo show “Precious Mundane” is curently on view in our galeria. At the heart of this exhibition is an investigation into the relationship between material vulnerabili",
+   "url": "https://www.medicinefornightmares.com/events/ali-dadger-art-talk-1"
   },
   {
    "id": "indy-8498-2027-01-31",
@@ -3448,8 +3581,25 @@
    "free": true,
    "start": "2027-02-01T19:00:00-08:00",
    "end": "2027-02-01T20:30:00-08:00",
-   "note": "Former U.S. diplomat Daniel Grossman shares stories of KGB surveillance, Putin encounters, and the fight for Soviet Jews' freedom.",
+   "note": "Former U.S. diplomat Daniel Grossman shares stories of KGB surveillance, meetings with Putin, and the fight for Soviet Jews' freedom.",
    "url": "https://www.jccsf.org/event/daniel-grossman-spies-lies-diplomacy/"
+  },
+  {
+   "id": "sfpl-2027-02-02-film-dial-m-murder-screening-and-discussion",
+   "kind": "event",
+   "source": "sfpl",
+   "name": "Film: Dial M for Murder, Screening and Discussion",
+   "area": "North Beach Branch Library",
+   "lat": 37.803,
+   "lng": -122.414,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-02-02T17:00:00-08:00",
+   "end": "2027-02-02T19:30:00-08:00",
+   "note": "Watch the weekly cinema screening of Dial M for Murder , followed by a discussion with local photographer and film enthusiast, Tommy Milutin. Ex–tennis pro Tony Wendice plots the perfect murder to claim his wealthy wife Margot’s inheritance, blackmailing an old associate to carry it out.",
+   "url": "https://sfpl.org/events/2027/02/02/film-dial-m-murder-screening-and-discussion"
   },
   {
    "id": "bird-beckett-books-40129-2027-02-02",
@@ -3483,7 +3633,7 @@
    "free": true,
    "start": "2027-02-03T13:00:00-08:00",
    "end": "2027-02-03T14:30:00-08:00",
-   "note": "A history talk on the Forbidden City and other Chinese American nightclubs and stars in San Francisco from 1938 to 1970.",
+   "note": "A talk on San Francisco's Chinese American nightclubs from 1938 to 1970, including the Forbidden City and its stars.",
    "url": "https://www.jccsf.org/event/san-franciscos-chinese-american-nightclubs-1938-70/"
   },
   {
@@ -3518,14 +3668,14 @@
    "free": true,
    "start": "2027-02-03T19:00:00-08:00",
    "end": "2027-02-03T21:00:00-08:00",
-   "note": "UCLA professor Dov Waxman examines when criticism of Israel crosses into antisemitism, in a lecture on a divisive issue.",
+   "note": "UCLA professor Dov Waxman examines where criticism of Israel crosses into antisemitism.",
    "url": "https://www.jccsf.org/event/dov-waxman-the-question-of-antisemitism-a-guide-for-a-world-divided-by-israel-palestine/"
   },
   {
-   "id": "w-the-marsh-rising-kate-robards-worth-2027-02-03",
+   "id": "w-the-marsh-kate-robards-worth-2027-02-03",
    "kind": "event",
    "source": "The Marsh",
-   "name": "Rising – Kate Robards: WORTH",
+   "name": "Kate Robards' WORTH",
    "area": "The Marsh, 1062 Valencia St",
    "lat": 37.7558,
    "lng": -122.4213,
@@ -3535,7 +3685,7 @@
    "free": null,
    "start": "2027-02-03T19:30:00-08:00",
    "end": null,
-   "note": "Kate Robards' written and directed show WORTH, presented by The Marsh Rising at the San Francisco Mainstage.",
+   "note": "Kate Robards presents her written and directed solo show WORTH as part of The Marsh Rising, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -3677,6 +3827,25 @@
    "price": "$25"
   },
   {
+   "id": "w-the-lab-dance-elixir-happy-days-finale-2027-02-06",
+   "kind": "event",
+   "source": "The Lab",
+   "name": "Dance Elixir: Happy Days Finale",
+   "area": "The Lab, 2948 16th St",
+   "lat": 37.7653,
+   "lng": -122.4184,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-02-06T20:00:00-08:00",
+   "end": "2027-02-06T22:00:00-08:00",
+   "note": "The finale of the Dance Elixir: Happy Days dance performance; the listing gives no further description. Tickets are $15.",
+   "url": "https://www.thelab.org/",
+   "bookAhead": false,
+   "price": "$15"
+  },
+  {
    "id": "indy-8432-2027-02-06",
    "kind": "event",
    "source": "The Independent",
@@ -3729,7 +3898,7 @@
    "free": true,
    "start": "2027-02-08T13:00:00-08:00",
    "end": "2027-02-08T14:00:00-08:00",
-   "note": "San Francisco Opera's Kip Cranna explores Western operas with Chinese themes and the composers who wrote them.",
+   "note": "San Francisco Opera's Kip Cranna explores Western operas with Chinese themes and their depiction of Chinese culture.",
    "url": "https://www.jccsf.org/event/opera-goes-to-china-chinese-culture-on-the-grand-stage/"
   },
   {
@@ -3772,10 +3941,10 @@
    ]
   },
   {
-   "id": "w-the-marsh-rising-robyn-deguzman-enough-2027-02-09",
+   "id": "w-the-marsh-robyn-deguzman-s-enough-2027-02-09",
    "kind": "event",
    "source": "The Marsh",
-   "name": "Rising – Robyn DeGuzman: Enough",
+   "name": "Robyn DeGuzman's Enough",
    "area": "The Marsh, 1062 Valencia St",
    "lat": 37.7558,
    "lng": -122.4213,
@@ -3785,7 +3954,7 @@
    "free": null,
    "start": "2027-02-09T19:30:00-08:00",
    "end": null,
-   "note": "Robyn DeGuzman written and performed show Enough, presented by The Marsh Rising at the Berkeley Mainstage.",
+   "note": "Robyn DeGuzman written and performed show Enough, presented by The Marsh Rising on the Berkeley Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -3811,24 +3980,6 @@
    ]
   },
   {
-   "id": "w-ruth-s-table-on-the-page-2027-02-10",
-   "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-02-10T17:30:00-08:00",
-   "end": "2027-02-10T19:00:00-08:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
-  },
-  {
    "id": "indy-8557-2027-02-10",
    "kind": "event",
    "source": "The Independent",
@@ -3850,10 +4001,10 @@
    ]
   },
   {
-   "id": "w-the-marsh-noemi-zeigler-s-the-madeline-minx-cabaret-still-no-2027-02-11",
+   "id": "w-the-marsh-the-madeline-minx-cabaret-still-not-domesticated-2027-02-11",
    "kind": "event",
    "source": "The Marsh",
-   "name": "Noemi Zeigler's The Madeline Minx Cabaret: Still Not Domesticated",
+   "name": "The Madeline Minx Cabaret: Still Not Domesticated",
    "area": "The Marsh, 1062 Valencia St",
    "lat": 37.7558,
    "lng": -122.4213,
@@ -3863,7 +4014,7 @@
    "free": null,
    "start": "2027-02-11T19:00:00-08:00",
    "end": null,
-   "note": "Noemi Zeigler's cabaret show performed at The Marsh Berkeley Theater.",
+   "note": "Noemi Zeigler performs her cabaret as The Madeline Minx at The Marsh Berkeley Theater. The listing's later dates are truncated.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -4022,7 +4173,7 @@
    "free": true,
    "start": "2027-02-16T13:00:00-08:00",
    "end": "2027-02-16T14:00:00-08:00",
-   "note": "Discover music by talented émigré composers who fled the Third Reich for Hollywood and changed movie music as we know it.",
+   "note": "A live performance of film music by émigré composers who fled the Third Reich and reshaped Hollywood's movie scores.",
    "url": "https://www.jccsf.org/event/emigres-exiles-in-hollywood/"
   },
   {
@@ -4160,7 +4311,7 @@
    "free": null,
    "start": "2027-02-20T17:00:00-08:00",
    "end": null,
-   "note": "Sara Felder's written play about money, performed on the San Francisco Mainstage during its Feb-Mar run.",
+   "note": "Sara Felder's written and performed play about money, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -4257,7 +4408,7 @@
    "free": true,
    "start": "2027-02-23T13:00:00-08:00",
    "end": "2027-02-23T14:00:00-08:00",
-   "note": "Explore practical ways to stay healthy, live independently, make confident choices and plan for your future care.",
+   "note": "A talk on staying healthy and independent, making confident choices, and planning for future care as you age.",
    "url": "https://www.jccsf.org/event/living-longer-staying-independent-planning-your-future/"
   },
   {
@@ -4282,41 +4433,6 @@
    ]
   },
   {
-   "id": "jccsf-111375-2027-02-24",
-   "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Needle Arts Drop-in Group: Express Yourself",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-02-24T12:30:00-08:00",
-   "end": "2027-02-24T14:30:00-08:00",
-   "note": "Want to get back to those needle arts projects you started or begin something new? Enjoy being with others while creating? Here’s the opportunity!",
-   "url": "https://www.jccsf.org/event/needle-arts-drop-in-group-express-yourself/2027-02-24/"
-  },
-  {
-   "id": "w-ruth-s-table-on-the-page-2027-02-24",
-   "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-02-24T17:30:00-08:00",
-   "end": "2027-02-24T19:00:00-08:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
-  },
-  {
    "id": "indy-2643-2027-02-24",
    "kind": "event",
    "source": "The Independent",
@@ -4336,6 +4452,24 @@
    "tags": [
     "music"
    ]
+  },
+  {
+   "id": "bird-beckett-books-40275-2027-02-25",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Laurie Scolari: Free Inside at Work: Reclaiming Joy at Work",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-02-25T19:00:00-08:00",
+   "end": "2027-02-25T20:30:00-08:00",
+   "note": "You left work hours ago. So why is your chest still tight? You’re replaying a conversation that’s already over. Solving problems in the shower. Lying in bed with your brain still clocked in. The workday ended—but no one ",
+   "url": "https://birdbeckett.com/event/laurie-scolari-free-inside-at-work-reclaiming-joy-at-work/",
+   "bookAhead": false
   },
   {
    "id": "indy-8555-2027-02-25",
@@ -4433,7 +4567,7 @@
    "free": null,
    "start": "2027-02-27T17:00:00-08:00",
    "end": null,
-   "note": "Sara Felder's written play about money, performed on the San Francisco Mainstage during its Feb-Mar run.",
+   "note": "Sara Felder's written and performed play about money, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -4515,6 +4649,23 @@
    "bookAhead": false
   },
   {
+   "id": "jccsf-112166-2027-02-28",
+   "kind": "event",
+   "source": "JCCSF Arts & Ideas",
+   "name": "Rachel Goldberg-Polin – When We See You Again",
+   "area": "JCCSF",
+   "lat": 37.787,
+   "lng": -122.4466,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": true,
+   "start": "2027-02-28T17:00:00-08:00",
+   "end": "2027-02-28T18:30:00-08:00",
+   "note": "Author Rachel Goldberg-Polin discusses her memoir about her son Hersh and her advocacy after his capture in Gaza.",
+   "url": "https://www.jccsf.org/event/rachel-goldberg-polin-when-we-see-you-again/"
+  },
+  {
    "id": "bird-beckett-books-40055-2027-02-28",
    "kind": "event",
    "source": "Bird & Beckett Books",
@@ -4532,23 +4683,6 @@
    "url": "https://birdbeckett.com/event/idris-ackamoor-the-pyramids/",
    "bookAhead": false,
    "price": "$30"
-  },
-  {
-   "id": "jccsf-111960-2027-03-01",
-   "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Mahjong – Social Play",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-01T18:00:00-08:00",
-   "end": "2027-03-01T21:00:00-08:00",
-   "note": "Whether you know the basics or have played for years, pull up a chair and join the fun!",
-   "url": "https://www.jccsf.org/event/mahjong-social-play-3/"
   },
   {
    "id": "indy-8428-2027-03-01",
@@ -4707,7 +4841,7 @@
    "free": null,
    "start": "2027-03-06T17:00:00-08:00",
    "end": null,
-   "note": "Sara Felder's written play about money, performed on the San Francisco Mainstage during its Feb-Mar run.",
+   "note": "Sara Felder's written and performed play about money, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -4790,10 +4924,10 @@
    "bookAhead": false
   },
   {
-   "id": "indy-2696-2027-03-09",
+   "id": "indy-8553-2027-03-09",
    "kind": "event",
    "source": "The Independent",
-   "name": "strongboi - MOVED TO CASTRO THEATRE",
+   "name": "Temper City",
    "area": "The Independent, 628 Divisadero St",
    "lat": 37.7755,
    "lng": -122.4378,
@@ -4804,46 +4938,11 @@
    "start": "2027-03-09T20:00:00-08:00",
    "end": null,
    "bookAhead": true,
-   "note": "Live at The Independent (the fall tour - MOVED TO CASTRO THEATRE). Doors 7:30 PM, show 8:00 PM.",
-   "url": "https://www.theindependentsf.com/tm-event/strongboi/",
+   "note": "Live at The Independent (Live 105 Presents - Self Aware Tour). Doors 7:30 PM, show 8:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/temper-city/",
    "tags": [
     "music"
    ]
-  },
-  {
-   "id": "jccsf-111376-2027-03-10",
-   "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Needle Arts Drop-in Group: Express Yourself",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-10T12:30:00-08:00",
-   "end": "2027-03-10T14:30:00-08:00",
-   "note": "Want to get back to those needle arts projects you started or begin something new? Enjoy being with others while creating? Here’s the opportunity!",
-   "url": "https://www.jccsf.org/event/needle-arts-drop-in-group-express-yourself/2027-03-10/"
-  },
-  {
-   "id": "w-ruth-s-table-on-the-page-2027-03-10",
-   "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-10T17:30:00-08:00",
-   "end": "2027-03-10T19:00:00-08:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
   },
   {
    "id": "indy-8668-2027-03-10",
@@ -4867,21 +4966,22 @@
    ]
   },
   {
-   "id": "jccsf-111978-2027-03-11",
+   "id": "bird-beckett-books-40278-2027-03-11",
    "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Mahjong – March Beginner Sessions",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
+   "source": "Bird & Beckett Books",
+   "name": "Power of Flight / Larry Morales – “Lone Ranger Christian” album debut",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
    "indoor": true,
    "exp": 0,
    "off": 0,
-   "free": true,
-   "start": "2027-03-11T18:30:00-08:00",
+   "free": null,
+   "start": "2027-03-11T19:30:00-08:00",
    "end": "2027-03-11T21:30:00-08:00",
-   "note": "New to the game? Start with this beginner series, where experienced instructors walk you through everything from tiles to strategy.",
-   "url": "https://www.jccsf.org/event/mahjong-march-beginner-sessions/"
+   "note": "details tba",
+   "url": "https://birdbeckett.com/event/power-of-flight-larry-morales-lone-ranger-christian-album-debut/",
+   "bookAhead": false
   },
   {
    "id": "indy-8625-2027-03-11",
@@ -4998,7 +5098,7 @@
    "free": true,
    "start": "2027-03-13T14:00:00-08:00",
    "end": "2027-03-13T16:00:00-08:00",
-   "note": "Featured readers and an open mic where community members share spoken word and other performances; doors open at 2:00pm, open mic starts 2:30pm.",
+   "note": "Featured readers and open-mic performers share poetry, stories, and other original work at Ruth's Table; doors open at 2:00pm, open mic starts 2:30pm.",
    "url": "https://www.ruthstable.org/programs",
    "bookAhead": false
   },
@@ -5016,7 +5116,7 @@
    "free": null,
    "start": "2027-03-13T17:00:00-08:00",
    "end": null,
-   "note": "Sara Felder's written play about money, performed on the San Francisco Mainstage during its Feb-Mar run.",
+   "note": "Sara Felder's written and performed play about money, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -5235,9 +5335,28 @@
    "free": null,
    "start": "2027-03-20T17:00:00-07:00",
    "end": null,
-   "note": "Sara Felder's written play about money, performed on the San Francisco Mainstage during its Feb-Mar run.",
+   "note": "Sara Felder's written and performed play about money, on the San Francisco Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
+  },
+  {
+   "id": "bird-beckett-books-40280-2027-03-20",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Parlor Tricks play Fats Waller",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-20T19:30:00-07:00",
+   "end": "2027-03-20T21:30:00-07:00",
+   "note": "Parlor Tricks is: Eddie Scher, National resonator guitar; Melina Selverston, sultry vocals; Jeff Bruner, contrabass and Fabio Reis, drums: a self-styled “industrial ragtime” band, doing for syncopation what Led Zepplin d",
+   "url": "https://birdbeckett.com/event/parlor-tricks-play-fats-waller/",
+   "bookAhead": false,
+   "price": "$20"
   },
   {
    "id": "indy-8664-2027-03-20",
@@ -5279,10 +5398,10 @@
    "bookAhead": false
   },
   {
-   "id": "w-the-marsh-rising-liz-eldridge-space-rock-opera-2027-03-23",
+   "id": "w-the-marsh-liz-eldridge-s-space-rock-opera-2027-03-23",
    "kind": "event",
    "source": "The Marsh",
-   "name": "Rising – Liz Eldridge: SPACE ROCK OPERA",
+   "name": "Liz Eldridge's SPACE ROCK OPERA",
    "area": "The Marsh, 1062 Valencia St",
    "lat": 37.7558,
    "lng": -122.4213,
@@ -5292,7 +5411,7 @@
    "free": null,
    "start": "2027-03-23T19:30:00-07:00",
    "end": null,
-   "note": "Liz Eldridge's written show SPACE ROCK OPERA, presented by The Marsh Rising at the Berkeley Mainstage.",
+   "note": "Liz Eldridge's written space rock opera, presented by The Marsh Rising on the Berkeley Mainstage.",
    "url": "https://themarsh.org/shows_and_events/",
    "bookAhead": true
   },
@@ -5316,58 +5435,6 @@
    "tags": [
     "music"
    ]
-  },
-  {
-   "id": "jccsf-111377-2027-03-24",
-   "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Needle Arts Drop-in Group: Express Yourself",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-24T12:30:00-07:00",
-   "end": "2027-03-24T14:30:00-07:00",
-   "note": "Want to get back to those needle arts projects you started or begin something new? Enjoy being with others while creating? Here’s the opportunity!",
-   "url": "https://www.jccsf.org/event/needle-arts-drop-in-group-express-yourself/2027-03-24/"
-  },
-  {
-   "id": "w-ruth-s-table-on-the-page-2027-03-24",
-   "kind": "event",
-   "source": "Ruth's Table",
-   "name": "On the Page",
-   "area": "Ruth's Table, 3160 21st St",
-   "lat": 37.7572,
-   "lng": -122.4181,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-24T17:30:00-07:00",
-   "end": "2027-03-24T19:00:00-07:00",
-   "note": "A recurring group that appears to focus on reading and discussing books; the listing gives no further detail.",
-   "url": "https://www.ruthstable.org/programs",
-   "bookAhead": false
-  },
-  {
-   "id": "jccsf-111962-2027-03-24",
-   "kind": "event",
-   "source": "JCCSF Arts & Ideas",
-   "name": "Mahjong – Social Play",
-   "area": "JCCSF",
-   "lat": 37.787,
-   "lng": -122.4466,
-   "indoor": true,
-   "exp": 0,
-   "off": 0,
-   "free": true,
-   "start": "2027-03-24T18:00:00-07:00",
-   "end": "2027-03-24T21:00:00-07:00",
-   "note": "Whether you know the basics or have played for years, pull up a chair and join the fun!",
-   "url": "https://www.jccsf.org/event/mahjong-social-play-4/"
   },
   {
    "id": "indy-8475-2027-03-24",
@@ -5444,7 +5511,7 @@
    "free": false,
    "start": "2027-03-25T20:00:00-07:00",
    "end": "2027-03-25T23:00:00-07:00",
-   "note": "Musical performance by goat (JP), Nihar, and Engines, with doors at 7pm and tickets at $27.",
+   "note": "A concert featuring goat (JP), Nihar, and Engines; the listing gives no further description. Tickets are $27.",
    "url": "https://www.thelab.org/",
    "bookAhead": false,
    "price": "$27"
@@ -5467,6 +5534,125 @@
    "url": "https://birdbeckett.com/event/2027-03-26_darlene-langston/",
    "bookAhead": false,
    "price": "$25"
+  },
+  {
+   "id": "bird-beckett-books-40156-2027-03-27",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Jim Campilongo / Adam Levy Guitar Duo",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-27T19:30:00-07:00",
+   "end": "2027-03-27T21:30:00-07:00",
+   "note": "Two great guitarists on one big enough stage! $20 cover charge",
+   "url": "https://birdbeckett.com/event/jim-campilongo-adam-levy-guitar-duo/",
+   "bookAhead": false,
+   "price": "$20"
+  },
+  {
+   "id": "indy-8589-2027-03-27",
+   "kind": "event",
+   "source": "The Independent",
+   "name": "Hudson Freeman",
+   "area": "The Independent, 628 Divisadero St",
+   "lat": 37.7755,
+   "lng": -122.4378,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-27T21:00:00-07:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "Live at The Independent (This Tour Is Doomed). Doors 8:30 PM, show 9:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/hudson-freeman/",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "bird-beckett-books-40241-2027-03-28",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Morning Ragas – Carnatic and Hindustani Classical Concert",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-28T09:00:00-07:00",
+   "end": "2027-03-28T23:00:00-07:00",
+   "note": "Morning Ragas – Carnatic and Hindustani Classical Concert Raga Music on a Sunday morning with the rare, transformative beauty of a live time specific Morning Raga. In the Indian classical tradition, ragas are intimate ex",
+   "url": "https://birdbeckett.com/event/2027-03-28-ragas/",
+   "bookAhead": false,
+   "price": "$20"
+  },
+  {
+   "id": "bird-beckett-books-40022-2027-03-28",
+   "kind": "event",
+   "source": "Bird & Beckett Books",
+   "name": "Jam session hosted by the Vince Lateano Trio",
+   "area": "Bird & Beckett Books, 653 Chenery St",
+   "lat": 37.7344,
+   "lng": -122.433,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": null,
+   "start": "2027-03-28T17:00:00-07:00",
+   "end": "2027-03-28T19:00:00-07:00",
+   "note": "The Vince Lateano Trio hosts an open jam session on the last Sunday of every month, welcoming local jazz giants, stalwarts, new comers, and those just passing through. Ben Stolorow, piano; Peter Barshay, bass; Vince Late",
+   "url": "https://birdbeckett.com/event/jam-session-hosted-by-the-vince-lateano-trio/",
+   "bookAhead": false
+  },
+  {
+   "id": "indy-8567-2027-03-28",
+   "kind": "event",
+   "source": "The Independent",
+   "name": "Worldpeace DMT",
+   "area": "The Independent, 628 Divisadero St",
+   "lat": 37.7755,
+   "lng": -122.4378,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-28T20:00:00-07:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/worldpeace-dmt/",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "indy-8548-2027-03-30",
+   "kind": "event",
+   "source": "The Independent",
+   "name": "Dogpark",
+   "area": "The Independent, 628 Divisadero St",
+   "lat": 37.7755,
+   "lng": -122.4378,
+   "indoor": true,
+   "exp": 0,
+   "off": 0,
+   "free": false,
+   "start": "2027-03-30T20:00:00-07:00",
+   "end": null,
+   "bookAhead": true,
+   "note": "Live at The Independent. Doors 7:30 PM, show 8:00 PM.",
+   "url": "https://www.theindependentsf.com/tm-event/dogpark/",
+   "tags": [
+    "music"
+   ]
   }
  ]
 }
